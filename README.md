@@ -22,7 +22,3 @@ A lightweight recurrent path observes the interface, maintains live task state, 
 Persistent state carries useful understanding between interactions, with explicit exact values and evidence alongside learned memory. Bounded recent context and retrieval avoid replaying the whole history at every update. Task memory survives pause/resume and resets for unrelated tasks; the same model can perform different tasks.
 
 Lower computation is an explicit goal. Reusing deeper decisions across inexpensive actions and reducing repeated history processing are intended savings mechanisms. Concurrent execution separately reduces waiting. Both paths and all overhead must be counted when testing whether the full system is cheaper.
-
-## Earlier visual briefs
-
-[architecture-decisions.html](architecture-decisions.html) and [index.html](index.html) are historical visual explorations. They contain alternatives superseded by the proposal linked above. [PRODUCT.md](PRODUCT.md) and [DESIGN.md](DESIGN.md) describe those earlier surfaces. No build step is needed to read the documents or open the HTML.
