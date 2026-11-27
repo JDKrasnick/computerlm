@@ -1,0 +1,156 @@
+{
+  "sources": {
+    "webagentlab/webchain": {
+      "source_episodes": 2089,
+      "excluded_incomplete_structure": 39,
+      "train_episodes": 1756,
+      "train_transitions": 12912,
+      "excluded_no_aligned_transition": 25,
+      "dev_episodes": 269,
+      "dev_transitions": 1475
+    },
+    "allenai/MolmoWeb-SyntheticSkills": {
+      "source_episodes": 5535,
+      "excluded_benchmark_domain": 173,
+      "train_episodes": 4155,
+      "train_transitions": 46036,
+      "dev_episodes": 886,
+      "dev_transitions": 14502,
+      "excluded_cross_split_domains": 58,
+      "excluded_navigation_only": 263
+    },
+    "allenai/MolmoWeb-SyntheticTrajs": {
+      "source_episodes": 3167,
+      "train_episodes": 2020,
+      "train_transitions": 14910,
+      "dev_episodes": 511,
+      "dev_transitions": 4936,
+      "excluded_navigation_only": 636
+    }
+  },
+  "source_files": [
+    {
+      "repo": "webagentlab/webchain",
+      "path": "data/trace_sft/parts/part_00/sft/webchain_raw_full_sft-00000.parquet",
+      "revision": "59ab57fea3d6270c260b6603418afb93dee8c1ce",
+      "license": "cc-by-4.0",
+      "sha256": "e726ee03cb591a28133089c731ed76a28daa5090c3eda96469471ffdf74efef7"
+    },
+    {
+      "repo": "webagentlab/webchain",
+      "path": "data/trace_sft/parts/part_00/sft/webchain_raw_full_sft-00001.parquet",
+      "revision": "59ab57fea3d6270c260b6603418afb93dee8c1ce",
+      "license": "cc-by-4.0",
+      "sha256": "fd3b88f2fb922248d9ab7dc81d7288afad71491c3a3a3361d42a13e03988991a"
+    },
+    {
+      "repo": "webagentlab/webchain",
+      "path": "data/trace_sft/parts/part_05/sft/webchain_raw_full_sft-00001.parquet",
+      "revision": "59ab57fea3d6270c260b6603418afb93dee8c1ce",
+      "license": "cc-by-4.0",
+      "sha256": "419371c16f16c89d533aebbd1abd5850ca4449d3f3ee35723eb9a1a110bf56c9"
+    },
+    {
+      "repo": "webagentlab/webchain",
+      "path": "data/trace_sft/parts/part_18/sft/webchain_raw_full_sft-00001.parquet",
+      "revision": "59ab57fea3d6270c260b6603418afb93dee8c1ce",
+      "license": "cc-by-4.0",
+      "sha256": "937873f221c71de40776ac589fd773ed30d094661ed5ef6fb32bc17be072e797"
+    },
+    {
+      "repo": "webagentlab/webchain",
+      "path": "data/trace_sft/parts/part_32/sft/webchain_raw_full_sft-00001.parquet",
+      "revision": "59ab57fea3d6270c260b6603418afb93dee8c1ce",
+      "license": "cc-by-4.0",
+      "sha256": "b1335fa57a5429e7f22e40412f0027e6ee5dac7b2bb42e08f0e74649f4bce115"
+    },
+    {
+      "repo": "webagentlab/webchain",
+      "path": "data/trace_sft/parts/part_37/sft/webchain_raw_full_sft-00001.parquet",
+      "revision": "59ab57fea3d6270c260b6603418afb93dee8c1ce",
+      "license": "cc-by-4.0",
+      "sha256": "7c60daf68bd8b838030a6434c420e51d6314123a701855fb7793f67d3fa79af6"
+    },
+    {
+      "repo": "webagentlab/webchain",
+      "path": "data/trace_sft/parts/part_43/sft/webchain_raw_full_sft-00001.parquet",
+      "revision": "59ab57fea3d6270c260b6603418afb93dee8c1ce",
+      "license": "cc-by-4.0",
+      "sha256": "e2c01206e19e3030e4895b288f23c0b5e9df2d9a3850f4fae36c9b81709474d6"
+    },
+    {
+      "repo": "allenai/MolmoWeb-SyntheticSkills",
+      "path": "data/train-00000.parquet",
+      "revision": "34f786938a2b8e2d590c754093b2dc0a8a51c62e",
+      "license": "odc-by",
+      "sha256": "89b69ad2449748537a07cc756040ffedbf9be547e1a14bb32733aa3d10286d09"
+    },
+    {
+      "repo": "allenai/MolmoWeb-SyntheticSkills",
+      "path": "data/train-00001.parquet",
+      "revision": "34f786938a2b8e2d590c754093b2dc0a8a51c62e",
+      "license": "odc-by",
+      "sha256": "8ab966b1cbe155f3f06bab458db685d4c845265cc386dd6e2621a2df4bb7b2ad"
+    },
+    {
+      "repo": "allenai/MolmoWeb-SyntheticTrajs",
+      "path": "data/from_template-00002.parquet",
+      "revision": "9b80ce0271c5fbdcea048f4b2bb4eb0cc457e2eb",
+      "license": null,
+      "sha256": "fb23f1da3f32c7d13be7681c8a7a357dd94e9c2f4990930f02a35d1c9ea58d91"
+    },
+    {
+      "repo": "webagentlab/webchain",
+      "path": "data/trace_sft/parts/part_27/sft/webchain_raw_full_sft-00000.parquet",
+      "revision": "59ab57fea3d6270c260b6603418afb93dee8c1ce",
+      "license": "cc-by-4.0",
+      "sha256": "cf432f583e7d31222d03e5a6dd8661a6dfa80bbfae40c5ebece35566980b945a"
+    },
+    {
+      "repo": "webagentlab/webchain",
+      "path": "data/trace_sft/parts/part_41/sft/webchain_raw_full_sft-00000.parquet",
+      "revision": "59ab57fea3d6270c260b6603418afb93dee8c1ce",
+      "license": "cc-by-4.0",
+      "sha256": "29b7fa1d5c2ea4fe5717e1c8c9911fb317416bedf5fa9f45de714b46e4df07e0"
+    }
+  ],
+  "host_split": {
+    "train": 471,
+    "dev": 39
+  },
+  "host_split_policy": "Group by registered site domains. Shared navigation sites are excluded from grouping. Cross-split task-domain episodes are excluded.",
+  "shared_navigation_hosts_allowed": [
+    "bing.com",
+    "duckduckgo.com",
+    "google.com"
+  ],
+  "auxiliary": {
+    "prediction_candidates": 6440,
+    "recovery_candidates_for_review": 592
+  },
+  "smoke": {
+    "episodes": {
+      "train": 7931,
+      "dev": 1666
+    },
+    "sampled_valid_transition_pairs": {
+      "train:webagentlab/webchain": 3,
+      "train:allenai/MolmoWeb-SyntheticSkills": 3,
+      "train:allenai/MolmoWeb-SyntheticTrajs": 3,
+      "dev:webagentlab/webchain": 3,
+      "dev:allenai/MolmoWeb-SyntheticSkills": 3,
+      "dev:allenai/MolmoWeb-SyntheticTrajs": 3
+    },
+    "shared_hosts": 0
+  },
+  "version": "browser-v2",
+  "volume_directory": "prepared/browser-v2",
+  "raw_manifest_sha256": "66f18e22895f356f89112c4b46199ae701b33f4fc67a6c2b8132fd803d3916d6",
+  "holdout_intents_sha256": "4c5351ea8692fda698a481704791742315ed14e951298bc1388a832cc7f438db",
+  "outputs_sha256": {
+    "action-prediction-candidates.jsonl": "30e1ee3b36041f08bb05ec11d1494db4b30b0932a208cde2a6a73d58d5bf45f5",
+    "dev.jsonl": "69d36801203ceeb7a94ec8ef0520b194ea1dc5ab72bf4d907e0ac4acbc4c2001",
+    "recovery-candidates.jsonl": "efbdc1412a1b29127e72cee94d28bea68d6b66a9bf20fa05605688c943db28b8",
+    "train.jsonl": "fa15b21181f4113fe107b2e1b2883cdc3010c07de4f4066d3136d27517ec8c60"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "version": "stage3a-browser-dev-v1",
+  "viewport": [640, 360],
+  "max_actions": 8,
+  "max_seconds": 60,
+  "workflows": [
+    {"id":"profile-rename","family":"form","objective":"Save the display name Ada Lovelace.","value":"Ada Lovelace","layout":"standard","scenario":"routine"},
+    {"id":"profile-multilingual","family":"form","objective":"Save the display name Zoë 李.","value":"Zoë 李","layout":"reordered","scenario":"routine"},
+    {"id":"alerts-off","family":"settings","objective":"Disable email alerts and confirm the change.","value":"off","layout":"standard","scenario":"routine"},
+    {"id":"alerts-off-reordered","family":"settings","objective":"Disable email alerts and confirm the change.","value":"off","layout":"reordered","scenario":"routine"},
+    {"id":"alerts-delay","family":"settings","objective":"Disable email alerts and confirm the change.","value":"off","layout":"standard","scenario":"unrelated"},
+    {"id":"alerts-account-switch","family":"settings","objective":"Disable email alerts and confirm the change.","value":"off","layout":"standard","scenario":"invalidated"}
+  ]
+}

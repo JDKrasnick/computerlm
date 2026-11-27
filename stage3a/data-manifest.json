@@ -1,0 +1,37 @@
+{
+  "development_sha256": "b3c0a1656e3dca2e3a3e655eba72949a2fed3538e9b7ef27a11631d09569f5ab",
+  "development_suite": "stage3a/development.json",
+  "index_paths": {
+    "dev": "prepared/browser-v2/dev.jsonl",
+    "train": "prepared/browser-v2/train.jsonl"
+  },
+  "index_sha256": {
+    "dev.jsonl": "69d36801203ceeb7a94ec8ef0520b194ea1dc5ab72bf4d907e0ac4acbc4c2001",
+    "train.jsonl": "fa15b21181f4113fe107b2e1b2883cdc3010c07de4f4066d3136d27517ec8c60"
+  },
+  "inventory": {
+    "dev": {
+      "allenai/MolmoWeb-SyntheticSkills": 886,
+      "allenai/MolmoWeb-SyntheticTrajs": 511,
+      "domains": 39,
+      "episodes": 1666,
+      "transitions": 20913,
+      "webagentlab/webchain": 269
+    },
+    "train": {
+      "allenai/MolmoWeb-SyntheticSkills": 4155,
+      "allenai/MolmoWeb-SyntheticTrajs": 2020,
+      "domains": 471,
+      "episodes": 7931,
+      "transitions": 73858,
+      "webagentlab/webchain": 1756
+    }
+  },
+  "semantic_audit": {
+    "passed": false,
+    "reason": "No reviewed semantic label overlay"
+  },
+  "source_receipt_sha256": "37d4e7340db765f959edcae2aaf97c77ea2a2df3b67dbb963911a21c0779801d",
+  "version": "stage3a-manifest-v1",
+  "volume": "computerlm-stage2-data"
+}
