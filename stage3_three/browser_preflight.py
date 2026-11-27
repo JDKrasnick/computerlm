@@ -36,9 +36,12 @@ class Qwen:
         self.repo, self.revision = MODELS[{"0.8B": "executor", "2B": "planner"}[role]]
         started = perf_counter()
         self.processor = AutoProcessor.from_pretrained(self.repo, revision=self.revision)
+        dtype = {"cpu": torch.float32, "mps": torch.float16, "cuda": torch.bfloat16}[device]
+        if device == "mps" and role == "0.8B":
+            dtype = torch.float32
         self.model = AutoModelForImageTextToText.from_pretrained(
             self.repo, revision=self.revision,
-            dtype={"cpu": torch.float32, "mps": torch.float32, "cuda": torch.bfloat16}[device],
+            dtype=dtype,
         ).to(device).eval()
         self.load_seconds = perf_counter() - started
 
