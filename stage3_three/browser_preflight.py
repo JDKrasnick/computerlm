@@ -45,7 +45,7 @@ class Qwen:
     def ask(self, screenshot, prompt, tokens, prefix):
         import torch
         from PIL import Image
-        from transformers import LogitsProcessor, LogitsProcessorList
+        from transformers import LogitsProcessor, LogitsProcessorList, StoppingCriteria
 
         with Image.open(io.BytesIO(screenshot)) as image:
             messages = [{"role": "user", "content": [
@@ -58,6 +58,8 @@ class Qwen:
             ).to(self.model.device)
         prefix_ids = self.processor.tokenizer.encode(prefix, add_special_tokens=False)
         prompt_length = inputs["input_ids"].shape[-1]
+        tokenizer = self.processor.tokenizer
+        closer = "]" if prefix.startswith("[") else "}"
 
         class JsonPrefix(LogitsProcessor):
             def __call__(self, input_ids, scores):
@@ -67,13 +69,32 @@ class Qwen:
                     scores[:, prefix_ids[position]] = 0
                 return scores
 
+        class JsonComplete(StoppingCriteria):
+            complete = False
+
+            def __call__(self, input_ids, scores, **kwargs):
+                last = tokenizer.decode(input_ids[0, -1:].tolist())
+                if closer not in last:
+                    return False
+                text = tokenizer.decode(input_ids[0, prompt_length:].tolist())
+                try:
+                    json.loads(text)
+                except json.JSONDecodeError:
+                    return False
+                self.complete = True
+                return True
+
+        stop_json = JsonComplete()
         with torch.inference_mode():
             output = self.model.generate(**inputs, max_new_tokens=tokens, do_sample=False,
-                                         logits_processor=LogitsProcessorList([JsonPrefix()]))
+                                         logits_processor=LogitsProcessorList([JsonPrefix()]),
+                                         stopping_criteria=[stop_json])
         generated = output[0, prompt_length:]
         eos = self.model.generation_config.eos_token_id
         eos = [eos] if isinstance(eos, int) else (eos or ())
         stop = "eos" if len(generated) and int(generated[-1]) in eos else "token_limit"
+        if stop_json.complete:
+            stop = "json_complete"
         decoded = self.processor.decode(generated, skip_special_tokens=True).strip()
         raw = self.processor.decode(generated, skip_special_tokens=False).strip()
         if "<think>" in raw:
