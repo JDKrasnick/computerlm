@@ -10,7 +10,7 @@ Accepted decisions:
 
 - One integrated model with independently executable fast and slow paths and learned communication.
 - Persistent state and short action-conditioned prediction are part of the model from the start.
-- Slow-path backbone: adapt Qwen3.8-27B with an encoder, shared recurrent middle blocks and a decoder/readout. This supersedes the earlier input/output-interface-only implementation choice. Preserve pretrained weights where possible, then train latent recurrence and task/state/memory/guidance interfaces.
+- Slow-path backbone: adapt the pretrained Qwen3.8-27B computer-use checkpoint with an encoder, shared recurrent middle blocks and a decoder/readout. Start with pretrained weights frozen while training recurrent feedback and task/state/memory/guidance interfaces. Use development results to decide whether the slow core needs targeted adapters.
 - The fast path owns the latest live UI belief state and updates at interaction speed.
 - The slow path has persistent reasoning memory and consumes new events at defined computation boundaries.
 - Routine actions proceed using the latest compatible guidance. Uncertainty or unexpected changes can trigger a wait.
@@ -134,11 +134,12 @@ New events can be accepted quickly by the small updater. Deep interpretation sti
 - Continue, adopt guidance, and wait are separate decisions. The gate does not merely choose which model runs.
 - Pause executor actions at unresolved prerequisites, unexpected transitions, large prediction errors, or uncertainty requiring deeper reasoning; the slow path continues computing.
 - Protect fast-path compute and memory bandwidth. Asynchronous scheduling alone does not guarantee low latency on a shared accelerator.
+- Target simultaneous fast- and slow-path GPU execution on one device. Use independent CUDA streams in the same process and synchronize at data handoffs. Validate overlapping kernel execution with a GPU trace from the real controller and slow path under representative UI workloads, and measure action latency and whole-task cost under contention.
 
 ## Open implementation choices
 
 - Qwen3.8-27B is selected for the first slow-path experiment. The final encoder/core/decoder split, adapter scope and training schedule require profiling and controlled comparisons. Native hosted results do not validate a latent adaptation.
-- Fast module: a few reused/shared VLM blocks versus a narrower custom recurrent controller. Reused late blocks need appropriate input adaptation and training; their original inputs were already deeply processed.
+- Fast module: a pretrained 4B-class vision-language model adapted for grounded execution and learned guidance is a candidate. Compare with a smaller controller, such as reused vision-language blocks or a narrower recurrent model. Select the controller using verified workflow outcomes, action latency, and compute cost with both paths active on one GPU.
 - Degree of parameter sharing, latent widths, memory capacity, and prediction representation.
 - Later live observations use screenshots and available UI/accessibility text. Keep all comparisons under the same declared observation contract; the current structured-snapshot suite remains separate.
 - Text entry mechanism, confidence calibration, compatibility checks, and observation readiness policy.

@@ -10,7 +10,9 @@ Research and implementation work toward fast, efficient computer use through per
 
 - [Research proposal](docs/research-proposal.md): motivation, intended behavior, efficiency hypothesis and scope.
 - [Detailed architecture](docs/architecture-v1.md): fast/slow paths, action execution, recurrent memory, prediction and synchronization.
-- [Implementation and evaluation plan](docs/implementation-plan.md): curriculum, controls, measurement and remaining milestones.
+- [ComputerLM v1 stages](docs/implementation-plan.md#computerlm-v1-stages) — current status, training data, budgets, and what verifies each stage.
+- [Implementation and evaluation details](docs/implementation-plan.md) — curriculum, controls, and measurement.
+- [Stage 3 training plan](docs/stage-3-training-plan.md) — two-path and three-path model roles, learned handoffs, and launch gates.
 - [Research map](docs/research.md): primary sources and limits of transfer to this proposal.
 
 ## Core idea
