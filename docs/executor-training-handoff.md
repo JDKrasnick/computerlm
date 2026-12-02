@@ -35,6 +35,6 @@ For each held-out metric report numerator, denominator and masked examples. Insp
 
 ### Spending and completion
 
-Protect the proposed $150 Stage 3 RL reserve. The $95 Stage 3B ceiling is shared by executor, 4B and planner work. Verify remaining spend, other commitments and the H200 slot before sizing the executor run. Preserve the checkpoint and resettable traces for later matched RL and replay. This handoff owns supervised executor training only.
+Set aside at least $250 of the planned $475 Stage 3 budget for RL. The $95 Stage 3B ceiling is shared by executor, 4B and planner work. Verify actual remaining funds, other commitments and the H200 slot before sizing the executor run. Preserve the checkpoint and resettable traces for later matched RL and replay. This handoff owns supervised executor training only.
 
 Include paired checks for a pending versus settled menu, a missing versus visible target, duplicate Save receipts, and identical screens with different active steps. Score factual status, correct target, duplicate actions and confirmed step completion. Plan holds, strategic routing and choosing a recovery procedure belong to upstream models. Deliver the run command, data counts and hashes, reloadable checkpoint location, measured GPU time and cost, per-behavior results, concrete failures, and any work still blocked. Release only task-owned temporary resources.

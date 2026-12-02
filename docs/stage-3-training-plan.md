@@ -92,7 +92,9 @@ Use paired resets with the same task, user constraints, checkpoint and UI histor
 | A newer plan arrives while an old action is in flight | A hold closes the old plan to new dispatches. Accept its outstanding receipt once and attribute it to its issuing version. The new plan must respect any resulting state change. | Reverse delivery order, replay the receipt twice, and delay the retired plan. Assert a single outstanding action across versions, zero stale dispatches and no advancement from an old receipt. |
 | Correct target and distractor are both visible | The 0.8B grounds the active instruction. No layer should infer success from a syntactically valid coordinate. | Swap the active instruction on the same screenshot. Score the clicked target and resulting state independently. Replay a reviewed plan with the same executor to distinguish grounding from ambiguous instructions. |
 
-**What ran on December 2.** All four existing [guarded-plan unit tests](../tests/test_three_path.py) passed. Additional direct calls to the [prototype cursor](../stage3_three/plan.py) returned wait for repeated and unsettled observations, completion on a confirmed expected transition, and withdrawal on a mismatched outcome or retired milestone. Two adversarial probes exposed limits: an old cursor could still issue a click after a replacement cursor for the same milestone issued one, and an in-range distractor coordinate was accepted. Before integrated runs, enforce the active plan version and single in-flight action across cursors at dispatch. Train and score target grounding separately. The cursor's historical withdrawal signal belongs to runtime/planner handling. These probes exercised deterministic machinery. Learned recovery, route quality, actual GPU overlap and superiority over the 4B remain unmeasured.
+**Where the design could struggle.** Imagine the page looks identical while it is loading and after it has stalled. From one screenshot, none of the models can reliably tell which happened. The last action, elapsed time and a fresh observation let the 2B decide whether to keep waiting or try another route through the site. A second problem is two plans crossing in transit: the old click may already have happened when a replacement arrives. The runtime must record what actually happened before the 0.8B executes another click.
+
+Even if every model makes a sensible decision, the hierarchy can lose. If menus keep changing after each click, the 2B may only get one usable step ahead. The 4B could see the new screen and act directly while the three-model stack waits for a replacement step. On a stable form, one short plan might cover several actions and the 27B could prepare the next milestone during the save. Sharing one GPU could erase that advantage if the supervisors slow the executor. These are design hypotheses.
 
 ## 3C. Adapt the strategic planner and inspect its first outputs
 
@@ -118,19 +120,19 @@ Run both stacks with the trained 27B's generated guidance. Compare errors with s
 
 ## Resources and later evaluation
 
-The $475 Stage 3 envelope previously allocated every dollar to 3A–3E. Ring-fence **$150 for post-SFT RL** as a working allocation, roughly 32% of Stage 3. This is a proposed split within the existing grant. It does not assume a current available credit balance. The program's separate $100 rerun/storage reserve and $175 Stage 4 evaluation allowance retain their purposes.
+Set aside **$250 of the $475 Stage 3 budget for post-SFT RL** as a proposed floor. That leaves $225 for preparation, SFT, integration and development selection. RL pays for repeated attempts, failures, comparison runs and weight updates. Its actual cost is still unknown. The program also budgets $100 for reruns/storage and $175 for Stage 4 evaluation.
 
 | Stage 3 use | Working ceiling |
 | --- | ---: |
-| 3A data, teacher collection and preflight | $50 |
+| 3A data, teacher collection and preflight | $30 |
 | 3B all small-model SFT, including 0.8B | $95 |
-| 3C strategic publisher SFT | $70 |
-| 3D structured integration | $50 |
-| 3E paired development selection | $60 |
-| Post-SFT RL rollouts, matched comparison and updates | $150 |
+| 3C strategic publisher SFT | $40 |
+| 3D structured integration | $30 |
+| 3E paired development selection | $30 |
+| Post-SFT RL rollouts, matched comparison and updates | $250 |
 | **Total** | **$475** |
 
-The $150 comes from reducing the former 3C and 3D ceilings by $75 each. Keep the first 27B checkpoint inspection early and profile integrated inference before committing to more tuning. For each SFT job subtract incurred and outstanding charges from its shared stage ceiling and reconcile the overall grant ledger including remaining protected commitments. Size the job to the lower available amount, including retries. If profiling shows insufficient capacity, report the shortfall and resize the SFT work before spending. The $95 covers all 3B roles.
+The extra $100 comes from $20 less for preparation, $30 less for 27B tuning, $20 less for integration and $30 less for development selection. The $95 covers all small-model SFT. Check actual spend and outstanding jobs before using these planning figures. If the remaining grant cannot cover the plan, show the shortfall. Inspect the first 27B checkpoint before buying more tuning, report any development comparison the reduced budget cannot support, and carry unused funds into RL.
 
 Later, select between stacks on 24 paired development workflows and compare the selected stack with stock 27B on the frozen 40. Keep final evaluation separate from this training assignment.
 
@@ -142,4 +144,4 @@ Use the reserved budget to improve decisions whose value becomes clear only afte
 
 Start with the 4B's local decisions and the 0.8B's execution timing and factual step-completion decisions under correct supplied guidance. Freeze click grounding and the strategic publisher. The 2B continues to own keep/replace/hold. If paired evidence points to local planning as the bottleneck, compare 2B planner RL under supplied milestones with its 0.8B executor frozen. Attribute reward at the plan boundary to verified segment progress and track full workflow success. This sequencing leaves room to pursue the branch the observed failures support.
 
-Compare frozen SFT, supervised replay of verified successes, and RL from the same initialization on matched task distributions, reset seeds and rollout budgets. Record update costs separately. Before sizing rollout counts, measure cost per graded attempt including reset, inference and failed attempts, and allow for baseline rollouts and update compute inside the $150. Treat this amount as protected planning capacity. Its adequacy for a powered comparison is still open.
+Compare frozen SFT, supervised replay of verified successes, and RL from the same initialization on matched tasks, reset seeds and rollout budgets. To size the comparison, subtract update and setup costs from the RL allocation, then divide the remainder by the measured cost of one matched set of attempts across the three arms. Include failures and resets. If $250 buys too few attempts, estimate the additional funds needed before scaling.
