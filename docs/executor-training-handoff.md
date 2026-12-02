@@ -1,6 +1,6 @@
 # Handoff for the 0.8B executor training tab
 
-Start Stage 3B.1 in the three-path branch. Own the executor through a real screenshot-conditioned SFT run, checkpoint reload and per-behavior development report. The [Stage 3 plan](stage-3-training-plan.md) specifies the role. Other models can be replaced with reviewed supplied plans for this assignment.
+You are the training agent for ComputerLM Stage 3B.1. Work from the latest pushed `origin/JDKrasnick/jdkrasnick/three-path-arm` in `JDKrasnick/computerlm`. On the original Mac the checkout is `/Users/fastcheetah/conductor/workspaces/computerlm/port-au-prince`. Use your assigned checkout and locate the local receipts there or in the original workspace. Own the executor through a real screenshot-conditioned SFT run, checkpoint reload and per-behavior development report. The [Stage 3 plan](stage-3-training-plan.md) specifies the role. Other models can be replaced with reviewed supplied plans for this assignment.
 
 ### Starting assets
 
@@ -21,7 +21,7 @@ Begin with executor data and trainer readiness. Full-stack fit, 27B teacher coll
 
 ### Data selection and audit
 
-Use the [source inventory and label construction table](stage-3-training-plan.md#data-inventory-and-label-construction) for exact source counts and revisions. The first train pool contains 47,910 recorded clicks and typing actions. Each usable window needs a causal screenshot, instruction, active step, and a validated action target or observed status. Multi-step, pending and absent-target examples require additional plan and outcome labels. Counts and proportions for those behaviors remain open. Record a count for every behavior, including zero, before reporting coverage.
+Use the [source inventory and label construction table](stage-3-training-plan.md#data-inventory-and-label-construction) for exact source counts and revisions. The pinned train index contains 12,912 WebChain, 46,036 MolmoWeb SyntheticSkills and 14,910 MolmoWeb SyntheticTrajs transitions. The first train pool contains 40,677 recorded clicks and 7,233 typing actions (47,910 candidates). Each usable window needs a causal screenshot, instruction, active step, and a validated action target or observed status. Multi-step, pending and absent-target examples require additional plan and outcome labels. Counts and proportions for those behaviors remain open. Record a count for every behavior, including zero, before reporting coverage.
 
 The existing [overlay audit](../stage3a/manifest.py) checks at least 25 independent reviews per included family, at least 90% correct intent and 90% correct outcome per family, coverage of each represented source, and no reported systematic issue. These are data checks. The executor has no fixed accuracy threshold. Keep original splits and independently derive masks for ambiguous click locations or unknown outcomes. Inspect the actual next frame to verify an outcome and exclude it from the action input. Compare the same screen paired with different instructions to catch models that always click the most prominent control.
 
@@ -32,3 +32,9 @@ The earlier H200 executor smoke used five fixture examples, ten head updates and
 With eight windows accumulated per update, one pass over N approved windows takes ceil(N / 8) updates if the final partial batch is retained. For scale, 47,910 eligible windows would imply 5,989 updates. That example assumes one usable window per candidate and omits the additional plan/status examples. Use the actual approved count and batch policy. Measure sustained H200 seconds per update on representative screenshot sizes through the real training path. Multiply by planned updates, then add measured setup, validation and checkpoint time. Record the slot, remaining shared 3B budget, measured rate and estimate together. The committed plan has no fixed launch time, GPU-hour estimate or executor-only allocation.
 
 For each held-out metric report numerator, denominator and masked examples. Inspect click error against the intended visible target, typed value against the exact reference, and advancement against confirmed screen evidence. Include a trace where execution succeeds across several supplied steps and representative failures if observed. Compare the unadapted or head-only baseline and the reloaded adapter on the same inputs. Record elapsed data-preparation time separately from paid GPU runtime.
+
+### Spending and completion
+
+Protect the proposed $150 Stage 3 RL reserve. The $95 Stage 3B ceiling is shared by executor, 4B and planner work. Verify remaining spend, other commitments and the H200 slot before sizing the executor run. Preserve the checkpoint and resettable traces for later matched RL and replay. This handoff owns supervised executor training only.
+
+Include paired checks for a pending versus settled menu, a missing versus visible target, duplicate Save receipts, and identical screens with different active steps. Score factual status, correct target, duplicate actions and confirmed step completion. Plan holds, strategic routing and choosing a recovery procedure belong to upstream models. Deliver the run command, data counts and hashes, reloadable checkpoint location, measured GPU time and cost, per-behavior results, concrete failures, and any work still blocked. Release only task-owned temporary resources.
