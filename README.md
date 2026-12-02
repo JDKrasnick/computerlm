@@ -12,7 +12,8 @@ Research and implementation work toward fast, efficient computer use through per
 - [Detailed architecture](docs/architecture-v1.md): fast/slow paths, action execution, recurrent memory, prediction and synchronization.
 - [ComputerLM v1 stages](docs/implementation-plan.md#computerlm-v1-stages) — current status, training data, budgets, and what verifies each stage.
 - [Implementation and evaluation details](docs/implementation-plan.md) — curriculum, controls, and measurement.
-- [Stage 3 training plan](docs/stage-3-training-plan.md) — two-path and three-path model roles, learned handoffs, and launch gates.
+- [Stage 3 training plan](docs/stage-3-training-plan.md) — current supervised curriculum and structured model handoffs.
+- [0.8B executor training handoff](docs/executor-training-handoff.md) — data, trainer changes, and run instructions.
 - [Research map](docs/research.md): primary sources and limits of transfer to this proposal.
 
 ## Core idea

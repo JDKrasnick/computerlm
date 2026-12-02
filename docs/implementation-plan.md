@@ -82,7 +82,7 @@ The fast path must execute routine actions without a full slow-model pass. The s
 
 ### Stage 3 integration pilot
 
-The [staged training plan for both designs](stage-3-training-plan.md) specifies the checkpoint choices, latent and explicit handoff interfaces, training targets, launch gates, and development selection rule.
+The [staged training plan for both designs](stage-3-training-plan.md) specifies the current structured interfaces, training order, and development selection rule.
 
 Run one architecture comparison to test whether delegating local UI planning to an on-demand medium path lets a substantially smaller fast controller finish tasks faster and at lower compute cost per verified success.
 

@@ -1,5 +1,8 @@
 # Three-path Stage 3 preflight
 
+The [three-path architecture and Stage 1–2 readiness](../docs/three-path-stage-1-2.md)
+record the pilot design, hardware evidence, and browser-v2 review pool.
+
 The 2B planner publishes one to three semantic steps. The 0.8B executor grounds
 the current step on the latest screenshot. A guarded cursor waits for a
 distinct, settled post-action observation and advances only when it confirms
@@ -56,5 +59,4 @@ outcomes remain unscored. The planner head uses categorical fields derived
 from its training labels. Unseen targets or conditions are outside that
 checkpoint's vocabulary.
 
-The shared 27B adaptation and learned latent handoffs follow the structured
-development gates and use the shared Stage 3 schedule.
+See the [current Stage 3 plan](../docs/stage-3-training-plan.md) and [executor training handoff](../docs/executor-training-handoff.md) for the pilot contract and remaining trainer work.
