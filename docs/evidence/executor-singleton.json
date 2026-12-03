@@ -24,7 +24,7 @@
   "meter_as_of_utc": "2026-12-03T07:18:07.509882+00:00",
   "lifetime_posted_usd": "37.83205153",
   "conservative_committed_at_last_check_usd": "38.76061693333333333333333333",
-  "decision": "Frozen run 33 scored 0/24 and made zero durable writes on the held-out Django Admin development comparison. Every actual first decision used the sealed screenshot and state, and the scripted reference completed all 24. Seven cases had post-episode reload errors; database ledgers were inspected on all 24. One initial-render mismatch was recovered in a pristine browser context before inference. The remaining visual adapter arms are being evaluated on local CPU. The separate promotion panel is still sealed.",
+  "decision": "On held-out Django Admin workflows, the disabled final adapter and frozen run 33 each scored 0/24 with zero database writes and seven post-rollout reload errors. The first actions agreed on all 24 sealed resets. Across later decisions with identical pixels and state, all 202 actions agreed. Complete action histories agreed on 17/24; in the other seven the screenshot changed before an action diverged. The enabled arm is the last local measurement.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -1159,6 +1159,7 @@
     "Canberra/structural/scope/factor-probe/final34.json": "7ef426302d8a5adacebe718a1fcff2cecea82f8b76252001e3cf73d171c72530",
     "Canberra/structural/scope/django-control/reference.json": "96bcfee3f296e90af09d835d5d86fd7b13942b973fab610b4e80a7a8deb8c939",
     "Canberra/structural/scope/django-control/parent.json": "9c2bb36f3651e95b6abb5c79c716a65d9486c18a845a65be7cd1cf3b9c74ce3a",
+    "Canberra/structural/scope/django-control/off.json": "f3dcfc654a92a5b07dd60414b38447c565770997007c48956f9d0f563bc73dbb",
     "Canberra/structural/scope/vision-weight-inventory.json": "3d7d0bd9ef61e3a3c24ba65d6cccdd616b4becf1a6789302ac98fdb4177b5c34",
     "Canberra/paired-campaign/campaign-cap.json": "5c9da0cbc7ab61c0fb1260662ac94405dc44d48fbb2eaae5773119ca6a5afce8",
     "Canberra/paired-campaign/dispatch.py": "5efb5cf91363076258f9f30111e40acf9f50be870475ff55e178f8e156113cdb",
@@ -1794,6 +1795,13 @@
         "durable_writes": 0,
         "cases_with_errors": 7,
         "receipt": "Canberra/structural/scope/django-control/parent.json"
+      },
+      "off": {
+        "verified": 0,
+        "cases": 24,
+        "durable_writes": 0,
+        "cases_with_errors": 7,
+        "receipt": "Canberra/structural/scope/django-control/off.json"
       }
     }
   },
