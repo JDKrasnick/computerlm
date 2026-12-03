@@ -19,7 +19,7 @@
   "meter_as_of_utc": "2026-12-03T05:02:40.651929+00:00",
   "lifetime_posted_usd": "32.70486625",
   "conservative_committed_at_last_check_usd": "33.54900331888888888888888889",
-  "decision": "Checkpoint 30 tied checkpoint 28 at 27/36 and 11/18 complete pairs, with 31 total committed writes and zero cases with multiple writes. The executor-role audit identified follow-up commit supervision under an unchanged transaction objective. The next paid fit is on hold until its decision-level filtering and runtime step guidance have been verified. The independent panel remains sealed.",
+  "decision": "The run 30 audit matched all 753 training rows and verified 526 distinct screenshot hashes. Wording identified 444 workflow objectives, 202 compound instructions with no active step, and 107 possibly local instructions. Of those 107, four had previous visual review. All 753 rows are excluded from automatic reuse. The 80 follow-up commit labels and seven prepared commit examples require particular attention. Future training must supply the local instruction and match the deployed state construction. Retain the frozen objective-only confirmation as a downstream diagnostic. Measure executor promotion on the same cases with a separately sealed plan and externally controlled active step; compare all seven original floors before chunk training.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -587,7 +587,18 @@
         ],
         "context": "The script had selected the record. It supervised clicking the final commit control while the model still saw the transaction goal."
       },
-      "decision": "Exclude run 30 from claims of executor-only training. Review every replay group for the supplied active step, including inherited compound objectives. Provide explicit planner steps at training and runtime or exclude ambiguous rows. Unscoped multi-step workflow scores are downstream diagnostics."
+      "decision": "Exclude run 30 from claims of executor-only training. Review every replay group for the supplied active step, including inherited compound objectives. Provide explicit planner steps at training and runtime or exclude ambiguous rows. Unscoped multi-step workflow scores are downstream diagnostics.",
+      "disposition_sha256": "1c71f18cf0624532b1dc1c86ebdee35986f6bd07032d902ae22509fb310c7a48",
+      "report_sha256": "1b11c0c20ad9d07de04fb475585fcd8b5e7fbd8a6e11e601af1bdeead58b0f6d",
+      "verified_unique_screenshots": 526,
+      "wording_categories": {
+        "workflow-only": 444,
+        "local wording": 107,
+        "compound": 202
+      },
+      "entries_available_to_optimizer": 749,
+      "automatic_reuse_excluded": 753,
+      "case_dispositions": "Canberra/structural/scope/run30-row-dispositions.json"
     }
   ]
 }
