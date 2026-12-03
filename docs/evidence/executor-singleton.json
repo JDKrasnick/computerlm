@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:22:25.177401+00:00",
-  "lifetime_posted_usd": "35.68524747",
-  "conservative_committed_at_last_check_usd": "36.91923293000000000000000000",
-  "decision": "Across all 24 distinct print and ticket cases, run 32 succeeded on 10/12 print and 12/12 ticket cases. The 11/12 figure reported for each seed block spans six print and six ticket cases. The first block is also part of the 26/30 transfer score. The static Save diagnostic remains 11/24. Run 33 is testing discrimination between the requested label and visible current status; its admitted lifetime upper bound including the independent reserve is $40.26, with $35.69 posted at admission.",
+  "meter_as_of_utc": "2026-12-03T06:27:37.529427+00:00",
+  "lifetime_posted_usd": "36.29730524",
+  "conservative_committed_at_last_check_usd": "37.44608016000000000000000000",
+  "decision": "Run 33 completed 480 updates against the admitted 1,738 active-step decisions. Training action-kind accuracy rose from 1,556 to 1,708 correct. The model's new readout estimates the requested and observed label regions from its input. A local replay compared 154 distinct development frames against all 1,049 training frames and found zero identical images. Four of 189 replays differed on an observation or side effect. Linux per-step frame bytes were unavailable for that check. The matched browser test is running.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -945,6 +945,7 @@
     "Canberra/paired-campaign/structural32-identity-structural-grounding.json": "6f1ee3caf8b2166fb2d781dd9d67e2ddccb056b9c419a3b317df37b00026081c",
     "Canberra/paired-campaign/structural32-identity-structural-indexed-broad.json": "e2e340adec1ad14cdf531fcd66d699690c7ee6bc0dd0ecb6bf3bdfed053a593e",
     "Canberra/paired-campaign/structural32-identity-diagnostic.json": "decf3d37d6a6921518839f17aceffb3238cfd082d3fcfcf053dece17986e31b7",
+    "Canberra/paired-campaign/structural33-evidence-structural-evidence.json": "bf64f9f56fae5254c326fb66494f9cadd335a501b95c7f7c3a4916db79c71449",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
@@ -1244,7 +1245,17 @@
     {
       "run": "structural33-evidence",
       "parent": "structural32-identity",
-      "admission": "Canberra/structural/scope/structural33-evidence-admission.json"
+      "admission": "Canberra/structural/scope/structural33-evidence-admission.json",
+      "fit": "Canberra/paired-campaign/structural33-evidence-structural-evidence.json",
+      "measurements": {
+        "checkpoint_sha256": "41e8a8b2dc3e324399840688c823049186cfe8f9bd90012da2b9bd41182f95f2",
+        "updates": 480,
+        "samples": 1738,
+        "actual_input_groups": 1738,
+        "actual_conflicts": 0,
+        "changed_lora": 0,
+        "pack": "f81b8e8ddb1f270f1c7fb289ca64b7cc75612ceac97f7afe6f74808bcdf7f581"
+      }
     }
   ],
   "teacher_reached_phase_diagnostics": [
