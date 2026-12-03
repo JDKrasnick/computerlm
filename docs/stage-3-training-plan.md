@@ -185,12 +185,15 @@ The structural development panel has 36 live cases from three sites and 18 match
 | structural28-roles-gate | 27/36 | 25/36 | 9/18 | 0/36 | Unmeasured |
 | structural28-roles | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
 | structural29-phase | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
+| structural30-swaps | 28/36 | 27/36 | 11/18 | 0/36 | Unmeasured |
 
 The first confirmation of checkpoint 15 yielded 33/36 completions, 15/18 complete pairs and two cases with repeated writes. On the separate 24-case confirmation of checkpoint 19, run 10 completed 1/24 and checkpoint 19 completed 4/24, with 0/12 complete pairs for each. Multiple-write cases fell from 13 to one. Both panels were retired after review.
 
-The user raised the lifetime cap to $50 before run 30. At the change, $32.70486625 had posted, with conservative exposure of $33.65704898. Reserving $0.30 for independent confirmation left $16.04295102 available for dispatch. Checkpoints 28 and 29 both chose the correct first control on 29/36 development starts and the commit control on 19/24 teacher-selected states. Both missed the 14/18 development pair threshold. Continue the singleton campaign under one controller. After independent promotion, freeze the checkpoint and charge subsequent chunk and MTP experiments to the same $50 total.
+Run 30's 753 click targets carried a goal, bindings and the previous receipt. Of 80 follow-up commit labels under the original transaction goal, four were skipped by the frozen action selector. The other 76 were available to train the pointer without a supplied active commit step. Keep run 30 as a diagnostic. Require each later fit to identify its supplied step and demonstrate equivalent runtime guidance, including the planner's ownership of retries and step changes.
 
-Metered lifetime spend at 2026-12-03 04:57:57 UTC was $32.70 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+Checkpoint 30 tied checkpoint 28 at 27/36 and 11/18 complete pairs, with 31 total committed writes and zero cases with multiple writes. The executor-role audit identified follow-up commit supervision under an unchanged transaction objective. The next paid fit is on hold until its decision-level filtering and runtime step guidance have been verified. The independent panel remains sealed.
+
+Metered lifetime spend at 2026-12-03 05:02:40 UTC was $32.70 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.

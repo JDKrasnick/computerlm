@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T04:57:57.356841+00:00",
+  "meter_as_of_utc": "2026-12-03T05:02:40.651929+00:00",
   "lifetime_posted_usd": "32.70486625",
-  "conservative_committed_at_last_check_usd": "33.65704898333333333333333334",
-  "decision": "The user raised the lifetime cap to $50 before run 30. At the change, $32.70486625 had posted, with conservative exposure of $33.65704898. Reserving $0.30 for independent confirmation left $16.04295102 available for dispatch. Checkpoints 28 and 29 both chose the correct first control on 29/36 development starts and the commit control on 19/24 teacher-selected states. Both missed the 14/18 development pair threshold. Continue the singleton campaign under one controller. After independent promotion, freeze the checkpoint and charge subsequent chunk and MTP experiments to the same $50 total.",
+  "conservative_committed_at_last_check_usd": "33.54900331888888888888888889",
+  "decision": "Checkpoint 30 tied checkpoint 28 at 27/36 and 11/18 complete pairs, with 31 total committed writes and zero cases with multiple writes. The executor-role audit identified follow-up commit supervision under an unchanged transaction objective. The next paid fit is on hold until its decision-level filtering and runtime step guidance have been verified. The independent panel remains sealed.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -314,6 +314,24 @@
         11
       ],
       "retention_receipt": "Canberra/paired-campaign/structural29-phase-retention.json"
+    },
+    {
+      "checkpoint": "structural30-swaps",
+      "sha256": "0f2e1c2f9c5ced96dfada2c15eb2c0b110f10fd0f3c7029999decd08ef84766b",
+      "transfer_receipt": "Canberra/paired-campaign/structural30-swaps-structural-dev.json",
+      "first": 28,
+      "exact": 27,
+      "acknowledgement": 27,
+      "multiple": 0,
+      "verified": 27,
+      "cases": 36,
+      "both": 11,
+      "pairs": 18,
+      "families": {
+        "listening": 7,
+        "roster": 8,
+        "holdings": 12
+      }
     }
   ],
   "independent_reviews": [
@@ -449,6 +467,7 @@
     "Canberra/paired-campaign/structural28-roles-retention.json": "2e6d280b71203a19b96dd59d7de9d4554ad2c9b37cf787f8585878c1280420a5",
     "Canberra/paired-campaign/structural29-phase-structural-dev.json": "e471fbfedcba3318ad2f65539c25e99fa714aa82ad5bce479ee0cdeb4f3b5c8a",
     "Canberra/paired-campaign/structural29-phase-retention.json": "9d2c12cb1fbc5455dfe991a27b756ee1b1185082a6cc227b507a081c422a5cb7",
+    "Canberra/paired-campaign/structural30-swaps-structural-dev.json": "6e56cad1d9d5fdb84779e92226845ea8334faeacac08707277ecc65d55ee8a4a",
     "Canberra/paired-campaign/prep01-prepare.json": "39c759f85565923e49c8d2cd657007a27f040d7e6e532b47fae276a16000069f",
     "Canberra/paired-campaign/paired11-focus-fit.json": "b390d0a83f61e68b71e8c0aa04fefb3890e6d7f82a19bc9945ee44976ea82991",
     "Canberra/paired-campaign/paired11-control-fit.json": "bddd9e290a464b00e20234a90fe829a851fadd3413838e5b10debd7532836d15",
@@ -512,6 +531,7 @@
     "Canberra/paired-campaign/structural28-roles-structural-roles.json": "0f31a3f2d12259d6f13f501cbcd7d92d09447f7dae7b637a6798a18f7aee190a",
     "Canberra/paired-campaign/structural29-phase-structural-phase.json": "a76e1bdb0e3a714a54da3dfd2bc2ad2eac0e3771f28ba9a7231a8310e11753cf",
     "Canberra/paired-campaign/structural28-29-attribution-structural-stages.json": "af82575808b3b9925ab402d68e8f03c65c2e3e43c3b08f3bffbecb50f389e24a",
+    "Canberra/paired-campaign/structural30-swaps-structural-crossed.json": "b461c97967c74ff210350af4bb1ab3e17dff86ab947bb08e1ed02cfc02a5baac",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
@@ -522,5 +542,52 @@
     "Canberra/paired-campaign/41-paired19-data-fast-ack.log": "cc4ca8e7a49657f5cedb03396d39d8c8b9d4d339bd7a99ab07439d22de91ab2f",
     "Canberra/paired-campaign/50-structural20-pairs-structural-fit.log": "9a810e8d53c07fb5cec2cc69ecb36bf2a7f3a8e76f2b7ecc69563d1b437a7bb8",
     "Canberra/paired-campaign/76-structural27-feedback-structural-feedback.log": "f86320e481a40cfd92d34c75f519ba55aa90960ada36ccf9a88761cc2362310d"
-  }
+  },
+  "executor_role_audits": [
+    {
+      "run": "structural30-swaps",
+      "adapter_sha256": "0f2e1c2f9c5ced96dfada2c15eb2c0b110f10fd0f3c7029999decd08ef84766b",
+      "train_manifest": "Canberra/structural/scope/run30-train.json",
+      "train_sha256": "3a3dd0115f5d7a06179b082cabcc767c8bb4c35aab8ff8b06463c9b761dac142",
+      "groups": {
+        "quartet": 192,
+        "follow": 80,
+        "old-pair": 176,
+        "broad": 150,
+        "chains": 75,
+        "delays": 80
+      },
+      "target_kinds": {
+        "click": 753
+      },
+      "model_visible_state_fields": [
+        "bindings",
+        "goal",
+        "last_receipt"
+      ],
+      "explicit_plan_or_active_index": 0,
+      "follow_commit_rows": 80,
+      "follow_rows_skipped_by_frozen_parent": 4,
+      "follow_rows_available_to_pointer_fit": 76,
+      "example": {
+        "screenshot_sha256": "6fe8eaddd541a6467a21e74386d42e535156240afa72e9b90d95c96e7bf6de75",
+        "model_state": {
+          "bindings": {},
+          "goal": "Schedule Foxglove.",
+          "last_receipt": [
+            "click",
+            702,
+            376
+          ]
+        },
+        "teacher_action": [
+          "click",
+          132,
+          255
+        ],
+        "context": "The script had selected the record. It supervised clicking the final commit control while the model still saw the transaction goal."
+      },
+      "decision": "Exclude run 30 from claims of executor-only training. Review every replay group for the supplied active step, including inherited compound objectives. Provide explicit planner steps at training and runtime or exclude ambiguous rows. Unscoped multi-step workflow scores are downstream diagnostics."
+    }
+  ]
 }
