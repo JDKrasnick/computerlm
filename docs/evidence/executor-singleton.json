@@ -21,10 +21,10 @@
       "basis": "Direct user raised lifetime only for later-phase headroom; $8 post-pass and $0.30 review ring-fenced. Final singleton stays $2.96 inclusive, one attempt."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:50:15.518452+00:00",
-  "lifetime_posted_usd": "36.89963824",
-  "conservative_committed_at_last_check_usd": "37.89868283444444444444444444",
-  "decision": "The final upper-vision candidate entered its single paid fit. The prefit seal covers 96 instruction pairs from Flask-Admin and Bootstrap, 192 decisions and 83 distinct packed screenshots. Within every pair the entire plan, screenshot, bindings and prior done command were identical. Only the published index and its current instruction changed, requiring a different action. The independent Django development reference completed 24/24 before inspection of learned predictions. The frozen loader matched on 6/6 smoke cases. The final subtotal and independent promotion criteria remain fixed.",
+  "meter_as_of_utc": "2026-12-03T06:52:06.331890+00:00",
+  "lifetime_posted_usd": "36.93232001",
+  "conservative_committed_at_last_check_usd": "37.93978519111111111111111111",
+  "decision": "The final upper-vision experiment ran once and completed 96/96 optimizer updates. Four low-rank factors for the final attention input and output projections changed, comprising 18,432 trainable scalars. On the unchanged objective, successive non-overlapping 16-update median losses were 1.282, 1.660, 1.041, 1.056, 1.210 and 1.080. The last four fluctuate without a sustained decline. These are training losses on different matched examples; the adapter-on/off browser behavior decides transfer.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -1040,6 +1040,7 @@
     "Canberra/paired-campaign/structural32-identity-diagnostic.json": "decf3d37d6a6921518839f17aceffb3238cfd082d3fcfcf053dece17986e31b7",
     "Canberra/paired-campaign/structural33-evidence-structural-evidence.json": "bf64f9f56fae5254c326fb66494f9cadd335a501b95c7f7c3a4916db79c71449",
     "Canberra/paired-campaign/structural33-evidence-structural-indexed-broad.json": "f4db042cc66f7e949c8d00f9987d51f82fb39a4f569adc763ccb810c2bfcede5",
+    "Canberra/paired-campaign/structural34-upper-vision-structural-upper.json": "435812752bb7ad170dec5ea38c63363c6e36774d586d9d695628d0de3c5cd997",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
@@ -1389,7 +1390,76 @@
     {
       "run": "structural34-upper-vision",
       "parent": "structural33-evidence",
-      "admission": "Canberra/structural/scope/structural34-upper-vision-admission.json"
+      "admission": "Canberra/structural/scope/structural34-upper-vision-admission.json",
+      "fit": "Canberra/paired-campaign/structural34-upper-vision-structural-upper.json",
+      "measurements": {
+        "checkpoint_sha256": "78fa0916396cb12ba97c3f7b01180c281eae5b744b412f92297fdc1fefe3f7b3",
+        "updates": 96,
+        "samples": 192,
+        "actual_input_groups": 186,
+        "actual_conflicts": 0,
+        "changed_lora": 0,
+        "pack": "066b1cb1c2daeb0c48d00b763cbc311e002f1c09a0c87124a3e6f3d9c3f0fe63"
+      },
+      "trainable_scalars": 18432,
+      "vision_factors": {
+        "model.visual.blocks.11.attn.proj.down": {
+          "final": "390797ce1ffc40ac1dbc59e790453354b5661edf882062d21d426418854aeb7c",
+          "gradient_max": 4.15388298034668,
+          "initial": "beef6785a41c92b2f93d74cbb20cff274fa5b25c92bbcb6e4642730bba7a499f",
+          "l2": 0.41773006319999695,
+          "shape": [
+            4,
+            768
+          ]
+        },
+        "model.visual.blocks.11.attn.proj.up": {
+          "final": "238a58802ac8b409f80abf0708b1beb22e9b2c37a5a01301c4b9aecde977b292",
+          "gradient_max": 25.683109283447266,
+          "initial": "f3cc103136423a57975750907ebc1d367e2985ac6338976d4d5a439f50323f4a",
+          "l2": 0.20351386070251465,
+          "shape": [
+            768,
+            4
+          ]
+        },
+        "model.visual.blocks.11.attn.qkv.down": {
+          "final": "19e09e76441a1c404a620b5eaacfd8dce2b5e2af132664410812cba2b4382e90",
+          "gradient_max": 6.239274978637695,
+          "initial": "d455afc06327886fecb3b8363611ed6c3933f6e732fd6781bb2bb26ba5a38c5d",
+          "l2": 0.24922697246074677,
+          "shape": [
+            4,
+            768
+          ]
+        },
+        "model.visual.blocks.11.attn.qkv.up": {
+          "final": "1a9fe2cbb8546a15ccdfde877fa8756cc5bb1e3d2040eee9c337eeb98d5bfcf4",
+          "gradient_max": 18.81125831604004,
+          "initial": "1c0273095382988333e2f2b5ae487cea460737ed9be65cbad9c5de537f95bf75",
+          "l2": 0.27471280097961426,
+          "shape": [
+            2304,
+            4
+          ]
+        }
+      },
+      "median_loss_per_16_updates": [
+        1.2824470922350883,
+        1.6604819893836975,
+        1.0409269779920578,
+        1.0556880496442318,
+        1.2102083712816238,
+        1.080466652289033
+      ],
+      "median_gradient_norm_per_16_updates": [
+        2.5963079929351807,
+        4.839382648468018,
+        5.276475191116333,
+        7.256422758102417,
+        8.234418630599976,
+        8.94935131072998
+      ]
     }
   ],
   "teacher_reached_phase_diagnostics": [
