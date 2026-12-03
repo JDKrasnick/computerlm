@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T05:51:27.354185+00:00",
-  "lifetime_posted_usd": "34.49971756",
-  "conservative_committed_at_last_check_usd": "35.75514931444444444444444444",
-  "decision": "The routing-only control restored run 28's standalone retention of 45/48 ordered, 104/108 familiar and 11/12 chain cases. All 168 individual pass/fail outcomes agree with run 28. Routing the indexed planner interface to the run 31 head required zero learned weight changes. Its guided browser and 40-case indexed broad comparisons are pending.",
+  "meter_as_of_utc": "2026-12-03T05:54:02.573807+00:00",
+  "lifetime_posted_usd": "34.58122579",
+  "conservative_committed_at_last_check_usd": "35.76314843111111111111111111",
+  "decision": "The routing-only control retained all 36 guided action traces and side effects from run 31, including 24/36 strict completions, 9/18 complete pairs and zero duplicate writes. It also matched run 28 on all 168 standalone retention cases. It is the strongest retention-passing development checkpoint to date. Its 4/12 on listening and 9/18 complete pairs keep the independent panel sealed.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -504,6 +504,56 @@
       "retention_receipt": "Canberra/paired-campaign/structural28-roles-retention.json"
     },
     {
+      "checkpoint": "structural31-indexed",
+      "sha256": "d107b2fd5d83ba04f7b5bb85a66c61695892a523ece294843a42710913ec242b",
+      "manifest": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
+      "receipt": "Canberra/paired-campaign/structural31-indexed-structural-scoped.json",
+      "references": {
+        "intermediate_done": 24,
+        "factual_intermediate_done": 24,
+        "first": 36,
+        "exact": 36,
+        "acknowledgement": 36,
+        "verified": 36,
+        "excess_writes": 0,
+        "intermediate_status_error": 0,
+        "multiple": 0,
+        "cases": 36,
+        "both": 18,
+        "pairs": 18,
+        "families": {
+          "listening": 12,
+          "roster": 12,
+          "holdings": 12
+        }
+      },
+      "rows": {
+        "intermediate_done": 24,
+        "factual_intermediate_done": 18,
+        "first": 30,
+        "exact": 24,
+        "acknowledgement": 24,
+        "verified": 24,
+        "excess_writes": 0,
+        "intermediate_status_error": 6,
+        "multiple": 0,
+        "cases": 36,
+        "both": 9,
+        "pairs": 18,
+        "families": {
+          "listening": 4,
+          "roster": 8,
+          "holdings": 12
+        }
+      },
+      "retention": [
+        45,
+        104,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural31-indexed-retention.json"
+    },
+    {
       "checkpoint": "structural31-stepstatus",
       "sha256": "6fe8ac052e128ff11612e46f2a25327a2057ecc6fdbbf31ef07d7c2b20731cb0",
       "manifest": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
@@ -715,6 +765,8 @@
     "Canberra/paired-campaign/goal-browser-h200-10-focus-resumed-structural-scoped.json": "e20770b166e549543217e53fc7fc91d5d761f70df688bfcbc2ea0998615c600b",
     "Canberra/paired-campaign/paired19-conditional-structural-scoped.json": "bfba039c79b9fed4420e6c397257dd9fb0006ade7a321bf810dd88091f3ab29f",
     "Canberra/paired-campaign/structural28-roles-structural-scoped.json": "5c856fc0a3f0b2e165cbff0cf2aef17be55ec947ef26f1f813f6abd5dfa89d3a",
+    "Canberra/paired-campaign/structural31-indexed-structural-scoped.json": "8573fed54f38aa276275bcf271d4f2bb92a54df52fffdcacbd103e3458643f50",
+    "Canberra/paired-campaign/structural31-indexed-retention.json": "c1c5cd0827f0880344626518c1df88668a608ca7cdc3cb19dd2f9906982f3bae",
     "Canberra/paired-campaign/structural31-stepstatus-structural-scoped.json": "80f03308e732d74d42683e8b6b41228e70d3cb344542868f308ff5f87eccfe41",
     "Canberra/paired-campaign/prep01-prepare.json": "39c759f85565923e49c8d2cd657007a27f040d7e6e532b47fae276a16000069f",
     "Canberra/paired-campaign/paired11-focus-fit.json": "b390d0a83f61e68b71e8c0aa04fefb3890e6d7f82a19bc9945ee44976ea82991",
@@ -781,7 +833,6 @@
     "Canberra/paired-campaign/structural28-29-attribution-structural-stages.json": "af82575808b3b9925ab402d68e8f03c65c2e3e43c3b08f3bffbecb50f389e24a",
     "Canberra/paired-campaign/structural30-swaps-structural-crossed.json": "b461c97967c74ff210350af4bb1ab3e17dff86ab947bb08e1ed02cfc02a5baac",
     "Canberra/paired-campaign/structural31-stepstatus-structural-status.json": "e63bc3eb7494904b491ba2d9ffaee6f9d0d47bffbc9650aac015b3b19178f4fc",
-    "Canberra/paired-campaign/structural31-indexed-retention.json": "c1c5cd0827f0880344626518c1df88668a608ca7cdc3cb19dd2f9906982f3bae",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",

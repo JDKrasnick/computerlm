@@ -195,6 +195,7 @@ On these same development resets, the upstream plan now supplies the current ste
 | goal-browser-h200-10-focus-resumed | 1/36 | 0/36 | 0/36 | 0/36 | 0/18 | 11/36 | 3/36 |
 | paired19-conditional | 16/36 | 4/36 | 1/36 | 1/36 | 0/18 | 3/36 | 1/36 |
 | structural28-roles | 31/36 | 13/36 | 15/36 | 12/36 | 5/18 | 17/36 | 21/36 |
+| structural31-indexed | 30/36 | 24/36 | 24/36 | 24/36 | 9/18 | 6/36 | 0/36 |
 | structural31-stepstatus | 30/36 | 24/36 | 24/36 | 24/36 | 9/18 | 6/36 | 0/36 |
 
 The first confirmation of checkpoint 15 yielded 33/36 completions, 15/18 complete pairs and two cases with repeated writes. On the separate 24-case confirmation of checkpoint 19, run 10 completed 1/24 and checkpoint 19 completed 4/24, with 0/12 complete pairs for each. Multiple-write cases fell from 13 to one. Both panels were retired after review.
@@ -203,9 +204,9 @@ Run 30's 753 click targets carried a goal, bindings and the previous receipt. Of
 
 Schedule a new singleton fit only when paired browser traces identify an executor error, a concrete intervention and an affordable matched comparison. Stop fitting and release remaining funds when those conditions fail. Once a candidate clears guided development (27/36, 6/12 per family, 14/18 pairs and zero duplicate writes) and retention, send its frozen adapter to the independent reviewer. Independent promotion requires 18/24, 4/8 per family, 9/12 pairs, zero duplicate writes and retention of 44/48, 104/108 and 10/12. A pass freezes singleton fitting and releases remaining funds for learned same-step chunks ending in `request_frame`, followed by three-token MTP verification and measured end-to-end latency for a selected chunk policy. All phases share one $50 lifetime budget.
 
-The routing-only control restored run 28's standalone retention of 45/48 ordered, 104/108 familiar and 11/12 chain cases. All 168 individual pass/fail outcomes agree with run 28. Routing the indexed planner interface to the run 31 head required zero learned weight changes. Its guided browser and 40-case indexed broad comparisons are pending.
+The routing-only control retained all 36 guided action traces and side effects from run 31, including 24/36 strict completions, 9/18 complete pairs and zero duplicate writes. It also matched run 28 on all 168 standalone retention cases. It is the strongest retention-passing development checkpoint to date. Its 4/12 on listening and 9/18 complete pairs keep the independent panel sealed.
 
-Metered lifetime spend at 2026-12-03 05:51:27 UTC was $34.50 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+Metered lifetime spend at 2026-12-03 05:54:02 UTC was $34.58 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.
