@@ -120,7 +120,7 @@
         "id": "ap-YC494tDbe0EYftf95hx09J",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.04794829",
+        "metered_at_last_dispatch": "0.04794828",
         "bound": "0.1850406666666666666666666667"
       }
     ]
@@ -184,7 +184,7 @@
         "id": "ap-TvAoWd2Y1boPbfSWkZovMp",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.04436977",
+        "metered_at_last_dispatch": "0.04436978",
         "bound": "0.1850406666666666666666666667"
       }
     ]
@@ -443,7 +443,7 @@
         "id": "ap-qyGL4xTCRzCyNGq0bwXtaX",
         "job": "structural-control",
         "rc": 0,
-        "metered_at_last_dispatch": "0.75031870",
+        "metered_at_last_dispatch": "0.75031869",
         "bound": "1.968921777777777777777777778"
       },
       {
@@ -579,7 +579,7 @@
         "id": "ap-tcNkSHVqick6bsfM18oLHI",
         "job": "structural-router",
         "rc": 0,
-        "metered_at_last_dispatch": "0.36425247",
+        "metered_at_last_dispatch": "0.36425248",
         "bound": "1.113872888888888888888888889"
       },
       {
@@ -655,7 +655,7 @@
         "id": "ap-tqslnnZjIcbNb6yVaggMmf",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.07365972",
+        "metered_at_last_dispatch": "0.07365973",
         "bound": "0.1850406666666666666666666667"
       }
     ]
@@ -994,7 +994,7 @@
         "id": "ap-WeDHGjn6GyxJbhW04hdEK0",
         "job": "structural-boundary",
         "rc": 0,
-        "metered_at_last_dispatch": "0.28900886",
+        "metered_at_last_dispatch": "0.28900885",
         "bound": "0.9811928888888888888888888889"
       },
       {
@@ -1073,22 +1073,109 @@
         "id": "ap-UfrunYbnwKJjz8jAv0qw27",
         "job": "structural-settlement",
         "rc": 0,
-        "metered_at_last_dispatch": "0.77840867",
+        "metered_at_last_dispatch": "0.77840866",
         "bound": "1.674077333333333333333333333"
       },
       {
         "id": "ap-UzCnpdb0hnqZUNZMby0SOY",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.05712011",
+        "metered_at_last_dispatch": "0.05712012",
         "bound": "0.1850406666666666666666666667"
       },
       {
         "id": "ap-0kY3KcV30blRcHjumYTey4",
         "job": "retired-review",
         "rc": 0,
-        "metered_at_last_dispatch": "0.01741644",
+        "metered_at_last_dispatch": "0.02735911",
         "bound": "0.208534"
+      }
+    ]
+  },
+  "structural48-projected": {
+    "checkpoint": "02bfb87fcfffee19bca35f80da43c9841ecba569ef22dfe65e020224832e9554",
+    "parent": "2d383a3ac341292c62386dc4c5528e2805122e932d4474226e5bdf97b2ada7d2",
+    "volume": "computerlm-stage3b-executor/structural48-projected/run/adapter.pt",
+    "train_manifest": "13d19aad931606be654edf1ab80ff73137a18087be3c72bd3cf9e43806cb8c9a",
+    "inputs": "8fd1b91bdef70dd4a8bbdbbdb42a77ded4eef6f54c594e7b8b2bd31fdbc7ac58",
+    "samples": 2128,
+    "updates": 1,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 478.09950012,
+    "strict": {
+      "cases": 36,
+      "verified": 32,
+      "original": 32,
+      "both": 14,
+      "pairs": 18,
+      "first": 35,
+      "exact": 32,
+      "ack": 32,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 23,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 11,
+        "listening": 10,
+        "roster": 11
+      },
+      "failures": {
+        "verified": 32,
+        "advanced without visible requested selection": 1,
+        "no durable write": 3
+      }
+    },
+    "selected_threshold": 0.0,
+    "actual_question_sha": "0dd9509de04719914562963dc469ff59d4227d8d8160d8cf8e8eec29bee26378",
+    "retired_panel_development": {
+      "verified": 16,
+      "both": 6,
+      "multiple": 0,
+      "extra": 0,
+      "first": 19,
+      "families": {
+        "field-service": 8,
+        "excursions": 2,
+        "invoice-desk": 6
+      }
+    },
+    "source_receipts": {
+      "structural/scope/structural48-projected-admission.json": "cb66eeb0f58dce856cedada5bcbc80745e7d752ea09d53cb8804a8cdeeb5dd28",
+      "paired-campaign/structural48-projected-structural-projected.json": "641c71e47d69a5c26be1de8b42ea534ae23275b88b696ceb28287e78ee399dc7",
+      "structural/scope/structural48-projected-strict.json": "4804db261dd9bd378a0226ae95015e1f8a0854991e3f64e88d68ac08850585c0",
+      "paired-campaign/structural48-projected-structural-scoped.json": "f464a3c0fc2b4154c0b1cc09429e3e4ea125e80f211aead85eba12747efeb945",
+      "paired-campaign/structural48-projected-retired-review.json": "e99863bc012dcd6a608a800d50ad33600c6fcf65499f5da2ec7e05dec4aa6ed7"
+    },
+    "jobs": [
+      {
+        "id": "ap-I7XrLkvWzYCWutVfK9d8V9",
+        "job": "structural-projected",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.74129701",
+        "bound": "1.349748444444444444444444444"
+      },
+      {
+        "id": "ap-bK9tSY85ojOC7eKkEKC3Ex",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.04181116",
+        "bound": "0.1850406666666666666666666667"
+      },
+      {
+        "id": "ap-R86xbW4d3Mn8sapyMlrSLG",
+        "job": "retired-review",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.01145768",
+        "bound": "0.208534"
+      },
+      {
+        "id": null,
+        "job": "retention",
+        "rc": null,
+        "metered_at_last_dispatch": null,
+        "bound": "1.113872888888888888888888889"
       }
     ]
   }
