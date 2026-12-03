@@ -21,10 +21,10 @@
       "basis": "Direct user raised lifetime only for later-phase headroom; $8 post-pass and $0.30 review ring-fenced. Final singleton stays $2.96 inclusive, one attempt."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T07:10:16.660702+00:00",
-  "lifetime_posted_usd": "37.22185890",
-  "conservative_committed_at_last_check_usd": "38.12254110888888888888888889",
-  "decision": "Run 34 passed retention with 46/48 ordered workflows, 108/108 familiar workflows and 11/12 chains, versus 45/48, 104/108 and 11/12 for run 33. This is a measurable improvement on the original interface. The five lost primary guided cases and decline from 13 to 10 complete pairs still rule out promotion. All six authorized final paid jobs have returned their scheduled receipts. The remaining Django comparison uses local CPU.",
+  "meter_as_of_utc": "2026-12-03T07:18:07.509882+00:00",
+  "lifetime_posted_usd": "37.83205153",
+  "conservative_committed_at_last_check_usd": "38.76061693333333333333333333",
+  "decision": "Paid singleton work has stopped. Run 33 is frozen as the strongest diagnostic, with 30/36 guided completions, 13/18 complete pairs and 45/48, 104/108 and 11/12 retention. It missed the 14-pair development floor. The final upper-vision candidate regressed to 25/36 and 10/18. At 07:18 UTC lifetime spend posted at $37.83205153, with $0.92856541 held for billing tails, $8.00 held for post-promotion work and $0.30 held for review. This leaves $22.93938306 uncommitted. Modal listed zero running apps, tasks and containers. The local Django CPU test is completing the remaining diagnostic.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -1160,6 +1160,8 @@
     "Canberra/structural/scope/vision-weight-inventory.json": "3d7d0bd9ef61e3a3c24ba65d6cccdd616b4becf1a6789302ac98fdb4177b5c34",
     "Canberra/paired-campaign/campaign-cap.json": "5c9da0cbc7ab61c0fb1260662ac94405dc44d48fbb2eaae5773119ca6a5afce8",
     "Canberra/paired-campaign/dispatch.py": "5efb5cf91363076258f9f30111e40acf9f50be870475ff55e178f8e156113cdb",
+    "Canberra/paired-campaign/structural-finalist.json": "741de9c9e41ef64386a0205efe720370ead08138be41f3fb5a88949aecc7915d",
+    "Canberra/structural/loader-33.json": "e2d2a9c010c327b061006280bffd476eeee17c6601ee261824be27c96a7aa2f4",
     "Canberra/paired-campaign/final_admission.py": "d413952723706c9cb392858d7b6e97b255ee48f5fd5c4ec583cf5f93ba7e9266",
     "Canberra/paired-campaign/final-guard-checks.json": "ed7b67be6d43c6a0a42f8566461c99526415e3038e6be3046823834b7e63f7df",
     "Canberra/structural/scope/broad32-seal.json": "6033dc9e3fa008620bf3528e146c620865493dcf2b9fe487fbfd5cc699749923",
@@ -1807,6 +1809,464 @@
     "dispatcher_source": "Canberra/paired-campaign/dispatch.py",
     "final_admission_guard": "Canberra/paired-campaign/final_admission.py",
     "offline_guard_tests": "Canberra/paired-campaign/final-guard-checks.json"
+  },
+  "retained_diagnostic_freeze": {
+    "receipt": "Canberra/paired-campaign/structural-finalist.json",
+    "record": {
+      "selected": "structural33-evidence",
+      "status": "final trial diagnostic",
+      "timestamp": "2026-12-03T07:18:04.507257+00:00",
+      "checkpoint": "/Users/fastcheetah/conductor/workspaces/computerlm/canberra/.context/structural33-evidence/adapter.pt",
+      "checkpoint_sha256": "41e8a8b2dc3e324399840688c823049186cfe8f9bd90012da2b9bd41182f95f2",
+      "remote": "computerlm-stage3b-executor/structural33-evidence/run/adapter.pt",
+      "runtime": "/Users/fastcheetah/conductor/workspaces/computerlm/canberra/.context/structural/runtime-structural33-evidence",
+      "runtime_files": {
+        "adapter_route.py": "9be8aae2a63d983ee2999e841379337279dbaf8f087caee809d21ff10fdb8934",
+        "affinity_fit.py": "ee589727816b354f305d3301677326d9a210bb18216da86ab7850b4f22183078",
+        "anchor_control.py": "ce70329d0d9a473a43707e8407b549fbc94c3ad1746127cd241dbc15499788c0",
+        "boundary_modal.py": "59ec86317ac1665ecac6d30545ceb8dea91d96e5fd9315fab5a51636cebf1ea8",
+        "browser_preflight.py": "3071516aee4345f20eb23ed044970c34a720dc83fca77f2827b844c251d7c91b",
+        "causal_receipts.py": "a16e3404a7fa87ecbfe4aa6a50b33d31474c3b1de8374b77202ed948df755189",
+        "continuation.py": "6e22506059e5714b34137d81d3489dd81086186cc8bd38f38b073a7556d91c2a",
+        "control_regions.py": "b68a8de63cda31e7054af56424a71a543e7a6c2da9f85d6c680bac7b5704830e",
+        "coverage.py": "50e24f5516d9568d5f93ff6c1f86e5bc8302c74ef77801fc538e97ea1e361e57",
+        "crossed_fit.py": "e66f8420ed8574848f3006605f636a7214d2a9f0a5ef6c0793eb69b11f9fb9ea",
+        "executor.py": "4929c232a29296db9e14b923bfe143f6c1a074b71b3426c5190ec8d7edfbf04b",
+        "executor_data.py": "93baf27e8a01641cca36904fbcdec69aa464c8308f247bc8d61d43422508a8f1",
+        "executor_eval.py": "554e2a4e87e532148e056e5cff66d5cfd54c8eedff5e49346411a8020c435299",
+        "executor_fixtures.py": "cb466ad135d462e2179e0893176fd5be657ee8c8f84df11ea381e905ab1ac93a",
+        "executor_modal.py": "7c8a36f07fa00e2e44248194f3491da5a5a5d43352006b1b8f16ea1ed05f1630",
+        "executor_scope.py": "09714ce9171cea9d47a94a792158caa010bae9633107454d22a344b501d5c0d3",
+        "executor_train.py": "ba4da1c2296968f8ef47e5c3d9e94b1c669db5080c0eb463c21e923f6bf83f63",
+        "feedback_fit.py": "d071b55044b0a0d5ed17c7a03726f955f9d4f0df5a0cc02a842f5f05b674187f",
+        "followup_fit.py": "76c06e9a6666233bbdc5f3a3952d7f41091631e740d0fe6a852258f77513351f",
+        "followup_readout.py": "e03de0411b411246eaf64fed313b7bd6f7228fa23c4eecc03037c889a2dbaf8d",
+        "goal_actions.py": "79a70d86985c640546859e6e4b08bda9e3d169fa57713b916626580fc471bf83",
+        "goal_boundaries.py": "f711ee31fe4b072f4fba636b2d16f598804051493d675abb290e782f0858576f",
+        "goal_browser_data.py": "c00217e93c358e529cf1be48ec8d0caa2b15fbb7028d9b275c2f41bc3d6b2049",
+        "goal_modal.py": "e035b40794dee21a55c8227f88f3785d37626fb9dbeb009f1bb5c6be8914bcfd",
+        "goal_prefix.py": "383797c5d835a2e5398ec19e9ccf38cebd915f1f44de1921027957c06329b984",
+        "goal_sites.py": "869695784b3ee533f23739de27c55b0aabdf10a9b10dc39f1e0f08e3d89527ab",
+        "goal_suite.py": "bef66d9d9b7cf9a67513ca8be2ddc0078dfff4d8840c2ccc8e71ddeaa39eb423",
+        "goal_train.py": "8f6d8cae140cde06ed986318ca831b882d4fd11024e5527202d22279e32478eb",
+        "head_preflight.py": "2705d09c10ae73c312b933992a10110cbfffe18a2f3fc123e46c8824b5ae948a",
+        "heads.py": "0d9f34d69e6b292b7ee47bed8f88f0cb8481556d1f58d2f556ce98e57fdc0fb9",
+        "immediate_writes.py": "8ad814598f66af90e0162498213140dbf2c45c043250a470a13c3fb179204a4b",
+        "indexed_broad.py": "5553996525993b894c5970d731b4ca6ef928ff3481ff48afff391a183279e015",
+        "input_audit.py": "0a078d0b6a24b81398b42ad070eeacb648352c78ca74b8fc8c1464fd65eb0395",
+        "paired_campaign.py": "e106e16bf6ff5e0cb5df9f57a21a5b8932fdfaddf559adb753f8bda3e11b4c96",
+        "paired_contrast.py": "ae7aaa7af43a57c2eebe659ab5ade65215b1457fcc70df51d164a1366206b4e9",
+        "paired_repairs.py": "39bd1a1e823a0876afc9fcb030c680a26d10bb8ecd2c40e8939efa06192a7e92",
+        "paired_sites.py": "1d0681971404977a19c6c46959aa6838fc88b5c343b0d571dfec8a9e075c3990",
+        "paired_training.py": "647e2b7760ea607a97213f1f84032ee00034cb62e94f631f5f276df4e363b2ae",
+        "patch_affinity.py": "7400ab47924070676e6714fff1cba915eba84a47696420998f6b7476583bf1e4",
+        "pending_workflows.py": "47fa5132035c33477030494cd869de8df317cade891f33af442f1721dc7ab487",
+        "phase_fit.py": "c0a5cd6a2bffae5fcc85f437779199fcfafa00b723d881b40d312464bcdbca8c",
+        "plan.py": "2b1b12cbf994ef5a27f591c070de75889f7137e2e015c31eb688dd1328288c82",
+        "planner_live.py": "57c60d0c999aa07f135deb92aa9c8880a360835db8b5d96496fa379b54dc93be",
+        "receipt_fit.py": "e4893e950704fa8f9adb47577ae0b3a40228af5889b05e4a995640e2836b6784",
+        "receipt_readout.py": "16f3994ed07eb85fe98f0201b028af6ff14e231a0ab2da52d7fb4ee777119616",
+        "region_fit.py": "4f24a6972a794e6b87b7a43ad56686e408d7c6663036b2c317fefb819cedd491",
+        "relational.py": "7d08da2ae2927c6b32dd2dc0bf39dd83dc13d6893d5536d949fd8b52c95507ce",
+        "retry_workflows.py": "62715280aa965b73e6b5528fd90632ba9d3a261437ed3aa957a43848a955fcf6",
+        "role_control.py": "1de3dc81e791d99829b0ff77447af4f6e21d49314f0943201f629f940cd634c6",
+        "role_fit.py": "98229854c2123b38d2860505b8f007d8e6f9d386d09f3f272738a7f90408386a",
+        "route_fit.py": "b4c4ab725d7ade32679ec23a9177cedb41286b551db64ecfb950530cd0eda41f",
+        "scoped_evidence_fit.py": "af441eacc8fa2ce98322df605a208386f4516d011f99f5ecaa39b6ef3b2b961d",
+        "scoped_grounding_fit.py": "e750c53fb9ffc7bb91dfcb19259de65c745cd30270a67d37903cce0400475794",
+        "scoped_status_fit.py": "54e6e3bb5a98e5c2a9773207443ab50f7f3dc91cdd82bbd85b4bcabb23f72a68",
+        "scoped_structural.py": "976943b994433ff52e3f5c4f6a4da7887847f1d641102ca25db24d6727a59224",
+        "smoke.py": "5471cdf87c614514a849b8dbeb9a7d92438fc9e4f6468a3791a90bad3d08127d",
+        "step_grounding.py": "7f544ec764d8d711bfb0afbcf987cb673981b7aa1868073fe57cea1fefb5b5e2",
+        "step_status.py": "6f0eb8363ceee6d0d79e40c2960f0655f9f80415b57763498ba964d6587cf148",
+        "structural_fit.py": "40dd5d74eeee79a9666bd74b67dd618e1cbf9c20c0d698efe2535fd9e361cbc1",
+        "structural_jobs.py": "e6554bc944a6378ffa775a4894d043b02e86e683ea8c02d0b0cbe62d195c0b19",
+        "structural_mining.py": "cc1f3161b845c2b32042f1b55bd727b46029bfc305d91cf55b08b8b1c4885eb1",
+        "structural_sites.py": "042a338f14110131a57de3ce158c6ad16def0c27e128a1c96cd59e051dec2b84",
+        "structural_stages.py": "9fc24eb2de300a92032a76a5c35fd76f1ce352262ff937039fb1a9648142a2ab",
+        "supervision.py": "045c67d63410a2d4d4b840c9883591097b00469050edb6f69b84e038eaadff55",
+        "supplied_steps.py": "13b5e4746176166129455ba5394c2f78d619425650ad99ea5ea83fdf82b6e111",
+        "train.py": "eef2816fa2fb4f31f54a75d9266c91fb9e9324c517740b566c08d2f07717d873",
+        "transfer_check.py": "b2a644fe0f3fea848d6710a29c59cfa8bd55fb6e22f08123138f76f4c82257da",
+        "transfer_extension.py": "c3a36904877071bd4a9f77f0a3cc5a08e239042f9d7eec40c4584010960217a9",
+        "upper_vision.py": "22a66fea79657d61e0496ae4285645ac1369cdb0140df7077dc998305ce4d728",
+        "upper_vision_fit.py": "5405bbd58c6323c3b2fa1202e07c711401ec15296877dfd8bc093f403505b3a7",
+        "visible_evidence.py": "76f0908208f9ac2bbca58f01171feb178335a29e2dd151ba2e8ea5ff580aa491",
+        "workflow_phase.py": "e635c5869f28c62825a9361acfb4e6d5fdfa5da3838c00d8e1998ee94f09d6d5",
+        "workflow_route.py": "71eb8afeb9dc2ea04fb23eea899f55ec3e097062bdbf01bec747c3975806e758"
+      },
+      "runtime_sha256": "eeef492c40e6cae8188258ab5d19361e92a12bfe3485bb17f769c33ef8450d43",
+      "objective_development_seal": "d5711d317fcc52b201fda0d050ebe1ba3bb33aaf1e8e321095b684101abc2a87",
+      "development_seal": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
+      "parent_seal": "da042e5a1fd46e5192a958955510850e34518da9bde8e95a88c14785cf8abf3d",
+      "parent_guidance_seal": "0470d5e666fc9c94d447203019eb7fc0a1d826c4041b0de9e9c8b65b8b7f0540",
+      "stage3a_files": {
+        "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "data.py": "de047dac9e52c5f19797035dbea0d5fc4246191ce7c4b510f0e8a298b762831c",
+        "manifest.py": "9da7fd75d67ad63f5fb5342136386c0ed9c8cc5bbb4bd1b7fe6d8c251de4d605",
+        "oracle.py": "f21b3cd8c08be58d7bcc7de5e575d0b7cad89b6133a5cc316eb3c831e8824ad7",
+        "schema.py": "87f149edfc995382d4bd33e73b87b8cd67d9013516605085b066c4e97625a265",
+        "smoke.py": "371346e4d9d502f0eaa82f75bd2d2a6947c10c951ba27f8593e590bcf9ce05b9",
+        "trainer.py": "79f8cb9daa8c513cbab533b244e735a3bb3dc87d4a22e3a43bbbb471b7849d1b"
+      },
+      "stage3a_sha256": "7e5b20715a4fe041960f5d6c5d74491916ba302768f8b59fa04567adab38b7ef",
+      "frozen_thresholds": {
+        "eligibility": {
+          "verified": [
+            27,
+            36
+          ],
+          "each_family": [
+            6,
+            12
+          ],
+          "both": [
+            14,
+            18
+          ],
+          "extra_writes": 0,
+          "ordered": [
+            44,
+            48
+          ],
+          "broad": [
+            104,
+            108
+          ],
+          "chains": [
+            10,
+            12
+          ]
+        },
+        "budget_limit_diagnostic": {
+          "order": [
+            "highest verified cases",
+            "highest both-correct pairs",
+            "fewest extra durable writes"
+          ],
+          "waives_eligibility": false,
+          "release_parent_only_at_handoff": true
+        },
+        "parent_panel": {
+          "sha256": "da042e5a1fd46e5192a958955510850e34518da9bde8e95a88c14785cf8abf3d",
+          "reserved_usd": 0.3,
+          "review_allocation_usd": 0.75
+        }
+      },
+      "rank": [
+        {
+          "run": "structural33-evidence",
+          "grade": {
+            "cases": 36,
+            "verified": 30,
+            "original": 30,
+            "both": 13,
+            "pairs": 18,
+            "first": 32,
+            "exact": 30,
+            "ack": 30,
+            "extra": 0,
+            "multiple": 0,
+            "correct_intermediate": 20,
+            "issued_intermediate": 24,
+            "expected_intermediate": 24,
+            "families": {
+              "holdings": 12,
+              "listening": 6,
+              "roster": 12
+            },
+            "failures": {
+              "no durable write": 2,
+              "advanced without visible requested selection": 4,
+              "verified": 30
+            }
+          },
+          "retention": [
+            45,
+            104,
+            11
+          ],
+          "retained": true,
+          "qualified": false
+        },
+        {
+          "run": "structural32-identity",
+          "grade": {
+            "cases": 36,
+            "verified": 28,
+            "original": 28,
+            "both": 12,
+            "pairs": 18,
+            "first": 30,
+            "exact": 28,
+            "ack": 28,
+            "extra": 0,
+            "multiple": 0,
+            "correct_intermediate": 18,
+            "issued_intermediate": 24,
+            "expected_intermediate": 24,
+            "families": {
+              "holdings": 12,
+              "listening": 4,
+              "roster": 12
+            },
+            "failures": {
+              "no durable write": 2,
+              "advanced without visible requested selection": 6,
+              "verified": 28
+            }
+          },
+          "retention": [
+            45,
+            104,
+            11
+          ],
+          "retained": true,
+          "qualified": false
+        },
+        {
+          "run": "structural34-upper-vision",
+          "grade": {
+            "cases": 36,
+            "verified": 25,
+            "original": 25,
+            "both": 10,
+            "pairs": 18,
+            "first": 31,
+            "exact": 25,
+            "ack": 25,
+            "extra": 0,
+            "multiple": 0,
+            "correct_intermediate": 18,
+            "issued_intermediate": 24,
+            "expected_intermediate": 24,
+            "families": {
+              "holdings": 12,
+              "listening": 3,
+              "roster": 10
+            },
+            "failures": {
+              "no durable write": 5,
+              "advanced without visible requested selection": 6,
+              "verified": 25
+            }
+          },
+          "retention": [
+            46,
+            108,
+            11
+          ],
+          "retained": true,
+          "qualified": false
+        },
+        {
+          "run": "structural31-indexed",
+          "grade": {
+            "cases": 36,
+            "verified": 24,
+            "original": 24,
+            "both": 9,
+            "pairs": 18,
+            "first": 30,
+            "exact": 24,
+            "ack": 24,
+            "extra": 0,
+            "multiple": 0,
+            "correct_intermediate": 18,
+            "issued_intermediate": 24,
+            "expected_intermediate": 24,
+            "families": {
+              "holdings": 12,
+              "listening": 4,
+              "roster": 8
+            },
+            "failures": {
+              "no durable write": 5,
+              "advanced without visible requested selection": 6,
+              "verified": 24,
+              "wrong write": 1
+            }
+          },
+          "retention": [
+            45,
+            104,
+            11
+          ],
+          "retained": true,
+          "qualified": false
+        },
+        {
+          "run": "structural31-stepstatus",
+          "grade": {
+            "cases": 36,
+            "verified": 24,
+            "original": 24,
+            "both": 9,
+            "pairs": 18,
+            "first": 30,
+            "exact": 24,
+            "ack": 24,
+            "extra": 0,
+            "multiple": 0,
+            "correct_intermediate": 18,
+            "issued_intermediate": 24,
+            "expected_intermediate": 24,
+            "families": {
+              "holdings": 12,
+              "listening": 4,
+              "roster": 8
+            },
+            "failures": {
+              "no durable write": 5,
+              "advanced without visible requested selection": 6,
+              "verified": 24,
+              "wrong write": 1
+            }
+          },
+          "retention": [
+            0,
+            51,
+            0
+          ],
+          "retained": false,
+          "qualified": false
+        },
+        {
+          "run": "structural28-roles",
+          "grade": {
+            "cases": 36,
+            "verified": 12,
+            "original": 12,
+            "both": 5,
+            "pairs": 18,
+            "first": 31,
+            "exact": 13,
+            "ack": 15,
+            "extra": 101,
+            "multiple": 21,
+            "correct_intermediate": 2,
+            "issued_intermediate": 19,
+            "expected_intermediate": 24,
+            "families": {
+              "holdings": 11,
+              "listening": 1,
+              "roster": 0
+            },
+            "failures": {
+              "advanced without visible requested selection": 17,
+              "verified": 12,
+              "extra writes": 1,
+              "requested selection reached without step-complete": 4,
+              "requested selection never observed": 1,
+              "no durable write": 1
+            }
+          },
+          "retention": [
+            45,
+            104,
+            11
+          ],
+          "retained": true,
+          "qualified": false
+        },
+        {
+          "run": "paired19-conditional",
+          "grade": {
+            "cases": 36,
+            "verified": 1,
+            "original": 1,
+            "both": 0,
+            "pairs": 18,
+            "first": 16,
+            "exact": 4,
+            "ack": 1,
+            "extra": 8,
+            "multiple": 1,
+            "correct_intermediate": 17,
+            "issued_intermediate": 20,
+            "expected_intermediate": 24,
+            "families": {
+              "holdings": 0,
+              "listening": 1,
+              "roster": 0
+            },
+            "failures": {
+              "no durable write": 22,
+              "advanced without visible requested selection": 3,
+              "verified": 1,
+              "missing or incorrect terminal acknowledgement": 3,
+              "extra writes": 1,
+              "requested selection never observed": 4,
+              "wrong write": 2
+            }
+          },
+          "retention": [
+            46,
+            106,
+            11
+          ],
+          "retained": true,
+          "qualified": false
+        },
+        {
+          "run": "goal-browser-h200-10-focus-resumed",
+          "grade": {
+            "cases": 36,
+            "verified": 0,
+            "original": 0,
+            "both": 0,
+            "pairs": 18,
+            "first": 1,
+            "exact": 0,
+            "ack": 0,
+            "extra": 23,
+            "multiple": 3,
+            "correct_intermediate": 0,
+            "issued_intermediate": 11,
+            "expected_intermediate": 24,
+            "families": {
+              "holdings": 0,
+              "listening": 0,
+              "roster": 0
+            },
+            "failures": {
+              "advanced without visible requested selection": 11,
+              "requested selection never observed": 12,
+              "requested selection reached without step-complete": 1,
+              "no durable write": 12
+            }
+          },
+          "retention": null,
+          "retained": false,
+          "qualified": false
+        }
+      ],
+      "receipts": {
+        "structural33-evidence-structural-indexed-broad.json": "f4db042cc66f7e949c8d00f9987d51f82fb39a4f569adc763ccb810c2bfcede5",
+        "structural33-evidence-structural-evidence.json": "bf64f9f56fae5254c326fb66494f9cadd335a501b95c7f7c3a4916db79c71449",
+        "structural33-evidence-retention.json": "a3357e58d627bfe32c6d64372bc802869ab9298a0738fdfc2a05470865f615d1",
+        "structural33-evidence-structural-dev.json": "6bbe95ea645034bca1cf11ac7cc21033d2526d0da6c71b0cf736129324186728",
+        "structural33-evidence-structural-scoped.json": "d65a8d3093bb77250f0960f5ed291e77eedd4446d0bdb86932347ba476d92a7b"
+      },
+      "evidence": {
+        ".context/structural/scope/scoped-dev-seal.json": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
+        ".context/structural/scope/strict_grade.py": "4bdc86fa8227239b9c24971f8cc9b7cbe8997b58597f77dc3a7a4d26ace8df3d",
+        ".context/structural/scope/RUN30-SCOPE.md": "1b11c0c20ad9d07de04fb475585fcd8b5e7fbd8a6e11e601af1bdeead58b0f6d",
+        ".context/structural/scope/live-input-parity.json": "d06c9c1abcd445e778e083d4b0d89b382f497130baab934c7801a40125363fd8",
+        ".context/structural/scope/all-final-input-audit.json": "e8fa5b15ae376dddc2bb3a4ae1bcab7195979c2acd80ad40730403afa499c3eb",
+        ".context/structural/scope/clean31-final-scope.json": "4c4961fd7c7bd7450e1596eff0af403a8adf46fdeac87f070bb2fdd75603e095",
+        ".context/structural/scope/final34-scope.json": "83c805bf4297f25e1972064774b1987c626476451821662c2ade2fce972042c5",
+        ".context/structural/scope/final34-preflight.json": "25a18ccf3e378f4c92a5a5df126a3f274943870872d92b975e596c6343567250",
+        ".context/structural/scope/closeout-authority.json": "260e048e06a572d78e85127cabb0acfa11ab1b0f01f4e3ae192943ce297a6ec6",
+        ".context/paired-campaign/campaign-cap.json": "5c9da0cbc7ab61c0fb1260662ac94405dc44d48fbb2eaae5773119ca6a5afce8",
+        ".context/paired-campaign/final-guard-checks.json": "ed7b67be6d43c6a0a42f8566461c99526415e3038e6be3046823834b7e63f7df",
+        ".context/structural/scope/structural32-identity-admission.json": "12cbb2c09357cd8d0bd692c80419303be8a1af1168073d0104a7c0ed45779ab8",
+        ".context/structural/scope/structural31-stepstatus-admission.json": "2899a989ffe6284aceb9f810a08ad50b12b91e7dd199ffc06e7efaf406e2f595",
+        ".context/structural/scope/structural34-upper-vision-admission.json": "f20ef89e96f32f166435d2c3dbf084a2d5831eb0ac1a33e9a8dc8e730f689819",
+        ".context/structural/scope/structural33-evidence-admission.json": "7306b741d57070117855d3ec02fd3f64570c71de23e9c9375f15dc2d96fea7c1"
+      }
+    },
+    "loader_receipt": "Canberra/structural/loader-33.json"
   },
   "published_broad_development_seal": "Canberra/structural/scope/broad32-seal.json",
   "published_broad_development": [
