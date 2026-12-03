@@ -1367,5 +1367,113 @@
         "bound": "0.2921821666666666666666666667"
       }
     ]
+  },
+  "structural49-precise": {
+    "checkpoint": "dacb4699de3ffe3e0aa8dcd0bd561f8b84fdaf5e04037a81284efd5a9a9521b5",
+    "parent": "02bfb87fcfffee19bca35f80da43c9841ecba569ef22dfe65e020224832e9554",
+    "volume": "computerlm-stage3b-executor/structural49-precise/run/adapter.pt",
+    "train_manifest": "a6181b9e3ad53504ff9bc205db28daa3531eb0fb0e8f2d4a3fc944e458daf03f",
+    "inputs": "9f4e6d7163d8f27bda40d35443736c126c562b35da5679d28809e55e9a49b123",
+    "samples": 1844,
+    "updates": 700,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 305.597223525,
+    "strict": {
+      "cases": 36,
+      "verified": 33,
+      "original": 33,
+      "both": 15,
+      "pairs": 18,
+      "first": 36,
+      "exact": 33,
+      "ack": 33,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 24,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 11,
+        "listening": 11,
+        "roster": 11
+      },
+      "failures": {
+        "verified": 33,
+        "no durable write": 3
+      }
+    },
+    "selected_threshold": 1.0,
+    "django_first_action": [
+      24,
+      24
+    ],
+    "django_teacher_checkbox": [
+      16,
+      24
+    ],
+    "retired_panel_development": {
+      "verified": 17,
+      "both": 7,
+      "multiple": 0,
+      "extra": 0,
+      "first": 20,
+      "families": {
+        "field-service": 7,
+        "excursions": 2,
+        "invoice-desk": 8
+      }
+    },
+    "retired_third_panel_development": {
+      "verified": 10,
+      "both": 4,
+      "multiple": 6,
+      "first": 12,
+      "extra": 18,
+      "families": {
+        "print-archive": 0,
+        "equipment-locker": 8,
+        "theatre-callboard": 2
+      }
+    },
+    "source_receipts": {
+      "structural/scope/structural49-precise-admission.json": "2de00964895b8026d8562520ee09e71834a57707795530218cfe7be8e3c32794",
+      "paired-campaign/structural49-precise-structural-precise.json": "98f7133c29f9e39bddca97aaac894f9214951c0f55666c3ef8af1ce64b5e12fc",
+      "structural/scope/structural49-precise-strict.json": "1e9252510634de9d7ce63c1d8f07af7c26783e1fd15b8abd64956cca8a8a90da",
+      "paired-campaign/structural49-precise-structural-scoped.json": "555a1eb52ea88e8a1cf0bbb9d8c6f3220537ca57aac95f12c76dee749f10504f",
+      "resumed/structural49-precise-django-first.json": "5abc51441245e3c1c361c085ea378ad23e0fa38b0a3afc066e280eb0161eb584",
+      "resumed/structural49-precise-django-checkbox.json": "d609a8486f0d684d9ea6ca240eafc6194d897dbe39df003c5d57979eb8ba6629",
+      "paired-campaign/structural49-precise-retired-review.json": "90aedc6bb4cb23db417aefc815a4d02f15ba905512d57782a3ee8c909fe50100",
+      "paired-campaign/structural49-precise-retired-review-3.json": "0f46aaa8fa2307c1d12f1911c23e95acb25bd8df972791a750b53cce197b7679"
+    },
+    "jobs": [
+      {
+        "id": "ap-lccOhFal0X7aIf3NPmLytp",
+        "job": "structural-precise",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.48360247",
+        "bound": "1.895210666666666666666666667"
+      },
+      {
+        "id": "ap-QuLdqShNdRqW77A47SqicN",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.05451404",
+        "bound": "0.1850406666666666666666666667"
+      },
+      {
+        "id": "ap-bqvIyKLzZOkFzGX9PI0S3e",
+        "job": "retired-review",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.02505177",
+        "bound": "0.208534"
+      },
+      {
+        "id": "ap-gS6LOhCHM4Mbax5AllNt0c",
+        "job": "retired-review-3",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.02779496",
+        "bound": "0.208534"
+      }
+    ]
   }
 }
