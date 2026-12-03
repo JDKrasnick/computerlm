@@ -1,10 +1,10 @@
 {
   "paths": "Paths start under the named workspace's .context directory. Adapter files are RUN/adapter.pt in Canberra.",
   "campaign_cap_usd": 35,
-  "meter_as_of_utc": "2026-12-03T03:59:13.753885+00:00",
+  "meter_as_of_utc": "2026-12-03T04:01:12.551604+00:00",
   "lifetime_posted_usd": "30.83027324",
-  "conservative_committed_at_last_check_usd": "32.18089814111111111111111112",
-  "decision": "On the separate retry development panel, checkpoint 27 completed 26/48 workflows and committed multiple writes in 18/48. It passed 10/12 ordinary requests, 11/12 background misses, 2/12 rejected writes and 3/12 workflows requiring a second confirmation step. Run 19 previously completed 29/48 with 15 multiple-write cases. The independent test remains sealed while the trainer evaluates another repair.",
+  "conservative_committed_at_last_check_usd": "32.23664885444444444444444445",
+  "decision": "Checkpoint 27 completed 30/36 delayed-write workflows, with 13/18 complete pairs and four cases with multiple writes. Checkpoint 19 had completed 34/36 with zero multiple writes on the same panel. Alongside 26/48 on the retry panel, these results keep the singleton below the working transfer criteria. The independent panel remains sealed.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -226,6 +226,12 @@
         "cases": 48,
         "multiple": 18,
         "receipt": "Canberra/paired-campaign/structural27-feedback-retry-dev.json"
+      },
+      "pending-dev": {
+        "verified": 30,
+        "cases": 36,
+        "multiple": 4,
+        "receipt": "Canberra/paired-campaign/structural27-feedback-pending-dev.json"
       }
     }
   ],
@@ -356,6 +362,7 @@
     "Canberra/paired-campaign/structural27-feedback-structural-dev.json": "87fea75ccec3b46471ac8310d0f7007bbecd06642fe00bbabe229b3a05d0aa56",
     "Canberra/paired-campaign/structural27-feedback-retention.json": "802ffb58eca4c4f930436803e0fe40499d3ec8f6cd13949a6b74ff08d3528b52",
     "Canberra/paired-campaign/structural27-feedback-retry-dev.json": "fb2d0e9b23f460c6898082c22a3b3bd07f4c295ef2729d1afaa7ef1008b997a0",
+    "Canberra/paired-campaign/structural27-feedback-pending-dev.json": "230d1417101c933e93d1df654d24897b5008fdb87b206519f006a2c86cf4677f",
     "Canberra/paired-campaign/prep01-prepare.json": "39c759f85565923e49c8d2cd657007a27f040d7e6e532b47fae276a16000069f",
     "Canberra/paired-campaign/paired11-focus-fit.json": "b390d0a83f61e68b71e8c0aa04fefb3890e6d7f82a19bc9945ee44976ea82991",
     "Canberra/paired-campaign/paired11-control-fit.json": "bddd9e290a464b00e20234a90fe829a851fadd3413838e5b10debd7532836d15",

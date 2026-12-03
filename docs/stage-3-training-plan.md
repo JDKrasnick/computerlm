@@ -183,9 +183,9 @@ The structural development panel has 36 live cases from three sites and 18 match
 
 The first confirmation of checkpoint 15 yielded 33/36 completions, 15/18 complete pairs and two cases with repeated writes. On the separate 24-case confirmation of checkpoint 19, run 10 completed 1/24 and checkpoint 19 completed 4/24, with 0/12 complete pairs for each. Multiple-write cases fell from 13 to one. Both panels were retired after review.
 
-On the separate retry development panel, checkpoint 27 completed 26/48 workflows and committed multiple writes in 18/48. It passed 10/12 ordinary requests, 11/12 background misses, 2/12 rejected writes and 3/12 workflows requiring a second confirmation step. Run 19 previously completed 29/48 with 15 multiple-write cases. The independent test remains sealed while the trainer evaluates another repair.
+Checkpoint 27 completed 30/36 delayed-write workflows, with 13/18 complete pairs and four cases with multiple writes. Checkpoint 19 had completed 34/36 with zero multiple writes on the same panel. Alongside 26/48 on the retry panel, these results keep the singleton below the working transfer criteria. The independent panel remains sealed.
 
-Metered lifetime spend at 2026-12-03 03:59:13 UTC was $30.83 of $35. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+Metered lifetime spend at 2026-12-03 04:01:12 UTC was $30.83 of $35. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.
