@@ -188,7 +188,7 @@ The structural development panel has 36 live cases from three sites and 18 match
 | structural30-swaps | 28/36 | 27/36 | 11/18 | 0/36 | Unmeasured |
 | structural31-stepstatus | 27/36 | 20/36 | 9/18 | 0/36 | 0/48, 51/108, 0/12 |
 | structural32-identity | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
-| structural33-evidence | 29/36 | 27/36 | 11/18 | 0/36 | Unmeasured |
+| structural33-evidence | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
 
 On these same development resets, the upstream plan now supplies the current step. Each intermediate completion requires the requested selection to be visible. The scripted reference completed 36/36. Compare later fits with their parents under this same contract.
 
@@ -210,9 +210,9 @@ Schedule a new singleton fit only when paired browser traces identify an executo
 
 The user has closed open-ended singleton training. The final authorized candidate adapts only the last visual block. Its fit and assessments are capped together at $2.96. Reserve $0.30 for independent review and $4.00 for a post-promotion entry-fixture chunk and three-token MTP comparison. After the final candidate, select or stop and record the remaining funds.
 
-The 34 inventoried adapters contained zero upper visual-block, patch-embedding or merger weights; run 33 trained an external readout on frozen visual features. Its matched 96-state probe reproduced all four run 32 scores and its objective-only score remained 27/36. The one final comparison will fit 18,432 adapter scalars on the last visual block, with the same adapter disabled as the frozen control. Seal a new Django Admin development site before fitting. At allocation, conservative prior exposure was $38.53764. After the $2.96 final comparison, $0.30 independent review and $4.00 post-promotion comparison, $4.20236 remains as contingency under the lifetime cap.
+Run 33 finished retention at 45/48 ordered workflows, 104/108 familiar workflows and 11/12 chains. It is the strongest retained singleton at 30/36 guided and 13/18 pairs. The final upper-vision comparison may proceed after the prefit seals and loader checks. Its outcome closes singleton selection.
 
-Metered lifetime spend at 2026-12-03 06:36:10 UTC was $36.30 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+Metered lifetime spend at 2026-12-03 06:43:21 UTC was $36.90 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.

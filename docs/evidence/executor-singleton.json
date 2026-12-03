@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:36:10.377048+00:00",
-  "lifetime_posted_usd": "36.29730524",
-  "conservative_committed_at_last_check_usd": "37.42376428333333333333333333",
-  "decision": "The 34 inventoried adapters contained zero upper visual-block, patch-embedding or merger weights; run 33 trained an external readout on frozen visual features. Its matched 96-state probe reproduced all four run 32 scores and its objective-only score remained 27/36. The one final comparison will fit 18,432 adapter scalars on the last visual block, with the same adapter disabled as the frozen control. Seal a new Django Admin development site before fitting. At allocation, conservative prior exposure was $38.53764. After the $2.96 final comparison, $0.30 independent review and $4.00 post-promotion comparison, $4.20236 remains as contingency under the lifetime cap.",
+  "meter_as_of_utc": "2026-12-03T06:43:21.740892+00:00",
+  "lifetime_posted_usd": "36.89963824",
+  "conservative_committed_at_last_check_usd": "37.97792539444444444444444444",
+  "decision": "Run 33 finished retention at 45/48 ordered workflows, 104/108 familiar workflows and 11/12 chains. It is the strongest retained singleton at 30/36 guided and 13/18 pairs. The final upper-vision comparison may proceed after the prefit seals and loader checks. Its outcome closes singleton selection.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -397,7 +397,13 @@
         "listening": 7,
         "roster": 8,
         "holdings": 12
-      }
+      },
+      "retention": [
+        45,
+        104,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural33-evidence-retention.json"
     }
   ],
   "active_step_development": [
@@ -780,6 +786,12 @@
           "holdings": 12
         }
       },
+      "retention": [
+        45,
+        104,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural33-evidence-retention.json",
       "matched_parent": {
         "checkpoint": "structural32-identity",
         "recovered": 2,
@@ -942,6 +954,7 @@
     "Canberra/paired-campaign/structural32-identity-structural-dev.json": "6e101f552afbe54bbc224c82f474092856ca286d279dd33ef6e7eb5f567b3ffd",
     "Canberra/paired-campaign/structural32-identity-retention.json": "e0eeace472d8fef0b743cfc4bed0557f426387cbd367db9837c1a6a5133bbecb",
     "Canberra/paired-campaign/structural33-evidence-structural-dev.json": "6bbe95ea645034bca1cf11ac7cc21033d2526d0da6c71b0cf736129324186728",
+    "Canberra/paired-campaign/structural33-evidence-retention.json": "a3357e58d627bfe32c6d64372bc802869ab9298a0738fdfc2a05470865f615d1",
     "Canberra/structural/scope/scoped-dev-seal.json": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
     "Canberra/paired-campaign/goal-browser-h200-10-focus-resumed-structural-scoped.json": "e20770b166e549543217e53fc7fc91d5d761f70df688bfcbc2ea0998615c600b",
     "Canberra/paired-campaign/paired19-conditional-structural-scoped.json": "bfba039c79b9fed4420e6c397257dd9fb0006ade7a321bf810dd88091f3ab29f",
