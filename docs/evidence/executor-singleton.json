@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:04:16.000129+00:00",
+  "meter_as_of_utc": "2026-12-03T06:07:35.075598+00:00",
   "lifetime_posted_usd": "35.12507594",
-  "conservative_committed_at_last_check_usd": "36.23440843666666666666666667",
-  "decision": "Run 32 raised strict guided completion from 24/36 to 28/36 and complete pairs from 9/18 to 12/18, keeping every prior win and zero duplicate writes. All four gains came from roster, now 12/12. Holdings stayed 12/12 and listening stayed 4/12. First targets remained 30/36, factual intermediate signals remained 18/24 and single wrong writes fell from four to three. The aggregate floor passed, while the weakest family and matched-pair floors still block independent review.",
+  "conservative_committed_at_last_check_usd": "36.24292513666666666666666667",
+  "decision": "Run 32 completed 23/40 training-disjoint indexed broad workflows versus the routing control's 24/40. Entry rose from 0 to 1 and attachment from 8 to 10, while navigation fell from 6 to 2 and unavailable-control remained 10/10. An audit found Atlas in 15 training states and as a visible choice in 33 training rows. It is also a holdings development name. Holdings was already 12/12 for the parent and all four structural gains were on roster. This lexical overlap limits the claim of name transfer. Exclude all local development names from subsequent data.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -911,6 +911,7 @@
     "Canberra/paired-campaign/structural31-stepstatus-structural-status.json": "e63bc3eb7494904b491ba2d9ffaee6f9d0d47bffbc9650aac015b3b19178f4fc",
     "Canberra/paired-campaign/structural31-indexed-structural-indexed-broad.json": "715eb78f2ef7c1554bce29695c17464a6b8dbef52f5bb3e8a1d10545f575456c",
     "Canberra/paired-campaign/structural32-identity-structural-grounding.json": "6f1ee3caf8b2166fb2d781dd9d67e2ddccb056b9c419a3b317df37b00026081c",
+    "Canberra/paired-campaign/structural32-identity-structural-indexed-broad.json": "e2e340adec1ad14cdf531fcd66d699690c7ee6bc0dd0ecb6bf3bdfed053a593e",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
@@ -1124,7 +1125,17 @@
         "write": 16
       },
       "matched_groups": 96,
-      "design": "At a visible selection, condition the primitive and control patch on active instruction and selected identity. At a genuine miss or wrong selection, withhold done and click the requested control. A published-plan-only residual, all unindexed callers use retained 28. No site or screen rules."
+      "design": "At a visible selection, condition the primitive and control patch on active instruction and selected identity. At a genuine miss or wrong selection, withhold done and click the requested control. A published-plan-only residual, all unindexed callers use retained 28. No site or screen rules.",
+      "lexical_overlap": {
+        "name": "Atlas",
+        "model_states": 15,
+        "identity_train_rows_with_visible_choice": 33,
+        "development_family": "holdings",
+        "parent_family_verified": 12,
+        "challenger_family_verified": 12,
+        "case_gains_in_other_family": 4,
+        "status": "The 32 fit used distinct training layouts. The literal name overlaps across training and development. Next data exclude local development names."
+      }
     }
   ],
   "scoped_fit_admissions": [
@@ -1228,6 +1239,31 @@
           "entry": 0,
           "attachment": 8,
           "navigation": 6,
+          "unavailable": 10
+        }
+      }
+    },
+    {
+      "checkpoint": "structural32-identity",
+      "sha256": "3cc4b29fde6493abf5f5f2cced9f0286f1b9cd3576bb3e1bfbc910aae76d40ba",
+      "receipt": "Canberra/paired-campaign/structural32-identity-structural-indexed-broad.json",
+      "references": {
+        "total": 40,
+        "cases": 40,
+        "families": {
+          "entry": 10,
+          "attachment": 10,
+          "navigation": 10,
+          "unavailable": 10
+        }
+      },
+      "rows": {
+        "total": 23,
+        "cases": 40,
+        "families": {
+          "entry": 1,
+          "attachment": 10,
+          "navigation": 2,
           "unavailable": 10
         }
       }
