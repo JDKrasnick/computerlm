@@ -184,7 +184,70 @@
         "id": "ap-TvAoWd2Y1boPbfSWkZovMp",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.03120108",
+        "metered_at_last_dispatch": "0.04436978",
+        "bound": "0.1850406666666666666666666667"
+      }
+    ]
+  },
+  "structural38-observed": {
+    "checkpoint": "f090693ae2d60bc3bcea86f31ffc5b1bd36e067cb0efeac08af8945a4cba3927",
+    "parent": "de2edfecf4fb14c0725f2f69e2944fedc55ae8dfd4c2421579d2d946356f9942",
+    "volume": "computerlm-stage3b-executor/structural38-observed/run/adapter.pt",
+    "train_manifest": "db1a521255a84c72443fc64eeb3c964fccbf95b7f5229b675da2ca212423bd77",
+    "inputs": "4274683831c2aa621910c21d08849326f85e607d9e73c9af28cd90afcad37f2a",
+    "samples": 1619,
+    "updates": 500,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 261.51660524,
+    "strict": {
+      "cases": 36,
+      "verified": 31,
+      "original": 31,
+      "both": 13,
+      "pairs": 18,
+      "first": 34,
+      "exact": 31,
+      "ack": 31,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 21,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 12,
+        "listening": 7,
+        "roster": 12
+      },
+      "failures": {
+        "no durable write": 2,
+        "verified": 31,
+        "advanced without visible requested selection": 3
+      }
+    },
+    "django_first_action": [
+      24,
+      24
+    ],
+    "source_receipts": {
+      "structural/scope/structural38-observed-admission.json": "e8e495dcdfab9b42fb01b1556cdbadb6dbf8807c1ae45e8b441ddbe5f31b25c5",
+      "paired-campaign/structural38-observed-structural-observed.json": "83ea3ea1f095d9d6d3130c9c7194cb0dbb993a6d9d62280eca766429186bf654",
+      "structural/scope/structural38-observed-strict.json": "4155ce60c413386ec6c9359e572012b7bceb1665b79d4ea0a2a105bbf1b1ee3e",
+      "paired-campaign/structural38-observed-structural-scoped.json": "43ce7c64130a05069a9acdcf4193930399467064ccce618d2c52be796d36555d",
+      "resumed/structural38-observed-django-first.json": "776b2810d489e92c4094973dada132657ac574d75e00fa8ad904e745a6aa520b"
+    },
+    "jobs": [
+      {
+        "id": "ap-dOBDqlT7b5KRlukpUeDf54",
+        "job": "structural-observed",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.43060441",
+        "bound": "1.276037333333333333333333333"
+      },
+      {
+        "id": "ap-cCFOQdSZlPsKi8uLpfQm7R",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.04790743",
         "bound": "0.1850406666666666666666666667"
       }
     ]
