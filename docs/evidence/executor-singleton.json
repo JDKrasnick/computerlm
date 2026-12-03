@@ -1,6 +1,6 @@
 {
   "paths": "Paths start under the named workspace's .context directory. Adapter files are RUN/adapter.pt in Canberra.",
-  "campaign_cap_usd": 50,
+  "campaign_cap_usd": 70,
   "cap_history": [
     {
       "cap": 25,
@@ -14,12 +14,17 @@
       "cap": 50,
       "effective": "2026-12-03T04:58:10.534799+00:00",
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
+    },
+    {
+      "cap": 70,
+      "effective": "2026-12-03T06:45:14.631324+00:00",
+      "basis": "Direct user raised lifetime only for later-phase headroom; $8 post-pass and $0.30 review ring-fenced. Final singleton stays $2.96 inclusive, one attempt."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:43:21.740892+00:00",
+  "meter_as_of_utc": "2026-12-03T06:45:17.539989+00:00",
   "lifetime_posted_usd": "36.89963824",
   "conservative_committed_at_last_check_usd": "37.97792539444444444444444444",
-  "decision": "Run 33 finished retention at 45/48 ordered workflows, 104/108 familiar workflows and 11/12 chains. It is the strongest retained singleton at 30/36 guided and 13/18 pairs. The final upper-vision comparison may proceed after the prefit seals and loader checks. Its outcome closes singleton selection.",
+  "decision": "The shared lifetime cap increased to $70 at 06:45 UTC for later-phase headroom. Canberra posted $36.89963824 with $1.07828715 held for unbilled exposure. After $8.00 post-pass and $0.30 independent reserves, $23.72207461 was available. The only final singleton candidate and its assessments are capped at $2.96, leaving $20.76207461 uncommitted at that snapshot. The dispatcher admitted the named final fit at a six-job worst-case total of $2.95029 and rejected a new candidate, retry, reduced subtotal and invasion of later reserves in offline checks. The cap update launched no job.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -1055,6 +1060,10 @@
     "Canberra/structural/scope/factor-probe/result.json": "aef547e927948519d48afe0f28e0176fffbf75fb52937189b0d0a7a5bacc6284",
     "Canberra/structural/scope/factor-probe/structural33-evidence-result.json": "1d4751e65ff810204feaad55d854fabe2b6b102077792c243a1acd77609592a9",
     "Canberra/structural/scope/vision-weight-inventory.json": "3d7d0bd9ef61e3a3c24ba65d6cccdd616b4becf1a6789302ac98fdb4177b5c34",
+    "Canberra/paired-campaign/campaign-cap.json": "5c9da0cbc7ab61c0fb1260662ac94405dc44d48fbb2eaae5773119ca6a5afce8",
+    "Canberra/paired-campaign/dispatch.py": "5efb5cf91363076258f9f30111e40acf9f50be870475ff55e178f8e156113cdb",
+    "Canberra/paired-campaign/final_admission.py": "d413952723706c9cb392858d7b6e97b255ee48f5fd5c4ec583cf5f93ba7e9266",
+    "Canberra/paired-campaign/final-guard-checks.json": "ed7b67be6d43c6a0a42f8566461c99526415e3038e6be3046823834b7e63f7df",
     "Canberra/structural/scope/broad32-seal.json": "6033dc9e3fa008620bf3528e146c620865493dcf2b9fe487fbfd5cc699749923"
   },
   "executor_role_audits": [
@@ -1530,7 +1539,7 @@
     "adapters_with_vision_block_weights": 0,
     "receipt": "Canberra/structural/scope/vision-weight-inventory.json"
   },
-  "final_singleton_allocation": {
+  "original_closeout_allocation_at_50_usd": {
     "cap_usd": 50,
     "at_most_one_final_candidate": true,
     "candidate_and_assessments_max_usd": 2.96,
@@ -1539,6 +1548,19 @@
     "prior_conservative_exposure_at_decision_usd": 38.53763717,
     "remaining_after_all_bounds_at_decision_usd": 4.20236283,
     "intervention": "Rank-4 LoRA on the final visual block qkv and output projection; evaluate with the adapter off and on against identical resets. No further singleton fit after this decision."
+  },
+  "current_allocation": {
+    "lifetime_usd": 70,
+    "independent_review_usd": 0.3,
+    "post_pass_chunk_mtp_reserve_usd": 8.0,
+    "final_singleton_candidate_and_assessments_usd": 2.96,
+    "additional_singleton_fits_or_retries": 0,
+    "initial_chunk_comparison_usd": 4,
+    "conditional_costed_followup_usd": 4,
+    "cap_source": "Canberra/paired-campaign/campaign-cap.json",
+    "dispatcher_source": "Canberra/paired-campaign/dispatch.py",
+    "final_admission_guard": "Canberra/paired-campaign/final_admission.py",
+    "offline_guard_tests": "Canberra/paired-campaign/final-guard-checks.json"
   },
   "published_broad_development_seal": "Canberra/structural/scope/broad32-seal.json",
   "published_broad_development": [
