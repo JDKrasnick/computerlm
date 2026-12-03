@@ -24,7 +24,7 @@
   "meter_as_of_utc": "2026-12-03T07:05:19.078631+00:00",
   "lifetime_posted_usd": "37.18228132",
   "conservative_committed_at_last_check_usd": "38.07121329888888888888888889",
-  "decision": "In a local inference-only test on run 33, perfectly predicted three-token proposals reproduced cached greedy tokens on one 640-token prompt. At six output tokens, cached greedy took 25.01 seconds and the perfect draft took 25.58. At ten tokens, the times were 51.11 and 33.15 seconds. Both are medians of four warmed runs on an Apple M4 CPU with two Torch threads. This bounds the opportunity at perfect acceptance on this prompt; learned acceptance, GPU timing and whole-browser latency remain unmeasured. Scripted same-step chunks saved one observation on each of two entry resets.",
+  "decision": "On the objective-only diagnostic, run 34 scored 26/36 and 10/18 pairs versus run 33's 27/36 and 11/18. First correct targets fell from 29 to 28; exact and acknowledged writes fell from 27 to 26. Each issued 31 durable writes across the panel with zero duplicate-write cases. The local Django test is checking reset isolation against the original sealed reference frames; unmatched resets cannot establish a comparative result.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
