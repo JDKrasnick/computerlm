@@ -21,9 +21,37 @@ def successes(rows, fields, count, grade):
 
 
 def confirmed(row):
-    return (row["writes"] == [row["expected"]] and row["actions"][-1:] == [["done"]]
-            and row["observations"][-1:] == ["Confirmed: " + row["expected"]]
-            and not row["error"])
+    actions = row["actions"]
+    observations = row["observations"]
+    expected = row["expected"]
+    acknowledged = actions[-1:] == [["done"]] and observations[-1:] == ["Confirmed: " + expected]
+    correct_steps = True
+    if "plan" in row:
+        plan = row["plan"]
+        states = row["states"]
+        # The recorder logs state before prediction, observation before dispatch,
+        # and action after dispatch. An error may leave one unfinished decision.
+        if not (len(actions) <= len(observations) <= len(states)
+                <= len(actions) + int(bool(row["error"]))):
+            raise ValueError("misaligned scoped decision trace")
+        signals = []
+        for i, state in enumerate(states):
+            active = state["active_index"]
+            if (type(active) is not int or not 0 <= active < len(plan)
+                    or state["plan"] != plan or state["goal"] != plan[active]
+                    or state["bindings"] != {}
+                    or state["last_receipt"] != (actions[i - 1] if i else None)):
+                raise ValueError("inconsistent scoped decision state")
+            if i < len(actions) and active == 0 and actions[i] == ["done"]:
+                signals.append(observations[i])
+        correct_steps = bool(states and states[-1]["active_index"] == len(plan) - 1
+                             and (len(plan) == 1 or signals == ["Selected: " + expected]))
+        if row["correct_steps"] is not correct_steps:
+            raise ValueError("stored correct_steps inconsistent with scoped trace")
+    verified = bool(row["writes"] == [expected] and acknowledged and not row["error"] and correct_steps)
+    if row["success"] is not verified:
+        raise ValueError("stored completion inconsistent with trace")
+    return verified
 
 
 def assess(name, digest, report, retention, sealed_hash):
@@ -45,12 +73,11 @@ def assess(name, digest, report, retention, sealed_hash):
     for (family, seed, choice), row in rows.items():
         ref = refs[family, seed, choice]
         mate = refs[family, seed, 1 - choice]
-        if (mate["initial"] != ref["initial"] or mate["goal"] == ref["goal"]
+        if (("plan" in ref) != ("plan" in row) or row.get("plan") != ref.get("plan")
+                or mate["initial"] != ref["initial"] or mate["goal"] == ref["goal"]
                 or any(ref[k] != row[k] for k in ("initial", "goal", "expected"))):
             raise ValueError("confirmation reset or instruction mismatch")
         ok = confirmed(row)
-        if ok != row["success"]:
-            raise ValueError("stored completion inconsistent with trace")
         passed[family] += ok
         pairs[family, seed] += ok
         duplicates += len(row["writes"]) > 1
