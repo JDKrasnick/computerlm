@@ -120,7 +120,7 @@
         "id": "ap-YC494tDbe0EYftf95hx09J",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.04794828",
+        "metered_at_last_dispatch": "0.04794829",
         "bound": "0.1850406666666666666666666667"
       }
     ]
@@ -184,7 +184,7 @@
         "id": "ap-TvAoWd2Y1boPbfSWkZovMp",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.04436978",
+        "metered_at_last_dispatch": "0.04436977",
         "bound": "0.1850406666666666666666666667"
       }
     ]
@@ -443,7 +443,7 @@
         "id": "ap-qyGL4xTCRzCyNGq0bwXtaX",
         "job": "structural-control",
         "rc": 0,
-        "metered_at_last_dispatch": "0.75031869",
+        "metered_at_last_dispatch": "0.75031870",
         "bound": "1.968921777777777777777777778"
       },
       {
@@ -579,7 +579,7 @@
         "id": "ap-tcNkSHVqick6bsfM18oLHI",
         "job": "structural-router",
         "rc": 0,
-        "metered_at_last_dispatch": "0.36425248",
+        "metered_at_last_dispatch": "0.36425247",
         "bound": "1.113872888888888888888888889"
       },
       {
@@ -655,7 +655,7 @@
         "id": "ap-tqslnnZjIcbNb6yVaggMmf",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.07365973",
+        "metered_at_last_dispatch": "0.07365972",
         "bound": "0.1850406666666666666666666667"
       }
     ]
@@ -994,7 +994,7 @@
         "id": "ap-WeDHGjn6GyxJbhW04hdEK0",
         "job": "structural-boundary",
         "rc": 0,
-        "metered_at_last_dispatch": "0.28900885",
+        "metered_at_last_dispatch": "0.28900886",
         "bound": "0.9811928888888888888888888889"
       },
       {
@@ -1008,7 +1008,86 @@
         "id": "ap-W0s6oRhrsMPKUar37xfHDB",
         "job": "retired-review",
         "rc": 0,
-        "metered_at_last_dispatch": "0.02721994",
+        "metered_at_last_dispatch": "0.02794551",
+        "bound": "0.208534"
+      }
+    ]
+  },
+  "structural47-settlement": {
+    "checkpoint": "e7871a1a6917510248cc48177acb0ef05941492ae520f2cc8ad7c6b27f4a3b83",
+    "parent": "2d383a3ac341292c62386dc4c5528e2805122e932d4474226e5bdf97b2ada7d2",
+    "volume": "computerlm-stage3b-executor/structural47-settlement/run/adapter.pt",
+    "train_manifest": "13d19aad931606be654edf1ab80ff73137a18087be3c72bd3cf9e43806cb8c9a",
+    "inputs": "8fd1b91bdef70dd4a8bbdbbdb42a77ded4eef6f54c594e7b8b2bd31fdbc7ac58",
+    "samples": 2128,
+    "updates": 520,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 514.741234157,
+    "strict": {
+      "cases": 36,
+      "verified": 35,
+      "original": 35,
+      "both": 17,
+      "pairs": 18,
+      "first": 35,
+      "exact": 35,
+      "ack": 35,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 23,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 12,
+        "listening": 11,
+        "roster": 12
+      },
+      "failures": {
+        "verified": 35,
+        "advanced without visible requested selection": 1
+      }
+    },
+    "selected_threshold": "0.93/0.45",
+    "actual_question_sha": "a854d6553c99de197f71de2667cf67be2b757d5112c77f3e16731dc404c0b1b8",
+    "retired_panel_development": {
+      "verified": 9,
+      "both": 2,
+      "multiple": 7,
+      "extra": 49,
+      "first": 19,
+      "families": {
+        "field-service": 1,
+        "excursions": 2,
+        "invoice-desk": 6
+      }
+    },
+    "source_receipts": {
+      "structural/scope/structural47-settlement-admission.json": "71b88a50f01cb5595f99fd370e0440d9975add9b8a5793915cbe09f4c98f70fd",
+      "paired-campaign/structural47-settlement-structural-settlement.json": "bf8cd402656229c9cf0f8710fa0cb0aa1ceaf61ee02573c52e0f4db9cb873dfc",
+      "structural/scope/structural47-settlement-strict.json": "10ff14c92b29feebce2fd149d8d5f3783f0cfeacb1fb0ef875a9783c1e734099",
+      "paired-campaign/structural47-settlement-structural-scoped.json": "90fce361855f9bbea5c41e58a98a1a727461d013af8e6aaef27a239644e1c183",
+      "paired-campaign/structural47-settlement-retired-review.json": "f8edb59d46f32e5abf2709cfabc420f7136af675e5478f23ffc8ee0979b4905a"
+    },
+    "jobs": [
+      {
+        "id": "ap-UfrunYbnwKJjz8jAv0qw27",
+        "job": "structural-settlement",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.77840867",
+        "bound": "1.674077333333333333333333333"
+      },
+      {
+        "id": "ap-UzCnpdb0hnqZUNZMby0SOY",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.05712011",
+        "bound": "0.1850406666666666666666666667"
+      },
+      {
+        "id": "ap-0kY3KcV30blRcHjumYTey4",
+        "job": "retired-review",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.01741644",
         "bound": "0.208534"
       }
     ]
