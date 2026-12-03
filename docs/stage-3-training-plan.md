@@ -199,6 +199,7 @@ On these same development resets, the upstream plan now supplies the current ste
 | structural31-indexed | 30/36 | 24/36 | 24/36 | 24/36 | 9/18 | 6/36 | 0/36 |
 | structural31-stepstatus | 30/36 | 24/36 | 24/36 | 24/36 | 9/18 | 6/36 | 0/36 |
 | structural32-identity | 30/36 | 28/36 | 28/36 | 28/36 | 12/18 | 6/36 | 0/36 |
+| structural33-evidence | 32/36 | 30/36 | 30/36 | 30/36 | 13/18 | 4/36 | 0/36 |
 
 The first confirmation of checkpoint 15 yielded 33/36 completions, 15/18 complete pairs and two cases with repeated writes. On the separate 24-case confirmation of checkpoint 19, run 10 completed 1/24 and checkpoint 19 completed 4/24, with 0/12 complete pairs for each. Multiple-write cases fell from 13 to one. Both panels were retired after review.
 
@@ -206,9 +207,9 @@ Run 30's 753 click targets carried a goal, bindings and the previous receipt. Of
 
 Schedule a new singleton fit only when paired browser traces identify an executor error, a concrete intervention and an affordable matched comparison. Stop fitting and release remaining funds when those conditions fail. Once a candidate clears guided development (27/36, 6/12 per family, 14/18 pairs and zero duplicate writes) and retention, send its frozen adapter to the independent reviewer. Independent promotion requires 18/24, 4/8 per family, 9/12 pairs, zero duplicate writes and retention of 44/48, 104/108 and 10/12. A pass freezes singleton fitting and releases remaining funds for learned same-step chunks ending in `request_frame`, followed by three-token MTP verification and measured end-to-end latency for a selected chunk policy. All phases share one $50 lifetime budget.
 
-Run 33 completed 480 updates against the admitted 1,738 active-step decisions. Training action-kind accuracy rose from 1,556 to 1,708 correct. The model's new readout estimates the requested and observed label regions from its input. A local replay compared 154 distinct development frames against all 1,049 training frames and found zero identical images. Four of 189 replays differed on an observation or side effect. Linux per-step frame bytes were unavailable for that check. The matched browser test is running.
+Run 33 passed the aggregate and per-family guided floors at 30/36, including 6/12 listening, 12/12 roster and 12/12 holdings. It recovered two listening cases and kept every run 32 win. Complete pairs rose from 12 to 13 of 18, one below the selection floor. First targets were 32/36, exact and acknowledged writes each 30/36, and there were zero duplicate writes. Six failed cases remain, including two single wrong writes. Hold independent review.
 
-Metered lifetime spend at 2026-12-03 06:27:37 UTC was $36.30 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+Metered lifetime spend at 2026-12-03 06:30:33 UTC was $36.30 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.

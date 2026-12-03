@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:27:37.529427+00:00",
+  "meter_as_of_utc": "2026-12-03T06:30:33.385510+00:00",
   "lifetime_posted_usd": "36.29730524",
-  "conservative_committed_at_last_check_usd": "37.44608016000000000000000000",
-  "decision": "Run 33 completed 480 updates against the admitted 1,738 active-step decisions. Training action-kind accuracy rose from 1,556 to 1,708 correct. The model's new readout estimates the requested and observed label regions from its input. A local replay compared 154 distinct development frames against all 1,049 training frames and found zero identical images. Four of 189 replays differed on an observation or side effect. Linux per-step frame bytes were unavailable for that check. The matched browser test is running.",
+  "conservative_committed_at_last_check_usd": "37.45665593000000000000000000",
+  "decision": "Run 33 passed the aggregate and per-family guided floors at 30/36, including 6/12 listening, 12/12 roster and 12/12 holdings. It recovered two listening cases and kept every run 32 win. Complete pairs rose from 12 to 13 of 18, one below the selection floor. First targets were 32/36, exact and acknowledged writes each 30/36, and there were zero duplicate writes. Six failed cases remain, including two single wrong writes. Hold independent review.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -714,6 +714,61 @@
         "both_succeeded": 24,
         "both_failed": 8
       }
+    },
+    {
+      "checkpoint": "structural33-evidence",
+      "sha256": "41e8a8b2dc3e324399840688c823049186cfe8f9bd90012da2b9bd41182f95f2",
+      "manifest": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
+      "receipt": "Canberra/paired-campaign/structural33-evidence-structural-scoped.json",
+      "references": {
+        "intermediate_done": 24,
+        "factual_intermediate_done": 24,
+        "first": 36,
+        "exact": 36,
+        "acknowledgement": 36,
+        "verified": 36,
+        "excess_writes": 0,
+        "single_wrong_write": 0,
+        "no_durable_write": 0,
+        "intermediate_status_error": 0,
+        "multiple": 0,
+        "cases": 36,
+        "both": 18,
+        "pairs": 18,
+        "families": {
+          "listening": 12,
+          "roster": 12,
+          "holdings": 12
+        }
+      },
+      "rows": {
+        "intermediate_done": 24,
+        "factual_intermediate_done": 20,
+        "first": 32,
+        "exact": 30,
+        "acknowledgement": 30,
+        "verified": 30,
+        "excess_writes": 0,
+        "single_wrong_write": 2,
+        "no_durable_write": 4,
+        "intermediate_status_error": 4,
+        "multiple": 0,
+        "cases": 36,
+        "both": 13,
+        "pairs": 18,
+        "families": {
+          "listening": 6,
+          "roster": 12,
+          "holdings": 12
+        }
+      },
+      "matched_parent": {
+        "checkpoint": "structural32-identity",
+        "recovered": 2,
+        "regressed": 0,
+        "both_succeeded": 28,
+        "both_failed": 6
+      }
     }
   ],
   "independent_reviews": [
@@ -876,6 +931,7 @@
     "Canberra/paired-campaign/structural31-indexed-retention.json": "c1c5cd0827f0880344626518c1df88668a608ca7cdc3cb19dd2f9906982f3bae",
     "Canberra/paired-campaign/structural31-stepstatus-structural-scoped.json": "80f03308e732d74d42683e8b6b41228e70d3cb344542868f308ff5f87eccfe41",
     "Canberra/paired-campaign/structural32-identity-structural-scoped.json": "22c7cc25e5a345f57b1574511115c7dbd0b70aea2ec8bde283f64dd3a48b9e57",
+    "Canberra/paired-campaign/structural33-evidence-structural-scoped.json": "d65a8d3093bb77250f0960f5ed291e77eedd4446d0bdb86932347ba476d92a7b",
     "Canberra/paired-campaign/prep01-prepare.json": "39c759f85565923e49c8d2cd657007a27f040d7e6e532b47fae276a16000069f",
     "Canberra/paired-campaign/paired11-focus-fit.json": "b390d0a83f61e68b71e8c0aa04fefb3890e6d7f82a19bc9945ee44976ea82991",
     "Canberra/paired-campaign/paired11-control-fit.json": "bddd9e290a464b00e20234a90fe829a851fadd3413838e5b10debd7532836d15",
