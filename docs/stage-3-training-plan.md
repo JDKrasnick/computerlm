@@ -186,7 +186,7 @@ The structural development panel has 36 live cases from three sites and 18 match
 | structural28-roles | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
 | structural29-phase | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
 | structural30-swaps | 28/36 | 27/36 | 11/18 | 0/36 | Unmeasured |
-| structural31-stepstatus | 27/36 | 20/36 | 9/18 | 0/36 | Unmeasured |
+| structural31-stepstatus | 27/36 | 20/36 | 9/18 | 0/36 | 0/48, 51/108, 0/12 |
 
 On these same development resets, the upstream plan now supplies the current step. Each intermediate completion requires the requested selection to be visible. The scripted reference completed 36/36. Compare later fits with their parents under this same contract.
 
@@ -203,7 +203,7 @@ Run 30's 753 click targets carried a goal, bindings and the previous receipt. Of
 
 Schedule a new singleton fit only when paired browser traces identify an executor error, a concrete intervention and an affordable matched comparison. Stop fitting and release remaining funds when those conditions fail. Once a candidate clears guided development (27/36, 6/12 per family, 14/18 pairs and zero duplicate writes) and retention, send its frozen adapter to the independent reviewer. Independent promotion requires 18/24, 4/8 per family, 9/12 pairs, zero duplicate writes and retention of 44/48, 104/108 and 10/12. A pass freezes singleton fitting and releases remaining funds for learned same-step chunks ending in `request_frame`, followed by three-token MTP verification and measured end-to-end latency for a selected chunk policy. All phases share one $50 lifetime budget.
 
-Run 31 completed 20/36 in the objective-only diagnostic, down from run 28's 27/36, with 9/18 complete pairs and zero multiple writes. The 36-case guided comparison rose from 12 to 24 with the supplied step. The two input contracts give different outcomes and are reported separately. Matched retention evaluation is in progress.
+Run 31 failed all three retention floors. It scored 0/48 ordered workflows, 51/108 familiar workflows and 0/12 chains, versus 45/48, 104/108 and 11/12 for run 28. Keep run 28 as the retained general executor. Run 31's 12 recovered guided cases motivate an indexed-step refinement that preserves the existing standalone path. Compare that refinement to a guidance-routing-only control and grade broad skills with the deployed guided interface as well as the frozen retention contract where feasible.
 
 Metered lifetime spend at 2026-12-03 05:38:24 UTC was $33.40 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
