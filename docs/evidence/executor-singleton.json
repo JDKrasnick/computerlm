@@ -19,7 +19,7 @@
   "meter_as_of_utc": "2026-12-03T05:18:38.989941+00:00",
   "lifetime_posted_usd": "32.70486625",
   "conservative_committed_at_last_check_usd": "33.57331872555555555555555555",
-  "decision": "Run 28 is the first measured baseline with an explicit active step. It grounded the first target in 31/36 cases, yet only 12/36 completed with the requested write and factual status. Both instructions succeeded in 5/18 pairs. The retained checkpoint reported premature or incorrect intermediate completion in 17 cases and wrote multiple times in 21. Prioritize train-only examples of selected, pending and visibly acknowledged states under the deployed instruction. Stop paid fitting if a changed data mixture produces no reproducible progress and the remaining errors suggest no affordable intervention.",
+  "decision": "Run 31 will compare a fit that freezes grounding with its run 28 parent on the active-step development panel. Its new training manifest contains 1,768 distinct policy inputs and 1,115 distinct screenshot streams. We verified every active instruction and packed image. The data include 588 factual completion and 132 wait labels. Both runtime callers reproduced all six persisted model input fields on 37/37 sampled decisions. Across independent browser launches, 35/37 screenshots matched byte for byte. The parent carries earlier workflow-level training.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -657,6 +657,59 @@
       "entries_available_to_optimizer": 749,
       "automatic_reuse_excluded": 753,
       "case_dispositions": "Canberra/structural/scope/run30-row-dispositions.json"
+    },
+    {
+      "run": "run31 planned increment from structural28-roles",
+      "parent_sha256": "80347b1251c48630babd900a12b880287a5cbdba23db6289baf96f764577d229",
+      "admission": "Verified every active step, active index when present, packed screenshot, and label mix. Standalone rows contain explicit local clicks; 64 carry an issued background click as prior receipt. The parent includes earlier workflow-level fits.",
+      "rows": 1768,
+      "distinct_screenshots": 1115,
+      "full_plan": 1572,
+      "standalone": 196,
+      "action_counts": {
+        "type": 16,
+        "upload": 16,
+        "select": 16,
+        "click": 936,
+        "press": 32,
+        "target_absent": 16,
+        "wait": 132,
+        "write": 16,
+        "done": 588
+      },
+      "source_counts": {
+        "broad-published": 344,
+        "flask-published": 576,
+        "reviewed-public": 4,
+        "scoped-train": 652,
+        "swap-guided": 192
+      },
+      "manifest_sha256": "063062b5bef2774455cdf3242722bba57a4c94254dbb399e18c0f69248bdbc10",
+      "pack_sha256": "91c699eabb48b085d13b6c8d0af422a0e09413d705aecdf5add2e6ef8573f8b2",
+      "unique_model_inputs": 1768,
+      "input_conflicts": 0,
+      "parity": {
+        "parent_sha": "80347b1251c48630babd900a12b880287a5cbdba23db6289baf96f764577d229",
+        "normal_planner_browser_agree": true,
+        "persisted_trace_tensor_matches": 37,
+        "identical_cross_run_pixels": 35,
+        "independent_render_count": 37,
+        "count": 37,
+        "fields": [
+          "attention_mask",
+          "image_grid_thw",
+          "input_ids",
+          "issued_receipt",
+          "mm_token_type_ids",
+          "pixel_values"
+        ]
+      },
+      "receipts_sha256": {
+        "clean31-scope.json": "c20d47648d487c37c9fc708801d164457462f05d76fd37c21778139c34e4bd84",
+        "all-input-audit.json": "5b0a8aa4fd4cf1b0690110f87ebd7f26117344233411e7052d9a7fb7d866a57b",
+        "all-input-hashes.json": "69e3cac837c3a34de48010ec0f85f632ef4b6c29d6c426231889fc146583a60d",
+        "live-input-parity.json": "d06c9c1abcd445e778e083d4b0d89b382f497130baab934c7801a40125363fd8"
+      }
     }
   ]
 }
