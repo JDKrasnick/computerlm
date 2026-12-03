@@ -19,7 +19,7 @@
   "meter_as_of_utc": "2026-12-03T06:22:25.177401+00:00",
   "lifetime_posted_usd": "35.68524747",
   "conservative_committed_at_last_check_usd": "36.91923293000000000000000000",
-  "decision": "Run 32 completed 11/12 print and ticket workflows and 26/30 original transfer cases on the standalone path. On the static Save test it chose the correct action kind in 11/24 examples, including 0/6 waits and 0/3 unavailable controls. These are known diagnostics. Run 33 admission verified 1,738 supplied-step decisions on 1,049 screenshot streams across 128 matched groups. Its new data teach the relationship between the requested label and the currently visible selected label across Bootstrap components.",
+  "decision": "Across all 24 distinct print and ticket cases, run 32 succeeded on 10/12 print and 12/12 ticket cases. The 11/12 figure reported for each seed block spans six print and six ticket cases. The first block is also part of the 26/30 transfer score. The static Save diagnostic remains 11/24. Run 33 is testing discrimination between the requested label and visible current status; its admitted lifetime upper bound including the independent reserve is $40.26, with $35.69 posted at admission.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -1429,6 +1429,58 @@
           "navigation": 2,
           "unavailable": 10
         }
+      }
+    }
+  ],
+  "legacy_diagnostics": [
+    {
+      "checkpoint": "8f1d4b6baf29048e7b666bb3ee48e74f269e812445320ed5034c044edfef92d5",
+      "receipt": "Canberra/paired-campaign/structural27-feedback-diagnostic.json",
+      "transfer": [
+        25,
+        30
+      ],
+      "combined_print_ticket": {
+        "print": 9,
+        "tickets": 12
+      },
+      "per_family_cases": 12,
+      "save_correct": {
+        "click": 4,
+        "done": 4,
+        "target_absent": 0,
+        "wait": 0
+      },
+      "save_total": {
+        "click": 9,
+        "done": 6,
+        "target_absent": 3,
+        "wait": 6
+      }
+    },
+    {
+      "checkpoint": "3cc4b29fde6493abf5f5f2cced9f0286f1b9cd3576bb3e1bfbc910aae76d40ba",
+      "receipt": "Canberra/paired-campaign/structural32-identity-diagnostic.json",
+      "transfer": [
+        26,
+        30
+      ],
+      "combined_print_ticket": {
+        "print": 10,
+        "tickets": 12
+      },
+      "per_family_cases": 12,
+      "save_correct": {
+        "click": 7,
+        "done": 4,
+        "target_absent": 0,
+        "wait": 0
+      },
+      "save_total": {
+        "click": 9,
+        "done": 6,
+        "target_absent": 3,
+        "wait": 6
       }
     }
   ]
