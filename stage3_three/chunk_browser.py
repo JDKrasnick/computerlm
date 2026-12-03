@@ -54,7 +54,18 @@ def episode(browser, seed, policy, *, group_reference, training_folder=None):
         if not policy and not success:
             raise RuntimeError(f"scripted entry verification failed for {seed}")
         writes = surface.page.evaluate("Number(sessionStorage.submits||0)")
-        return dict(seed=seed, initial=initial, success=success, writes=writes,
+        contact = surface.page.locator("#contact").bounding_box()
+        first = history[0] if history else []
+        hit = False
+        if contact and first[:1] == ["click"]:
+            x = first[1] * (SIZE["width"] - 1) / 1000
+            y = first[2] * (SIZE["height"] - 1) / 1000
+            hit = (contact["x"] <= x < contact["x"] + contact["width"]
+                   and contact["y"] <= y < contact["y"] + contact["height"])
+        saved = surface.page.evaluate("() => [localStorage.contact, localStorage.ref]")
+        expected = [bindings["contact"]["value"], f"INV-{1900 + seed}"]
+        return dict(seed=seed, initial=initial, success=success, first_target=hit,
+                    exact_single_write=(writes == 1 and saved == expected), writes=writes,
                     duplicate_write=writes > 1, error=error, **metrics), rows, annotations
 
 
@@ -97,7 +108,26 @@ def main():
             b, _, _ = episode(browser, seed, multi, group_reference=True)
             if a["initial"] != b["initial"]:
                 raise ValueError("unmatched initial screenshots")
-            records.append(dict(single=a, chunk=b))
+            record = dict(single=a, chunk=b)
+            if args.draft:
+                # Replay on another matched reset. Exclude reference time from draft timing.
+                speculative = model.decode_stats[:]
+                model.decode_stats.clear()
+                draft = model.draft
+                model.draft, model.reference_decode = None, True
+                greedy, _, _ = episode(browser, seed, multi, group_reference=True)
+                model.draft = draft
+                reference = model.decode_stats[:]
+                model.decode_stats.clear()
+                if greedy["initial"] != b["initial"]:
+                    raise ValueError("unmatched greedy reset")
+                record.update(greedy_chunk=greedy, speculative_steps=speculative,
+                              greedy_steps=reference, token_parity=(
+                                  [s["tokens_sha256"] for s in reference] ==
+                                  [s["tokens_sha256"] for s in speculative]
+                                  and greedy["history"] == b["history"]
+                                  and not greedy["error"] and not b["error"]))
+            records.append(record)
             for row, annotation in zip(examples, annotations, strict=True):
                 labels.append(dict(row_index=len(rows), **annotation))
                 rows.append(row)
@@ -105,7 +135,17 @@ def main():
     if args.training_folder:
         (args.training_folder / "examples.json").write_text(json.dumps(rows))
         (args.training_folder / "chunks.json").write_text(json.dumps(labels))
-    print(json.dumps(dict(scripted=single is None, cases=records,
+    joint = [r for r in records if r["single"]["success"] and r["chunk"]["success"]]
+    summary = {}
+    for arm in ("single", "chunk"):
+        summary[arm] = dict(cases=len(records), verified=sum(r[arm]["success"] for r in records),
+                            duplicate_cases=sum(r[arm]["duplicate_write"] for r in records),
+                            joint_successes=len(joint),
+                            mean_observations=(sum(r[arm]["observations"] for r in joint) / len(joint)
+                                               if joint else None),
+                            mean_seconds=(sum(r[arm]["wall_seconds"] for r in joint) / len(joint)
+                                          if joint else None))
+    print(json.dumps(dict(scripted=single is None, cases=records, summary=summary,
                           decode_stats=model.decode_stats if args.adapter else []), indent=2))
 
 

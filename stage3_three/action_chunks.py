@@ -1,4 +1,5 @@
 """Variable-length native browser commands, ending at a learned frame boundary."""
+from hashlib import sha256
 import json
 from time import perf_counter
 
@@ -83,6 +84,7 @@ class NativeChunkPolicy:
                         self.draft.scores(hidden.float(), self.suffix.model.lm_head)]
             tail, stats = decode(native_step(self.suffix, batch), propose if self.draft else None,
                                  eos, 256)
+            stats["tokens_sha256"] = sha256(json.dumps(tail).encode()).hexdigest()
             self.decode_stats.append(stats)
         else:
             with torch.inference_mode():

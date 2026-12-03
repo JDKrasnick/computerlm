@@ -1,0 +1,250 @@
+{
+  "scripted": true,
+  "cases": [
+    {
+      "single": {
+        "seed": 812033,
+        "initial": "7a6206973a108190d7dff69d3ae393c2c1c0f5f51666ec7ee48e89604b139964",
+        "success": true,
+        "first_target": true,
+        "exact_single_write": true,
+        "writes": 1,
+        "duplicate_write": false,
+        "error": null,
+        "history": [
+          [
+            "click",
+            294,
+            329
+          ],
+          [
+            "type",
+            "contact"
+          ],
+          [
+            "click",
+            318,
+            442
+          ],
+          [
+            "write",
+            "INV-813933"
+          ],
+          [
+            "click",
+            148,
+            570
+          ],
+          [
+            "wait"
+          ],
+          [
+            "wait"
+          ],
+          [
+            "done"
+          ]
+        ],
+        "observations": 8,
+        "chunk_lengths": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "wall_seconds": 0.8642198749985255
+      },
+      "chunk": {
+        "seed": 812033,
+        "initial": "7a6206973a108190d7dff69d3ae393c2c1c0f5f51666ec7ee48e89604b139964",
+        "success": true,
+        "first_target": true,
+        "exact_single_write": true,
+        "writes": 1,
+        "duplicate_write": false,
+        "error": null,
+        "history": [
+          [
+            "click",
+            294,
+            329
+          ],
+          [
+            "type",
+            "contact"
+          ],
+          [
+            "click",
+            318,
+            442
+          ],
+          [
+            "write",
+            "INV-813933"
+          ],
+          [
+            "click",
+            148,
+            570
+          ],
+          [
+            "wait"
+          ],
+          [
+            "wait"
+          ],
+          [
+            "done"
+          ]
+        ],
+        "observations": 7,
+        "chunk_lengths": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "wall_seconds": 0.9637025830015773
+      }
+    },
+    {
+      "single": {
+        "seed": 812034,
+        "initial": "a5ab6ef2494465f04f30a3dba9ed305c26e8597fb49bc93850851dd88be4b16f",
+        "success": true,
+        "first_target": true,
+        "exact_single_write": true,
+        "writes": 1,
+        "duplicate_write": false,
+        "error": null,
+        "history": [
+          [
+            "click",
+            316,
+            342
+          ],
+          [
+            "type",
+            "contact"
+          ],
+          [
+            "click",
+            341,
+            455
+          ],
+          [
+            "write",
+            "INV-813934"
+          ],
+          [
+            "click",
+            171,
+            583
+          ],
+          [
+            "wait"
+          ],
+          [
+            "wait"
+          ],
+          [
+            "done"
+          ]
+        ],
+        "observations": 8,
+        "chunk_lengths": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "wall_seconds": 2.1556780419996358
+      },
+      "chunk": {
+        "seed": 812034,
+        "initial": "a5ab6ef2494465f04f30a3dba9ed305c26e8597fb49bc93850851dd88be4b16f",
+        "success": true,
+        "first_target": true,
+        "exact_single_write": true,
+        "writes": 1,
+        "duplicate_write": false,
+        "error": null,
+        "history": [
+          [
+            "click",
+            316,
+            342
+          ],
+          [
+            "type",
+            "contact"
+          ],
+          [
+            "click",
+            341,
+            455
+          ],
+          [
+            "write",
+            "INV-813934"
+          ],
+          [
+            "click",
+            171,
+            583
+          ],
+          [
+            "wait"
+          ],
+          [
+            "wait"
+          ],
+          [
+            "done"
+          ]
+        ],
+        "observations": 7,
+        "chunk_lengths": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "wall_seconds": 1.9112724169972353
+      }
+    }
+  ],
+  "summary": {
+    "single": {
+      "cases": 2,
+      "verified": 2,
+      "duplicate_cases": 0,
+      "joint_successes": 2,
+      "mean_observations": 8.0,
+      "mean_seconds": 1.5099489584990806
+    },
+    "chunk": {
+      "cases": 2,
+      "verified": 2,
+      "duplicate_cases": 0,
+      "joint_successes": 2,
+      "mean_observations": 7.0,
+      "mean_seconds": 1.4374874999994063
+    }
+  },
+  "decode_stats": []
+}
