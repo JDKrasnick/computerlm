@@ -558,11 +558,21 @@
         "advanced without visible requested selection": 3
       }
     },
+    "django_first_action": [
+      24,
+      24
+    ],
+    "django_teacher_checkbox": [
+      0,
+      24
+    ],
     "source_receipts": {
       "structural/scope/structural43-router-admission.json": "e8518b2af8f066f738035ed4c1e164edfa112da139c1b7a94c3ae90d472ee913",
       "paired-campaign/structural43-router-structural-router.json": "efccc8b64794f2e27220f1d85d73e2967abe5cc6a7475ce1e42f6c54c4547fcb",
       "structural/scope/structural43-router-strict.json": "887ffcd20260df8636439a6299b5140a29995523af2fd06963d33306becff41f",
-      "paired-campaign/structural43-router-structural-scoped.json": "2f9d5ed0fefd6f41b30abc1f17a3c19c8822a08b9b71116022b9abcbdde05932"
+      "paired-campaign/structural43-router-structural-scoped.json": "2f9d5ed0fefd6f41b30abc1f17a3c19c8822a08b9b71116022b9abcbdde05932",
+      "resumed/structural43-router-django-first.json": "33d1652c8a298e63b5549cc5f23883bd0e858c7c99b3076676f9a82aef78e963",
+      "resumed/structural43-router-django-checkbox.json": "8e16ef7baf1f77c56c6344fb0c50c139fd0b168abb9b24079b63f6b7a29667bf"
     },
     "jobs": [
       {
@@ -576,7 +586,76 @@
         "id": "ap-tE4o0ZL1720JoPF8BzKpmj",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.03472792",
+        "metered_at_last_dispatch": "0.04648691",
+        "bound": "0.1850406666666666666666666667"
+      }
+    ]
+  },
+  "structural44-completion": {
+    "checkpoint": "3cc9392f017582a29acd5ee3b15013a5497df94b3e27d14971aaff84743eda6e",
+    "parent": "bd2c76e0f702fb67d9ab12f2e6b28696fdb76177b0277a3f8e008174528d71e7",
+    "volume": "computerlm-stage3b-executor/structural44-completion/run/adapter.pt",
+    "train_manifest": "609b83b8bb02ff2146a833d88c66ce09622ac865970a78c08151ca3fca8ebfc1",
+    "inputs": "cfab31b707882c84519b6fff900eaa564a4f19ff5d5b340a81b432be3b1d6847",
+    "samples": 2391,
+    "updates": 600,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 363.68503115,
+    "strict": {
+      "cases": 36,
+      "verified": 7,
+      "original": 7,
+      "both": 1,
+      "pairs": 18,
+      "first": 28,
+      "exact": 8,
+      "ack": 7,
+      "extra": 54,
+      "multiple": 21,
+      "correct_intermediate": 12,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 7,
+        "listening": 0,
+        "roster": 0
+      },
+      "failures": {
+        "advanced without visible requested selection": 12,
+        "extra writes": 16,
+        "verified": 7,
+        "missing or incorrect terminal acknowledgement": 1
+      }
+    },
+    "django_first_action": [
+      24,
+      24
+    ],
+    "django_teacher_checkbox": [
+      0,
+      24
+    ],
+    "source_receipts": {
+      "structural/scope/structural44-completion-admission.json": "b0e9f3bf3ebbe8ee7e59279d902fc27e2f8edfee80d6d29f43e36171ca45b835",
+      "paired-campaign/structural44-completion-structural-completion.json": "793b90a7cab88ed426f27f8608fbd1b8261e7badbc1ee6805e5da72ef2ae6890",
+      "structural/scope/structural44-completion-strict.json": "5087e3b5ae52b04cce2b791305032fc944f203649d3c70f53f4f6a08596ef141",
+      "paired-campaign/structural44-completion-structural-scoped.json": "68b84c96c0fe443ce9377a11f4ef40bfe27de407352e43c560615e92aa51b75e",
+      "resumed/structural44-completion-django-first.json": "9735ea049105c6835ddf5dbea3a47dabd8f45cb78d949e2bb3557d42d43601be",
+      "resumed/structural44-completion-django-checkbox.json": "453fb96e3d1e132c84062f2bb6cde8c38b0917839977be88a3e6aa3082f81823"
+    },
+    "jobs": [
+      {
+        "id": "ap-9M9bLxz4gmslVM6XkfBu96",
+        "job": "structural-completion",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.56333897",
+        "bound": "1.600366222222222222222222222"
+      },
+      {
+        "id": "ap-tqslnnZjIcbNb6yVaggMmf",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.06206334",
         "bound": "0.1850406666666666666666666667"
       }
     ]

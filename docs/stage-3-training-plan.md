@@ -232,6 +232,7 @@ The user reopened single-action training after run 34. Run 33 remains the refere
 | 41 | Jointly trained continuous click location and status on 3,255 decisions. The 288 new workflows included master checkboxes and 636 matched name substitutions. | 23/36 | 7/18 | 0/36 | Rejected on guided selection. On identical Django teacher states, the exact checkbox hit rate rose from 0/24 for 38 to 5/24. |
 | 42 | Calibrated trust between run 39’s frozen action predictors on 716 fresh decisions, reserving 318 decisions for validation. | 31/36 | 13/18 | 0/36 | Correct intermediate selection signals rose from 21/24 to 23/24. Four workflows still ended before the write. |
 | 43 | Trained two selectors on disagreements between run 39’s action predictors. Included 120 Flask-Admin workflows with verified SQLite writes. | 31/36 | 13/18 | 0/36 | Both selectors reproduced the incumbent’s action-type accuracy in every calibration domain. The browser result matched run 39. |
+| 44 | Trained a completion verifier on 2,391 decisions, including 144 workflows with independently checked durable writes. | 7/36 | 1/18 | 21/36 | Rejected. The model produced 54 excess writes. Inventory action accuracy improved from 81/112 to 87/112, while Flask-Admin stayed at 69/110. |
 
 Run 38 finished 0/24 Django workflows despite correct opening verification in 24/24. Three cases wrote all three rows and 21 made no write. Run 41 retained 24/24 opening verifications. Its checkbox-only replay supplies the correct preceding step and measures the first point against the intended checkbox.
 
