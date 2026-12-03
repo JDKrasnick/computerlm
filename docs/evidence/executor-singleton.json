@@ -21,10 +21,10 @@
       "basis": "Direct user raised lifetime only for later-phase headroom; $8 post-pass and $0.30 review ring-fenced. Final singleton stays $2.96 inclusive, one attempt."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T07:00:59.823607+00:00",
-  "lifetime_posted_usd": "37.14148182",
-  "conservative_committed_at_last_check_usd": "38.11625215000000000000000000",
-  "decision": "The upper-vision adapter added two entry-workflow wins on the indexed broad panel, reaching 25/40 versus 23/40 with the adapter disabled. All 40 disabled traces matched run 33. Entry rose to 3/10, with attachment 10/10, navigation 2/10 and unavailable-control 10/10. No case regressed on this panel. Its five losses on the primary guided panel still close singleton selection with run 33 retained.",
+  "meter_as_of_utc": "2026-12-03T07:05:19.078631+00:00",
+  "lifetime_posted_usd": "37.18228132",
+  "conservative_committed_at_last_check_usd": "38.07121329888888888888888889",
+  "decision": "In a local inference-only test on run 33, perfectly predicted three-token proposals reproduced cached greedy tokens on one 640-token prompt. At six output tokens, cached greedy took 25.01 seconds and the perfect draft took 25.58. At ten tokens, the times were 51.11 and 33.15 seconds. Both are medians of four warmed runs on an Apple M4 CPU with two Torch threads. This bounds the opportunity at perfect acceptance on this prompt; learned acceptance, GPU timing and whole-browser latency remain unmeasured. Scripted same-step chunks saved one observation on each of two entry resets.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -409,6 +409,24 @@
         11
       ],
       "retention_receipt": "Canberra/paired-campaign/structural33-evidence-retention.json"
+    },
+    {
+      "checkpoint": "structural34-upper-vision",
+      "sha256": "78fa0916396cb12ba97c3f7b01180c281eae5b744b412f92297fdc1fefe3f7b3",
+      "transfer_receipt": "Canberra/paired-campaign/structural34-upper-vision-structural-dev.json",
+      "first": 28,
+      "exact": 26,
+      "acknowledgement": 26,
+      "multiple": 0,
+      "verified": 26,
+      "cases": 36,
+      "both": 10,
+      "pairs": 18,
+      "families": {
+        "listening": 7,
+        "roster": 8,
+        "holdings": 11
+      }
     }
   ],
   "active_step_development": [
@@ -1020,6 +1038,7 @@
     "Canberra/paired-campaign/structural32-identity-retention.json": "e0eeace472d8fef0b743cfc4bed0557f426387cbd367db9837c1a6a5133bbecb",
     "Canberra/paired-campaign/structural33-evidence-structural-dev.json": "6bbe95ea645034bca1cf11ac7cc21033d2526d0da6c71b0cf736129324186728",
     "Canberra/paired-campaign/structural33-evidence-retention.json": "a3357e58d627bfe32c6d64372bc802869ab9298a0738fdfc2a05470865f615d1",
+    "Canberra/paired-campaign/structural34-upper-vision-structural-dev.json": "b038ed8fa9674b6b30ee3914b6de433196fe00f664e114d8116a5dd0c025ab3d",
     "Canberra/structural/scope/scoped-dev-seal.json": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
     "Canberra/paired-campaign/goal-browser-h200-10-focus-resumed-structural-scoped.json": "e20770b166e549543217e53fc7fc91d5d761f70df688bfcbc2ea0998615c600b",
     "Canberra/paired-campaign/paired19-conditional-structural-scoped.json": "bfba039c79b9fed4420e6c397257dd9fb0006ade7a321bf810dd88091f3ab29f",
@@ -1128,7 +1147,8 @@
     "Canberra/paired-campaign/dispatch.py": "5efb5cf91363076258f9f30111e40acf9f50be870475ff55e178f8e156113cdb",
     "Canberra/paired-campaign/final_admission.py": "d413952723706c9cb392858d7b6e97b255ee48f5fd5c4ec583cf5f93ba7e9266",
     "Canberra/paired-campaign/final-guard-checks.json": "ed7b67be6d43c6a0a42f8566461c99526415e3038e6be3046823834b7e63f7df",
-    "Canberra/structural/scope/broad32-seal.json": "6033dc9e3fa008620bf3528e146c620865493dcf2b9fe487fbfd5cc699749923"
+    "Canberra/structural/scope/broad32-seal.json": "6033dc9e3fa008620bf3528e146c620865493dcf2b9fe487fbfd5cc699749923",
+    "Port-au-Prince/short-mtp-timing.json": "ec49d700f8bfa52c895481832aa8b19d337891c90cb753ae809dd09dbf2987e6"
   },
   "executor_role_audits": [
     {
@@ -1882,5 +1902,27 @@
         "wait": 6
       }
     }
-  ]
+  ],
+  "mtp_oracle_cpu_timing": {
+    "prompt_tokens": 640,
+    "timings": {
+      "6": {
+        "cached_greedy": 25.008126270498906,
+        "perfect_draft": 25.57703502149525
+      },
+      "10": {
+        "cached_greedy": 51.11442474999785,
+        "perfect_draft": 33.14753743750407
+      }
+    },
+    "checkpoint": "41e8a8b2dc3e324399840688c823049186cfe8f9bd90012da2b9bd41182f95f2",
+    "model": "Qwen3.5-0.8B",
+    "hardware": "Apple M4 CPU, 2 Torch threads, macOS 26.5.2",
+    "scope": "suffix generation only, one existing development screenshot; identical greedy tokens verified on every repeat",
+    "timing": "median wall seconds, 4 warm measurements per arm per length, alternating order",
+    "proposal": "100% oracle proposals substituted after charging real untrained draft-head forward and argmax time; no learned acceptance estimate",
+    "script_sha256": "e92dbd9dae08ca1dc321d5093ff663381e61564121543989212eb190b278b7fb",
+    "paid_cost_usd": 0,
+    "receipt": "Port-au-Prince/short-mtp-timing.json"
+  }
 }

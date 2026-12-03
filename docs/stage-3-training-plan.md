@@ -189,6 +189,7 @@ The structural development panel has 36 live cases from three sites and 18 match
 | structural31-stepstatus | 27/36 | 20/36 | 9/18 | 0/36 | 0/48, 51/108, 0/12 |
 | structural32-identity | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
 | structural33-evidence | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
+| structural34-upper-vision | 28/36 | 26/36 | 10/18 | 0/36 | Unmeasured |
 
 On these same development resets, the upstream plan now supplies the current step. Each intermediate completion requires the requested selection to be visible. The scripted reference completed 36/36. Compare later fits with their parents under this same contract.
 
@@ -211,9 +212,9 @@ Schedule a new singleton fit only when paired browser traces identify an executo
 
 The user has closed open-ended singleton training. The final authorized candidate adapts only the last visual block. Its fit and assessments are capped together at $2.96. Reserve $0.30 for independent review and $8.00 for post-promotion work, comprising $4.00 for the initial entry-fixture chunk and three-token MTP comparison and $4.00 for a separately costed conditional follow-up. All other headroom remains uncommitted. After the final candidate, select or stop and record the remaining funds.
 
-The upper-vision adapter added two entry-workflow wins on the indexed broad panel, reaching 25/40 versus 23/40 with the adapter disabled. All 40 disabled traces matched run 33. Entry rose to 3/10, with attachment 10/10, navigation 2/10 and unavailable-control 10/10. No case regressed on this panel. Its five losses on the primary guided panel still close singleton selection with run 33 retained.
+In a local inference-only test on run 33, perfectly predicted three-token proposals reproduced cached greedy tokens on one 640-token prompt. At six output tokens, cached greedy took 25.01 seconds and the perfect draft took 25.58. At ten tokens, the times were 51.11 and 33.15 seconds. Both are medians of four warmed runs on an Apple M4 CPU with two Torch threads. This bounds the opportunity at perfect acceptance on this prompt; learned acceptance, GPU timing and whole-browser latency remain unmeasured. Scripted same-step chunks saved one observation on each of two entry resets.
 
-Metered lifetime spend at 2026-12-03 07:00:59 UTC was $37.14 of $70. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+Metered lifetime spend at 2026-12-03 07:05:19 UTC was $37.18 of $70. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.
