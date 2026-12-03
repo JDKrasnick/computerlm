@@ -1,10 +1,10 @@
 {
   "paths": "Paths start under the named workspace's .context directory. Adapter files are RUN/adapter.pt in Canberra.",
   "campaign_cap_usd": 35,
-  "meter_as_of_utc": "2026-12-03T03:55:32.066348+00:00",
+  "meter_as_of_utc": "2026-12-03T03:59:13.753885+00:00",
   "lifetime_posted_usd": "30.83027324",
-  "conservative_committed_at_last_check_usd": "32.26808795888888888888888889",
-  "decision": "Checkpoint 27 retained 45/48 ordered, 105/108 familiar and 11/12 chain workflows. On the 36 development starts, it selected the correct first control 26 times. On the 24 teacher-selected states needing a commit, it chose that control 15 times. It reached a commit opportunity in 17 live workflows and chose the correct control on 12 first opportunities. A fresh singleton candidate must still qualify for independent review. Learned chunk training remains gated.",
+  "conservative_committed_at_last_check_usd": "32.18089814111111111111111112",
+  "decision": "On the separate retry development panel, checkpoint 27 completed 26/48 workflows and committed multiple writes in 18/48. It passed 10/12 ordinary requests, 11/12 background misses, 2/12 rejected writes and 3/12 workflows requiring a second confirmation step. Run 19 previously completed 29/48 with 15 multiple-write cases. The independent test remains sealed while the trainer evaluates another repair.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -28,7 +28,19 @@
         106,
         11
       ],
-      "retention_receipt": "Canberra/paired-campaign/paired19-conditional-retention.json"
+      "retention_receipt": "Canberra/paired-campaign/paired19-conditional-retention.json",
+      "retry-dev": {
+        "verified": 29,
+        "cases": 48,
+        "multiple": 15,
+        "receipt": "Canberra/paired-campaign/paired19-conditional-retry-dev.json"
+      },
+      "pending-dev": {
+        "verified": 34,
+        "cases": 36,
+        "multiple": 0,
+        "receipt": "Canberra/paired-campaign/paired19-conditional-pending-dev.json"
+      }
     },
     {
       "checkpoint": "structural20-pairs",
@@ -124,7 +136,19 @@
         88,
         11
       ],
-      "retention_receipt": "Canberra/paired-campaign/structural24-controls-retention.json"
+      "retention_receipt": "Canberra/paired-campaign/structural24-controls-retention.json",
+      "retry-dev": {
+        "verified": 29,
+        "cases": 48,
+        "multiple": 15,
+        "receipt": "Canberra/paired-campaign/structural24-controls-retry-dev.json"
+      },
+      "pending-dev": {
+        "verified": 35,
+        "cases": 36,
+        "multiple": 1,
+        "receipt": "Canberra/paired-campaign/structural24-controls-pending-dev.json"
+      }
     },
     {
       "checkpoint": "structural25-anchor",
@@ -196,7 +220,13 @@
         105,
         11
       ],
-      "retention_receipt": "Canberra/paired-campaign/structural27-feedback-retention.json"
+      "retention_receipt": "Canberra/paired-campaign/structural27-feedback-retention.json",
+      "retry-dev": {
+        "verified": 26,
+        "cases": 48,
+        "multiple": 18,
+        "receipt": "Canberra/paired-campaign/structural27-feedback-retry-dev.json"
+      }
     }
   ],
   "independent_reviews": [
@@ -309,18 +339,23 @@
   "receipts_sha256": {
     "Canberra/paired-campaign/paired19-conditional-structural-dev.json": "8f844a6aba58a7b0db3376bf40276d1ce9d655bfa4f1962cbd149482c7bdea1c",
     "Canberra/paired-campaign/paired19-conditional-retention.json": "7d4738ef36ab7b6c456fd619317843bed64f833b27a5aff4e800487b10e9bc06",
+    "Canberra/paired-campaign/paired19-conditional-retry-dev.json": "1efe60fb9ec5713a57058f77061dc65c8eb19c9854f8e70b0ebc5159cf26738b",
+    "Canberra/paired-campaign/paired19-conditional-pending-dev.json": "74cc91918af64ec6770dfb3a3aece4242881589f216794c1984797f13cfb556d",
     "Canberra/paired-campaign/structural20-pairs-structural-dev.json": "a73346ad7c701ba69bd72f2a01ea46d52b6bd5d085f22d6fe0c9ee035ea6f5b5",
     "Canberra/paired-campaign/structural21-labels-structural-dev.json": "498b32cc8c0987c96e7c0e893591695c54db43cf68017f25e9fd82fddd5103ee",
     "Canberra/paired-campaign/structural22-recovery-structural-dev.json": "8b992066be7e6b9ba1d6bd439d05c38f69b4f5e57548978f1c9dce52792c3387",
     "Canberra/paired-campaign/structural23-live-structural-dev.json": "1ec7562e1fb01867af05d6b60e99e7521d8dc1d4f3aee09ed6908322c81993a0",
     "Canberra/paired-campaign/structural24-controls-structural-dev.json": "ef7337a2c91a4e280701261d9d21e906f3b7aa4c704ed103e0d76fbfa5ea81e8",
     "Canberra/paired-campaign/structural24-controls-retention.json": "2a4f3c936b1bf19007e252b3f29f90ed03db56aa15a28827796f17895ba0b266",
+    "Canberra/paired-campaign/structural24-controls-retry-dev.json": "4d9c3463420c968d29df2961baa8c001f6dd3a2535c0706b71efb2ca85a566f9",
+    "Canberra/paired-campaign/structural24-controls-pending-dev.json": "60b06dbecb4267500dc03590e3b5bffa79c30d5f42a77cf704303680b10f43a4",
     "Canberra/paired-campaign/structural25-anchor-structural-dev.json": "3f463d33e263c44e560979b4573e964287ecf91665f6c840d555a181551d24ed",
     "Canberra/paired-campaign/structural25-anchor-retention.json": "bd4f448284f23f703b3f8247fc44cfe86c2b2571e3821ab165f2f29cd10bb7e2",
     "Canberra/paired-campaign/structural26-routed-structural-dev.json": "f09b52c20e449665c1de06c5f999a2dc2bf5ec68ce942ea97b172fc4b3425474",
     "Canberra/paired-campaign/structural26-routed-retention.json": "0914315def28497a3e53b8b3377911e26f37f9f3589546cb6c55517e73192728",
     "Canberra/paired-campaign/structural27-feedback-structural-dev.json": "87fea75ccec3b46471ac8310d0f7007bbecd06642fe00bbabe229b3a05d0aa56",
     "Canberra/paired-campaign/structural27-feedback-retention.json": "802ffb58eca4c4f930436803e0fe40499d3ec8f6cd13949a6b74ff08d3528b52",
+    "Canberra/paired-campaign/structural27-feedback-retry-dev.json": "fb2d0e9b23f460c6898082c22a3b3bd07f4c295ef2729d1afaa7ef1008b997a0",
     "Canberra/paired-campaign/prep01-prepare.json": "39c759f85565923e49c8d2cd657007a27f040d7e6e532b47fae276a16000069f",
     "Canberra/paired-campaign/paired11-focus-fit.json": "b390d0a83f61e68b71e8c0aa04fefb3890e6d7f82a19bc9945ee44976ea82991",
     "Canberra/paired-campaign/paired11-control-fit.json": "bddd9e290a464b00e20234a90fe829a851fadd3413838e5b10debd7532836d15",
@@ -362,10 +397,8 @@
     "Canberra/paired-campaign/paired18-patch-causal-diagnostic.json": "3712fcac172d0fc59aaf71bff2fe7cb5db02a73a6ab7c8afad012b53f9937d94",
     "Canberra/paired-campaign/paired19-data-fast-ack.json": "2af32f839f26768ba78f218d3e676fb887aa6d0063c9137c2d224bec3b3c2843",
     "Canberra/paired-campaign/paired19-conditional-fit.json": "54f02f7dfed5d9a1a8760be5b6dae49fc04905552bffbfb7bbb4f8d0f48708d3",
-    "Canberra/paired-campaign/paired19-conditional-pending-dev.json": "74cc91918af64ec6770dfb3a3aece4242881589f216794c1984797f13cfb556d",
     "Canberra/paired-campaign/paired19-conditional-select.json": "21eaebb94fdc6912fe02bcd2b4b692353914c008d26e14e0629472410a3ee1c7",
     "Canberra/paired-campaign/paired19-conditional-diagnostic.json": "3514a1dc7ed0ed81790711ee7e3f1bedbd89bf59b54acf6413f270ac06c0ac0b",
-    "Canberra/paired-campaign/paired19-conditional-retry-dev.json": "1efe60fb9ec5713a57058f77061dc65c8eb19c9854f8e70b0ebc5159cf26738b",
     "Canberra/paired-campaign/structural20-pairs-structural-fit.json": "be8575f4a1a18219f542b67b7154c1be8a00c85653928644a6c610a387d977a6",
     "Canberra/paired-campaign/structural21-labels-structural-fit.json": "579534dfebeb37226914e4824d659882ab29fe06e1f3c8f8bce60d3c686d4983",
     "Canberra/paired-campaign/structural22-recovery-structural-fit.json": "4634084c8e5ec1e4508f20486ae790a17cbd4be119a3dbfbf7209d406954ba2e",
@@ -374,8 +407,6 @@
     "Canberra/paired-campaign/structural20-to23-structural-stages.json": "a036fa32b381cdc40c21c2c14a51b4364652013f89c189940a19e86d40199d7b",
     "Canberra/paired-campaign/structural24-controls-structural-head.json": "3c289a5d8bec917247678045e3656200e188797d34dcc19ad7fc579ff37014f6",
     "Canberra/paired-campaign/structural24-attribution-structural-stages.json": "ef57f386a7516c7cb5074f36cea8173c643ee523dfd08ef0608bc646c1545d64",
-    "Canberra/paired-campaign/structural24-controls-retry-dev.json": "4d9c3463420c968d29df2961baa8c001f6dd3a2535c0706b71efb2ca85a566f9",
-    "Canberra/paired-campaign/structural24-controls-pending-dev.json": "60b06dbecb4267500dc03590e3b5bffa79c30d5f42a77cf704303680b10f43a4",
     "Canberra/paired-campaign/structural25-anchor-structural-affinity.json": "6e373a0938d45fc21ff49430f2a3b9bb14a8a99feca790bdeef565e901b0b255",
     "Canberra/paired-campaign/structural25-attribution-structural-stages.json": "cb3b64de97ea7696f1004f65a21621ba215c8f6dde4054d5cb6e8477b9f5ce6b",
     "Canberra/paired-campaign/structural26-routed-structural-regions.json": "62989a2700b2165fbf4ed5716082af70d0ef24b65c5b2dc2d9e0d200b1faee17",
