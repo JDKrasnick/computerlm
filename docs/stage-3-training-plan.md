@@ -150,7 +150,29 @@ Compare frozen SFT, supervised replay of verified successes, and RL from the sam
 
 The native 0.8B single-action policy in the Canberra training checkout owns the baseline. Freeze its adapter, inference code, data manifest and evaluation receipts when the same checkpoint passes the independent confirmation and retention criteria. On 24 sealed cases across three unseen site families require at least 18 verified completions, at least 4/8 per family, 9/12 complete instruction pairs and zero cases with duplicate committed writes. Retain at least 44/48 ordered workflows, 104/108 familiar cases and 10/12 chains. Reserve whole sites outside training and selection. Retire a confirmation panel once it informs tuning.
 
-As of December 2, run 19 scored 4/24 on its independent panel with zero complete pairs and one duplicate-write case. Run 26 preserved all 168 familiar pass/fail outcomes and passed 20/36 structural development workflows. Run 27 completed 430 feedback-training updates and passed 21/36 structural development workflows, with 26/36 correct first targets. These development scores leave single-action promotion open.
+<!-- singleton-scores-start -->
+### Native singleton results
+
+The structural development panel has 36 live cases from three sites and 18 matched instruction pairs. A verified case requires exactly one requested durable write and observed acknowledgement before completion. Retention counts are ordered workflows out of 48, familiar workflows out of 108, and chains out of 12.
+
+| Checkpoint | First correct | Verified | Complete pairs | Multiple writes | Retention |
+|---|---:|---:|---:|---:|---|
+| paired19-conditional | 13/36 | 0/36 | 0/18 | 0/36 | 46/48, 106/108, 11/12 |
+| structural20-pairs | 21/36 | 18/36 | 5/18 | 0/36 | Unmeasured |
+| structural21-labels | 21/36 | 18/36 | 6/18 | 0/36 | Unmeasured |
+| structural22-recovery | 19/36 | 15/36 | 5/18 | 0/36 | Unmeasured |
+| structural23-live | 18/36 | 17/36 | 4/18 | 0/36 | Unmeasured |
+| structural24-controls | 21/36 | 22/36 | 9/18 | 0/36 | 35/48, 88/108, 11/12 |
+| structural25-anchor | 14/36 | 9/36 | 1/18 | 0/36 | 45/48, 107/108, 11/12 |
+| structural26-routed | 27/36 | 20/36 | 5/18 | 0/36 | 46/48, 106/108, 11/12 |
+| structural27-feedback | 26/36 | 21/36 | 6/18 | 0/36 | 45/48, 105/108, 11/12 |
+
+The first confirmation of checkpoint 15 yielded 33/36 completions, 15/18 complete pairs and two cases with repeated writes. On the separate 24-case confirmation of checkpoint 19, run 10 completed 1/24 and checkpoint 19 completed 4/24, with 0/12 complete pairs for each. Multiple-write cases fell from 13 to one. Both panels were retired after review.
+
+Checkpoint 27 retained all three minimum scores and improved structural completion by one case over checkpoint 26. Its 21/36 completions and 6/18 complete pairs fall below the development selection criteria of 27/36 and 14/18. Continue single-action training under the existing cap. The next independent panel remains sealed and action-chunk training awaits independent promotion.
+
+Metered lifetime spend at 2026-12-03 03:48:38 UTC was $30.58 of $35. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+<!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.
 2. Train the native executor to emit variable-length chunks. During rollout consume the predicted sequence in order, interrupt on errors, changed plan or cancellation, and require a fresh observation before declaring a write successful. Retain singleton execution as the matched control. Record chunk lengths, observations, elapsed time, first target, exact writes, duplicate writes and independently verified completion on identical resets. Compare observations and latency on jointly successful cases and report failures for each arm.

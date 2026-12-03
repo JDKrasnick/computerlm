@@ -1,0 +1,396 @@
+{
+  "paths": "Paths start under the named workspace's .context directory. Adapter files are RUN/adapter.pt in Canberra.",
+  "campaign_cap_usd": 35,
+  "meter_as_of_utc": "2026-12-03T03:48:38.492328+00:00",
+  "lifetime_posted_usd": "30.57944604",
+  "conservative_committed_at_last_check_usd": "31.97055912555555555555555555",
+  "decision": "Checkpoint 27 retained all three minimum scores and improved structural completion by one case over checkpoint 26. Its 21/36 completions and 6/18 complete pairs fall below the development selection criteria of 27/36 and 14/18. Continue single-action training under the existing cap. The next independent panel remains sealed and action-chunk training awaits independent promotion.",
+  "structural_development": [
+    {
+      "checkpoint": "paired19-conditional",
+      "sha256": "03547ddab45f76904acd8e7b795c01fc34b7107d810cebc3d33ee499ecebf93d",
+      "transfer_receipt": "Canberra/paired-campaign/paired19-conditional-structural-dev.json",
+      "first": 13,
+      "exact": 0,
+      "acknowledgement": 0,
+      "multiple": 0,
+      "verified": 0,
+      "cases": 36,
+      "both": 0,
+      "pairs": 18,
+      "families": {
+        "listening": 0,
+        "roster": 0,
+        "holdings": 0
+      },
+      "retention": [
+        46,
+        106,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/paired19-conditional-retention.json"
+    },
+    {
+      "checkpoint": "structural20-pairs",
+      "sha256": "76bccae9cb5f74343a816e02337ed10d92dbcd894e58dda3bd4d346a856a262e",
+      "transfer_receipt": "Canberra/paired-campaign/structural20-pairs-structural-dev.json",
+      "first": 21,
+      "exact": 18,
+      "acknowledgement": 18,
+      "multiple": 0,
+      "verified": 18,
+      "cases": 36,
+      "both": 5,
+      "pairs": 18,
+      "families": {
+        "listening": 4,
+        "roster": 7,
+        "holdings": 7
+      }
+    },
+    {
+      "checkpoint": "structural21-labels",
+      "sha256": "1183393db5f2030d85e1ba7f13c4abdf88806a1383b66a8fcd67a5e438dbe73a",
+      "transfer_receipt": "Canberra/paired-campaign/structural21-labels-structural-dev.json",
+      "first": 21,
+      "exact": 18,
+      "acknowledgement": 18,
+      "multiple": 0,
+      "verified": 18,
+      "cases": 36,
+      "both": 6,
+      "pairs": 18,
+      "families": {
+        "listening": 3,
+        "roster": 7,
+        "holdings": 8
+      }
+    },
+    {
+      "checkpoint": "structural22-recovery",
+      "sha256": "7dd8696bfcc08b325f124d9d404b42c0d89a4a81a22972103e50a3298a3b55da",
+      "transfer_receipt": "Canberra/paired-campaign/structural22-recovery-structural-dev.json",
+      "first": 19,
+      "exact": 15,
+      "acknowledgement": 15,
+      "multiple": 0,
+      "verified": 15,
+      "cases": 36,
+      "both": 5,
+      "pairs": 18,
+      "families": {
+        "listening": 2,
+        "roster": 5,
+        "holdings": 8
+      }
+    },
+    {
+      "checkpoint": "structural23-live",
+      "sha256": "84201ef77a6f01a97eeaca74822ce7d8b63da454d193c32cd5d76b3ffed0deb8",
+      "transfer_receipt": "Canberra/paired-campaign/structural23-live-structural-dev.json",
+      "first": 18,
+      "exact": 17,
+      "acknowledgement": 17,
+      "multiple": 0,
+      "verified": 17,
+      "cases": 36,
+      "both": 4,
+      "pairs": 18,
+      "families": {
+        "listening": 5,
+        "roster": 6,
+        "holdings": 6
+      }
+    },
+    {
+      "checkpoint": "structural24-controls",
+      "sha256": "d29c0ff09c13d7cfe771cf5dd172d65b1086c377a5f4c69d5d946007cabd4983",
+      "transfer_receipt": "Canberra/paired-campaign/structural24-controls-structural-dev.json",
+      "first": 21,
+      "exact": 22,
+      "acknowledgement": 22,
+      "multiple": 0,
+      "verified": 22,
+      "cases": 36,
+      "both": 9,
+      "pairs": 18,
+      "families": {
+        "listening": 5,
+        "roster": 10,
+        "holdings": 7
+      },
+      "retention": [
+        35,
+        88,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural24-controls-retention.json"
+    },
+    {
+      "checkpoint": "structural25-anchor",
+      "sha256": "84ea9765adc085b72c179bfedbc4876ecc5c4acf0146a658a76ac7ab5c22ce1c",
+      "transfer_receipt": "Canberra/paired-campaign/structural25-anchor-structural-dev.json",
+      "first": 14,
+      "exact": 9,
+      "acknowledgement": 9,
+      "multiple": 0,
+      "verified": 9,
+      "cases": 36,
+      "both": 1,
+      "pairs": 18,
+      "families": {
+        "listening": 1,
+        "roster": 5,
+        "holdings": 3
+      },
+      "retention": [
+        45,
+        107,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural25-anchor-retention.json"
+    },
+    {
+      "checkpoint": "structural26-routed",
+      "sha256": "34afe75811a3ff3b63e85bbc4854cac6dd571f00653600909acc7ab2f48afa70",
+      "transfer_receipt": "Canberra/paired-campaign/structural26-routed-structural-dev.json",
+      "first": 27,
+      "exact": 20,
+      "acknowledgement": 20,
+      "multiple": 0,
+      "verified": 20,
+      "cases": 36,
+      "both": 5,
+      "pairs": 18,
+      "families": {
+        "listening": 4,
+        "roster": 6,
+        "holdings": 10
+      },
+      "retention": [
+        46,
+        106,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural26-routed-retention.json"
+    },
+    {
+      "checkpoint": "structural27-feedback",
+      "sha256": "8f1d4b6baf29048e7b666bb3ee48e74f269e812445320ed5034c044edfef92d5",
+      "transfer_receipt": "Canberra/paired-campaign/structural27-feedback-structural-dev.json",
+      "first": 26,
+      "exact": 21,
+      "acknowledgement": 21,
+      "multiple": 0,
+      "verified": 21,
+      "cases": 36,
+      "both": 6,
+      "pairs": 18,
+      "families": {
+        "listening": 4,
+        "roster": 7,
+        "holdings": 10
+      },
+      "retention": [
+        45,
+        105,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural27-feedback-retention.json"
+    }
+  ],
+  "independent_reviews": [
+    {
+      "receipt": "Port-au-Prince/reviewer-eval/paired19-conditional-results.json",
+      "source": "387649baed5399497c5a982957afd122c7a146e0db1b743affa02b37f3d75deb",
+      "checkpoint_hashes": {
+        "goal-browser-h200-10-focus-resumed": "269ff33af2c681cf9abf2dda7b60d2abdab54054fa9f2becb608e683ed728fc9",
+        "paired19-conditional": "03547ddab45f76904acd8e7b795c01fc34b7107d810cebc3d33ee499ecebf93d"
+      },
+      "outcomes": [
+        {
+          "run": "reference",
+          "families": {
+            "picking": 8,
+            "digest": 8,
+            "playlist": 8
+          },
+          "metrics": {
+            "first_correct": 24,
+            "exact_write": 24,
+            "acknowledged": 24,
+            "extra_write_cases": 0,
+            "verified": 24,
+            "complete_pairs": 12
+          },
+          "panel_passed": true
+        },
+        {
+          "run": "goal-browser-h200-10-focus-resumed",
+          "families": {
+            "picking": 0,
+            "digest": 0,
+            "playlist": 1
+          },
+          "metrics": {
+            "first_correct": 8,
+            "exact_write": 2,
+            "acknowledged": 1,
+            "extra_write_cases": 13,
+            "verified": 1,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        {
+          "run": "paired19-conditional",
+          "families": {
+            "picking": 4,
+            "digest": 0,
+            "playlist": 0
+          },
+          "metrics": {
+            "first_correct": 5,
+            "exact_write": 4,
+            "acknowledged": 4,
+            "extra_write_cases": 1,
+            "verified": 4,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        }
+      ]
+    }
+  ],
+  "nonzero_job_exits": [
+    {
+      "run": "paired16-receipts",
+      "job": "fit",
+      "log": "Canberra/paired-campaign/24-paired16-receipts-fit.log",
+      "exit_code": 1,
+      "scored_receipt_present": false
+    },
+    {
+      "run": "paired17-causal",
+      "job": "audit",
+      "log": "Canberra/paired-campaign/29-paired17-causal-audit.log",
+      "exit_code": 1,
+      "scored_receipt_present": false
+    },
+    {
+      "run": "paired18-patch",
+      "job": "retention",
+      "log": "Canberra/paired-campaign/38-paired18-patch-retention.log",
+      "exit_code": 1,
+      "scored_receipt_present": true
+    },
+    {
+      "run": "paired19-data",
+      "job": "fast-ack",
+      "log": "Canberra/paired-campaign/41-paired19-data-fast-ack.log",
+      "exit_code": 1,
+      "scored_receipt_present": true
+    },
+    {
+      "run": "structural20-pairs",
+      "job": "structural-fit",
+      "log": "Canberra/paired-campaign/50-structural20-pairs-structural-fit.log",
+      "exit_code": 1,
+      "scored_receipt_present": true
+    },
+    {
+      "run": "structural27-feedback",
+      "job": "structural-feedback",
+      "log": "Canberra/paired-campaign/76-structural27-feedback-structural-feedback.log",
+      "exit_code": 1,
+      "scored_receipt_present": true
+    }
+  ],
+  "receipts_sha256": {
+    "Canberra/paired-campaign/paired19-conditional-structural-dev.json": "8f844a6aba58a7b0db3376bf40276d1ce9d655bfa4f1962cbd149482c7bdea1c",
+    "Canberra/paired-campaign/paired19-conditional-retention.json": "7d4738ef36ab7b6c456fd619317843bed64f833b27a5aff4e800487b10e9bc06",
+    "Canberra/paired-campaign/structural20-pairs-structural-dev.json": "a73346ad7c701ba69bd72f2a01ea46d52b6bd5d085f22d6fe0c9ee035ea6f5b5",
+    "Canberra/paired-campaign/structural21-labels-structural-dev.json": "498b32cc8c0987c96e7c0e893591695c54db43cf68017f25e9fd82fddd5103ee",
+    "Canberra/paired-campaign/structural22-recovery-structural-dev.json": "8b992066be7e6b9ba1d6bd439d05c38f69b4f5e57548978f1c9dce52792c3387",
+    "Canberra/paired-campaign/structural23-live-structural-dev.json": "1ec7562e1fb01867af05d6b60e99e7521d8dc1d4f3aee09ed6908322c81993a0",
+    "Canberra/paired-campaign/structural24-controls-structural-dev.json": "ef7337a2c91a4e280701261d9d21e906f3b7aa4c704ed103e0d76fbfa5ea81e8",
+    "Canberra/paired-campaign/structural24-controls-retention.json": "2a4f3c936b1bf19007e252b3f29f90ed03db56aa15a28827796f17895ba0b266",
+    "Canberra/paired-campaign/structural25-anchor-structural-dev.json": "3f463d33e263c44e560979b4573e964287ecf91665f6c840d555a181551d24ed",
+    "Canberra/paired-campaign/structural25-anchor-retention.json": "bd4f448284f23f703b3f8247fc44cfe86c2b2571e3821ab165f2f29cd10bb7e2",
+    "Canberra/paired-campaign/structural26-routed-structural-dev.json": "f09b52c20e449665c1de06c5f999a2dc2bf5ec68ce942ea97b172fc4b3425474",
+    "Canberra/paired-campaign/structural26-routed-retention.json": "0914315def28497a3e53b8b3377911e26f37f9f3589546cb6c55517e73192728",
+    "Canberra/paired-campaign/structural27-feedback-structural-dev.json": "87fea75ccec3b46471ac8310d0f7007bbecd06642fe00bbabe229b3a05d0aa56",
+    "Canberra/paired-campaign/structural27-feedback-retention.json": "802ffb58eca4c4f930436803e0fe40499d3ec8f6cd13949a6b74ff08d3528b52",
+    "Canberra/paired-campaign/prep01-prepare.json": "39c759f85565923e49c8d2cd657007a27f040d7e6e532b47fae276a16000069f",
+    "Canberra/paired-campaign/paired11-focus-fit.json": "b390d0a83f61e68b71e8c0aa04fefb3890e6d7f82a19bc9945ee44976ea82991",
+    "Canberra/paired-campaign/paired11-control-fit.json": "bddd9e290a464b00e20234a90fe829a851fadd3413838e5b10debd7532836d15",
+    "Canberra/paired-campaign/paired11-focus-select.json": "90b39e2c266a657d1a6eb08afacd2fe95667f1b6b6197112483c34a192e2512b",
+    "Canberra/paired-campaign/paired11-control-select.json": "90f7d7e48e86a065a1a70263ab1e57e28d6d818f31415b8c6278be8e30fec383",
+    "Canberra/paired-campaign/goal-browser-h200-10-focus-resumed-select.json": "2bed2b4d66c5bef0815a0ae7b77e459426296db0f68a664ae747fbba6816fe7f",
+    "Canberra/paired-campaign/paired12-rank-fit.json": "e56222d09f19772798f6066634ba2a95e3db510cee94f3b82ccc7299f3b7fe6b",
+    "Canberra/paired-campaign/paired12-rank-select.json": "f8b1f5ddc847ca9a2212b1f41f7a4c7c8c2b865a599714d4a45fc0567ead7930",
+    "Canberra/paired-campaign/paired13-prefix-fit.json": "19bbfe95de0801fd1bc7e2b7a90953563da7380b2b77796e2513866dce365c03",
+    "Canberra/paired-campaign/paired13-prefix-select.json": "f4a2372db215bfd352b5372ddbe7ef9942b772afec55a8b9b9cbd78beade451e",
+    "Canberra/paired-campaign/paired13-prefix-retention.json": "521a8e1e5e51fff7c6effd533540b0b0ebf604bee06cc6e170456a7384cdb6b0",
+    "Canberra/paired-campaign/paired13-prefix-diagnostic.json": "b33578f29453fe0f0708117b85528876816559f7fb7ff7cd31b6bc2fc99694fb",
+    "Canberra/paired-campaign/paired14-data-repairs.json": "5cc1c09195faf8adceb00589053b3f3076e8270955d518efb344578cef16e554",
+    "Canberra/paired-campaign/paired14-repair-fit.json": "6ee5b2f1e4236d9868cc20474f0a19ff892a3b61af147e72f66ac206b5d7b852",
+    "Canberra/paired-campaign/paired14-repair-select.json": "e4e8eca7e336eead8407028c44a71040535990d1ad3c709d9e4f40260eacce85",
+    "Canberra/paired-campaign/paired14-repair-retention.json": "617f2c80badc5e5d14fd47aa15a34a11a9573fc12911b30998d9c730803faa12",
+    "Canberra/paired-campaign/paired15-data-status.json": "e3ddd0d0bdf8e809014bb6d6402adab86100fc32c346535b5f9ac3edc6c32dfb",
+    "Canberra/paired-campaign/paired15-balanced-fit.json": "59a5a753bd556a4620127d971d9199a74ebd2cc81f8c6e9755740901d0d1ca9d",
+    "Canberra/paired-campaign/paired15-balanced-select.json": "ea5822d4d99f16de4b77d59a880d3be4efa25234d8ed8d4013b8c30597c627ba",
+    "Canberra/paired-campaign/paired15-balanced-retention.json": "ac4ca2a6436a96b54e934447e5054745641260a5e52abed45f7ea8aa955ae4d2",
+    "Canberra/paired-campaign/paired15-balanced-diagnostic.json": "adc2f6e5510bc78048f3bc44a7d12311972fb6d46592115b408983e2440d5d87",
+    "Canberra/paired-campaign/paired15-balanced-confirm.json": "6c3af567b30947d2f2e1680ed54b4d7861a2917de1a7a74e1102a369acb8b7ea",
+    "Canberra/paired-campaign/paired15-balanced-pending-dev.json": "cf349416327f2b5520b22e4361ab89fd7045b60f20ec959d0e07a94ab8f09db0",
+    "Canberra/paired-campaign/paired15-balanced-pending-fit-data.json": "1ffcb76a218c7c3f2b78ee213124e2c9e0b552ac94295d75ee5fe5e4b70118ca",
+    "Canberra/paired-campaign/paired16r-receipts-fit.json": "bed8d10f84019027f9d89764b6342fd47a3db143f923e178c5928e0a4a5878d2",
+    "Canberra/paired-campaign/paired16r-receipts-pending-dev.json": "6360fd1328b01da372ee416c3a839f8b49583467546656b8e645c942ae2e502e",
+    "Canberra/paired-campaign/paired16r-receipts-select.json": "d35b3f1bad6effa8378e07c248a65bedf048057b0ee17cb1950523d9199ba045",
+    "Canberra/paired-campaign/paired17-data-causal-data.json": "126fa9c7aef1b1730339d6ab6cef09b4c892681271c2982dd524d572e6bc2eb9",
+    "Canberra/paired-campaign/paired17r-causal-audit.json": "9bf2fad7fb38fddfc23a800f82f79baf5a676f2272979722f4b9dab434908feb",
+    "Canberra/paired-campaign/paired17r-causal-fit.json": "4b5673bb5ab47d522d64d6781ad444b9cfc995a6cf37750faf964407afcb001b",
+    "Canberra/paired-campaign/paired17r-causal-pending-dev.json": "ffdf052ca4006f4356a5ca6cebb640eb7cfa944a215ee5bbfe3b49b9cab84db6",
+    "Canberra/paired-campaign/paired17r-causal-select.json": "cc4101b8a51c99fbe15d7f7bc8f5f22f3e22cfdb0d66f51423f21a88604187f7",
+    "Canberra/paired-campaign/paired17r-causal-causal-diagnostic.json": "eefc5e9c8080be75e7cd1319af100f7b2ade475cd47df08cc6ada8607ea4e8a8",
+    "Canberra/paired-campaign/paired18-patch-fit.json": "b21106ef377fc2d51018c4e179cb0fa94483685f5d5a343e3b69415978f83789",
+    "Canberra/paired-campaign/paired18-patch-pending-dev.json": "090877eb95838b9ca57ef55e5049f412e8a7e37fcc72ad2f5eed727a10064dd4",
+    "Canberra/paired-campaign/paired18-patch-select.json": "7751d7564e513c03e1cb1ded9d927b64a412b6bbace336a2189d8341a0097aaf",
+    "Canberra/paired-campaign/paired18-patch-retention.json": "a72c78ca02683109cf2ae20690e61011cf382120e1f27aec62727c2d45d083d3",
+    "Canberra/paired-campaign/paired18-patch-diagnostic.json": "ef1f3b48f15c02ed6c231a1174afe63d143a15d5c8b5bd3211b01d77213d6215",
+    "Canberra/paired-campaign/paired18-patch-causal-diagnostic.json": "3712fcac172d0fc59aaf71bff2fe7cb5db02a73a6ab7c8afad012b53f9937d94",
+    "Canberra/paired-campaign/paired19-data-fast-ack.json": "2af32f839f26768ba78f218d3e676fb887aa6d0063c9137c2d224bec3b3c2843",
+    "Canberra/paired-campaign/paired19-conditional-fit.json": "54f02f7dfed5d9a1a8760be5b6dae49fc04905552bffbfb7bbb4f8d0f48708d3",
+    "Canberra/paired-campaign/paired19-conditional-pending-dev.json": "74cc91918af64ec6770dfb3a3aece4242881589f216794c1984797f13cfb556d",
+    "Canberra/paired-campaign/paired19-conditional-select.json": "21eaebb94fdc6912fe02bcd2b4b692353914c008d26e14e0629472410a3ee1c7",
+    "Canberra/paired-campaign/paired19-conditional-diagnostic.json": "3514a1dc7ed0ed81790711ee7e3f1bedbd89bf59b54acf6413f270ac06c0ac0b",
+    "Canberra/paired-campaign/paired19-conditional-retry-dev.json": "1efe60fb9ec5713a57058f77061dc65c8eb19c9854f8e70b0ebc5159cf26738b",
+    "Canberra/paired-campaign/structural20-pairs-structural-fit.json": "be8575f4a1a18219f542b67b7154c1be8a00c85653928644a6c610a387d977a6",
+    "Canberra/paired-campaign/structural21-labels-structural-fit.json": "579534dfebeb37226914e4824d659882ab29fe06e1f3c8f8bce60d3c686d4983",
+    "Canberra/paired-campaign/structural22-recovery-structural-fit.json": "4634084c8e5ec1e4508f20486ae790a17cbd4be119a3dbfbf7209d406954ba2e",
+    "Canberra/paired-campaign/structural21-labels-structural-mine.json": "341ad597d0af5ab556915b00577f33cbdd0132b22b7673478b402cf4fd237ab6",
+    "Canberra/paired-campaign/structural23-live-structural-fit.json": "f27c9d34a66091db1b4940d90ff0551b1ee4184e29ccdc940f0c8cd9a122aff7",
+    "Canberra/paired-campaign/structural20-to23-structural-stages.json": "a036fa32b381cdc40c21c2c14a51b4364652013f89c189940a19e86d40199d7b",
+    "Canberra/paired-campaign/structural24-controls-structural-head.json": "3c289a5d8bec917247678045e3656200e188797d34dcc19ad7fc579ff37014f6",
+    "Canberra/paired-campaign/structural24-attribution-structural-stages.json": "ef57f386a7516c7cb5074f36cea8173c643ee523dfd08ef0608bc646c1545d64",
+    "Canberra/paired-campaign/structural24-controls-retry-dev.json": "4d9c3463420c968d29df2961baa8c001f6dd3a2535c0706b71efb2ca85a566f9",
+    "Canberra/paired-campaign/structural24-controls-pending-dev.json": "60b06dbecb4267500dc03590e3b5bffa79c30d5f42a77cf704303680b10f43a4",
+    "Canberra/paired-campaign/structural25-anchor-structural-affinity.json": "6e373a0938d45fc21ff49430f2a3b9bb14a8a99feca790bdeef565e901b0b255",
+    "Canberra/paired-campaign/structural25-attribution-structural-stages.json": "cb3b64de97ea7696f1004f65a21621ba215c8f6dde4054d5cb6e8477b9f5ce6b",
+    "Canberra/paired-campaign/structural26-routed-structural-regions.json": "62989a2700b2165fbf4ed5716082af70d0ef24b65c5b2dc2d9e0d200b1faee17",
+    "Canberra/paired-campaign/structural26-routed-structural-mine.json": "b3ff691e0217d43c2e5261d7ce278b2c670c4795bef218bb22c5526a96d163af",
+    "Canberra/paired-campaign/structural26-routed-structural-stages.json": "81a2c3094a453fdd3d589de11cda1f0389749c7814f90e6a365f32a23c4f68e9",
+    "Canberra/paired-campaign/structural27-feedback-structural-feedback.json": "671072e0aa8b76b2053101c6d4a7aeba1296ae490a7dc018a44bf87dadeca323",
+    "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
+    "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
+    "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
+    "Canberra/structural/dev-seal.json": "d5711d317fcc52b201fda0d050ebe1ba3bb33aaf1e8e321095b684101abc2a87",
+    "Canberra/paired-campaign/24-paired16-receipts-fit.log": "9fd67ef1bf62626402ef643d971c5688267eaa8cf0d2019b6e1d468290bf7467",
+    "Canberra/paired-campaign/29-paired17-causal-audit.log": "f5790644b532ea89a98999023ee52a280f3a5b8cec6fdd754febe151d5093824",
+    "Canberra/paired-campaign/38-paired18-patch-retention.log": "3808504ffbea357551cb65a439e13249dc3b0ddd2f73b13f68c69e64cf1fbd46",
+    "Canberra/paired-campaign/41-paired19-data-fast-ack.log": "cc4ca8e7a49657f5cedb03396d39d8c8b9d4d339bd7a99ab07439d22de91ab2f",
+    "Canberra/paired-campaign/50-structural20-pairs-structural-fit.log": "9a810e8d53c07fb5cec2cc69ecb36bf2a7f3a8e76f2b7ecc69563d1b437a7bb8",
+    "Canberra/paired-campaign/76-structural27-feedback-structural-feedback.log": "f86320e481a40cfd92d34c75f519ba55aa90960ada36ccf9a88761cc2362310d"
+  }
+}
