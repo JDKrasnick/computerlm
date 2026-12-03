@@ -21,10 +21,10 @@
       "basis": "Direct user raised lifetime only for later-phase headroom; $8 post-pass and $0.30 review ring-fenced. Final singleton stays $2.96 inclusive, one attempt."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:45:17.539989+00:00",
+  "meter_as_of_utc": "2026-12-03T06:50:15.518452+00:00",
   "lifetime_posted_usd": "36.89963824",
-  "conservative_committed_at_last_check_usd": "37.97792539444444444444444444",
-  "decision": "The shared lifetime cap increased to $70 at 06:45 UTC for later-phase headroom. Canberra posted $36.89963824 with $1.07828715 held for unbilled exposure. After $8.00 post-pass and $0.30 independent reserves, $23.72207461 was available. The only final singleton candidate and its assessments are capped at $2.96, leaving $20.76207461 uncommitted at that snapshot. The dispatcher admitted the named final fit at a six-job worst-case total of $2.95029 and rejected a new candidate, retry, reduced subtotal and invasion of later reserves in offline checks. The cap update launched no job.",
+  "conservative_committed_at_last_check_usd": "37.89868283444444444444444444",
+  "decision": "The final upper-vision candidate entered its single paid fit. The prefit seal covers 96 instruction pairs from Flask-Admin and Bootstrap, 192 decisions and 83 distinct packed screenshots. Within every pair the entire plan, screenshot, bindings and prior done command were identical. Only the published index and its current instruction changed, requiring a different action. The independent Django development reference completed 24/24 before inspection of learned predictions. The frozen loader matched on 6/6 smoke cases. The final subtotal and independent promotion criteria remain fixed.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -1055,6 +1055,7 @@
     "Canberra/structural/scope/structural31-stepstatus-admission.json": "2899a989ffe6284aceb9f810a08ad50b12b91e7dd199ffc06e7efaf406e2f595",
     "Canberra/structural/scope/structural32-identity-admission.json": "12cbb2c09357cd8d0bd692c80419303be8a1af1168073d0104a7c0ed45779ab8",
     "Canberra/structural/scope/structural33-evidence-admission.json": "7306b741d57070117855d3ec02fd3f64570c71de23e9c9375f15dc2d96fea7c1",
+    "Canberra/structural/scope/structural34-upper-vision-admission.json": "f20ef89e96f32f166435d2c3dbf084a2d5831eb0ac1a33e9a8dc8e730f689819",
     "Canberra/structural/scope/structural31-stepstatus-teacher-phases.json": "36cc6b444ee1db39bfebb1e6166b0af53c80bc1d31c8cd798ba3ed3897606783",
     "Canberra/structural/scope/structural32-identity-teacher-phases.json": "23fbc3b6f0fd2213aa029c887031cd1646e8b8f76fbcfc7527e1ec29cc34d30e",
     "Canberra/structural/scope/factor-probe/result.json": "aef547e927948519d48afe0f28e0176fffbf75fb52937189b0d0a7a5bacc6284",
@@ -1307,6 +1308,34 @@
       },
       "matched_groups": 128,
       "design": "Localize the requested name tokens, the record label pixels and present visible status region. Compare these representations and learn factual match and acknowledgement before choosing the primitive and exact control. A published-plan-only residual, all unindexed callers use retained 28. No site or screen rules."
+    },
+    {
+      "run": "structural34-upper-vision",
+      "manifest_sha256": "81f8612d57c732600ce716884f8c3eff0fc5e315c73f271675accea0787ba686",
+      "pack_sha256": "066b1cb1c2daeb0c48d00b763cbc311e002f1c09a0c87124a3e6f3d9c3f0fe63",
+      "prefit_seal_sha256": "f20ef89e96f32f166435d2c3dbf084a2d5831eb0ac1a33e9a8dc8e730f689819",
+      "rows": 192,
+      "distinct_inputs": 186,
+      "input_conflicts": 0,
+      "matched_pairs": 96,
+      "distinct_screenshots": 83,
+      "source": {
+        "flask": {
+          "trajectories": 72,
+          "available_pairs": 136,
+          "sampled_pairs": 48,
+          "rows": "fbfb92c08303ca360ac14f9fb144015b083ce47158b59beac30b548e188e6f1b",
+          "refs": "0a57d3db5d00896a1afcfc2b126f1a5d72003be26baa16f29331dd98fe382d46"
+        },
+        "bootstrap": {
+          "trajectories": 200,
+          "available_pairs": 240,
+          "sampled_pairs": 48,
+          "rows": "f12ab14d673f5fcecf0fd54c68d133e8a9ac1303853fdb0de64f4c147230fa8c",
+          "refs": "55b4510debab3798f6ea9a35b7c765df87409a120a66ee133499ad140a40ece0"
+        }
+      },
+      "admission": "Verified packed screenshots and labels. Within every pair the complete plan, screenshot, bindings and prior done command agree. Only the active index and its supplied goal change. The two required actions differ."
     }
   ],
   "scoped_fit_admissions": [
@@ -1356,6 +1385,11 @@
         "changed_lora": 0,
         "pack": "f81b8e8ddb1f270f1c7fb289ca64b7cc75612ceac97f7afe6f74808bcdf7f581"
       }
+    },
+    {
+      "run": "structural34-upper-vision",
+      "parent": "structural33-evidence",
+      "admission": "Canberra/structural/scope/structural34-upper-vision-admission.json"
     }
   ],
   "teacher_reached_phase_diagnostics": [
