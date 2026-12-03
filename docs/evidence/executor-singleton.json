@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:30:33.385510+00:00",
+  "meter_as_of_utc": "2026-12-03T06:33:20.771707+00:00",
   "lifetime_posted_usd": "36.29730524",
-  "conservative_committed_at_last_check_usd": "37.45665593000000000000000000",
-  "decision": "Run 33 passed the aggregate and per-family guided floors at 30/36, including 6/12 listening, 12/12 roster and 12/12 holdings. It recovered two listening cases and kept every run 32 win. Complete pairs rose from 12 to 13 of 18, one below the selection floor. First targets were 32/36, exact and acknowledged writes each 30/36, and there were zero duplicate writes. Six failed cases remain, including two single wrong writes. Hold independent review.",
+  "conservative_committed_at_last_check_usd": "37.50513257333333333333333333",
+  "decision": "Run 33's indexed broad score was 23/40, the same family totals as run 32: 1/10 entry, 10/10 attachment, 2/10 navigation and 10/10 unavailable-control. Its two measured structural gains have yet to improve this broader guided check. The control previously scored 24/40. Retention and the fresh status comparison are pending.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -1002,6 +1002,7 @@
     "Canberra/paired-campaign/structural32-identity-structural-indexed-broad.json": "e2e340adec1ad14cdf531fcd66d699690c7ee6bc0dd0ecb6bf3bdfed053a593e",
     "Canberra/paired-campaign/structural32-identity-diagnostic.json": "decf3d37d6a6921518839f17aceffb3238cfd082d3fcfcf053dece17986e31b7",
     "Canberra/paired-campaign/structural33-evidence-structural-evidence.json": "bf64f9f56fae5254c326fb66494f9cadd335a501b95c7f7c3a4916db79c71449",
+    "Canberra/paired-campaign/structural33-evidence-structural-indexed-broad.json": "f4db042cc66f7e949c8d00f9987d51f82fb39a4f569adc763ccb810c2bfcede5",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
@@ -1477,6 +1478,31 @@
       "checkpoint": "structural32-identity",
       "sha256": "3cc4b29fde6493abf5f5f2cced9f0286f1b9cd3576bb3e1bfbc910aae76d40ba",
       "receipt": "Canberra/paired-campaign/structural32-identity-structural-indexed-broad.json",
+      "references": {
+        "total": 40,
+        "cases": 40,
+        "families": {
+          "entry": 10,
+          "attachment": 10,
+          "navigation": 10,
+          "unavailable": 10
+        }
+      },
+      "rows": {
+        "total": 23,
+        "cases": 40,
+        "families": {
+          "entry": 1,
+          "attachment": 10,
+          "navigation": 2,
+          "unavailable": 10
+        }
+      }
+    },
+    {
+      "checkpoint": "structural33-evidence",
+      "sha256": "41e8a8b2dc3e324399840688c823049186cfe8f9bd90012da2b9bd41182f95f2",
+      "receipt": "Canberra/paired-campaign/structural33-evidence-structural-indexed-broad.json",
       "references": {
         "total": 40,
         "cases": 40,
