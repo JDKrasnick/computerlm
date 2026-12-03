@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T05:38:24.987416+00:00",
-  "lifetime_posted_usd": "33.39651289",
-  "conservative_committed_at_last_check_usd": "34.46879290444444444444444444",
-  "decision": "Run 31 failed all three retention floors. It scored 0/48 ordered workflows, 51/108 familiar workflows and 0/12 chains, versus 45/48, 104/108 and 11/12 for run 28. Keep run 28 as the retained general executor. Run 31's 12 recovered guided cases motivate an indexed-step refinement that preserves the existing standalone path. Compare that refinement to a guidance-routing-only control and grade broad skills with the deployed guided interface as well as the frozen retention contract where feasible.",
+  "meter_as_of_utc": "2026-12-03T05:44:21.968151+00:00",
+  "lifetime_posted_usd": "33.78832506",
+  "conservative_committed_at_last_check_usd": "34.85998747666666666666666666",
+  "decision": "On teacher-reached browser states, run 31 correctly reported a selected target in 24/24 cases and final acknowledgement in 36/36, yet grounded the correct commit control in only 12/24 and the authorized retry in 1/4. This points to a specific grounding change. Run 32's admission contains 1,482 individually verified active-step inputs across 941 screenshots. Forty separate reference workflows were frozen for measuring indexed broad skills. Its routing-only control is being tested before another paid fit.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -794,7 +794,9 @@
     "Canberra/paired-campaign/94-structural28-roles-structural-scoped.log": "9adc5733cd4a1e12ddf3f0eae685f47e5d6d987386a1e27f838bbfd7acd6f37c",
     "Canberra/paired-campaign/95-goal-browser-h200-10-focus-resumed-structural-scoped.log": "0806353e6c3d579b5731b6e41191ca98730d9b29a1193f094142b4f037876e1b",
     "Canberra/structural/scope/structural31-stepstatus-admission.json": "2899a989ffe6284aceb9f810a08ad50b12b91e7dd199ffc06e7efaf406e2f595",
-    "Canberra/structural/scope/structural32-identity-admission.json": "4a63825c908cffc8a1a5e4a7c624ce192de2348175cd28d643b9d37769a82109"
+    "Canberra/structural/scope/structural32-identity-admission.json": "4a63825c908cffc8a1a5e4a7c624ce192de2348175cd28d643b9d37769a82109",
+    "Canberra/structural/scope/structural31-stepstatus-teacher-phases.json": "36cc6b444ee1db39bfebb1e6166b0af53c80bc1d31c8cd798ba3ed3897606783",
+    "Canberra/structural/scope/broad32-seal.json": "6033dc9e3fa008620bf3528e146c620865493dcf2b9fe487fbfd5cc699749923"
   },
   "executor_role_audits": [
     {
@@ -960,6 +962,39 @@
         "live-input-parity.json": "d06c9c1abcd445e778e083d4b0d89b382f497130baab934c7801a40125363fd8"
       },
       "matched_three_way_status_contrasts": 48
+    },
+    {
+      "run": "structural32-identity",
+      "parent": "structural31-stepstatus",
+      "parent_sha256": "6fe8ac052e128ff11612e46f2a25327a2057ecc6fdbbf31ef07d7c2b20731cb0",
+      "admission": "Verified all packed images, serialized active instructions, indexed plans and distinct input hashes.",
+      "manifest_sha256": "e95bdca9a6ef8e8e688f1fa5b140234c07429ee58613006f8f38fa30063a65c3",
+      "pack_sha256": "003b9afb422c98d5c573cd02a4646a4cf311573756132715b9e088fa1731a5b4",
+      "admission_sha256": "4a63825c908cffc8a1a5e4a7c624ce192de2348175cd28d643b9d37769a82109",
+      "input_hashes_sha256": "02ef231201c20b981f635e11f0f810f70450acb91d792623aec9d02c308773ab",
+      "rows": 1482,
+      "distinct_screenshots": 941,
+      "full_plan": 1482,
+      "source_counts": {
+        "identity-train": 534,
+        "broad-published": 240,
+        "flask-published": 288,
+        "scoped-train": 276,
+        "step-contrasts": 144
+      },
+      "action_counts": {
+        "click": 711,
+        "done": 579,
+        "type": 16,
+        "select": 16,
+        "upload": 16,
+        "press": 32,
+        "target_absent": 16,
+        "wait": 80,
+        "write": 16
+      },
+      "matched_groups": 96,
+      "design": "At a visible selection, condition the primitive and control patch on active instruction and selected identity. At a genuine miss or wrong selection, withhold done and click the requested control. A published-plan-only residual, all unindexed callers use retained 28. No site or screen rules."
     }
   ],
   "scoped_fit_admissions": [
@@ -985,5 +1020,50 @@
       "parent": "structural31-stepstatus",
       "admission": "Canberra/structural/scope/structural32-identity-admission.json"
     }
-  ]
+  ],
+  "teacher_reached_phase_diagnostics": [
+    {
+      "checkpoint": "6fe8ac052e128ff11612e46f2a25327a2057ecc6fdbbf31ef07d7c2b20731cb0",
+      "device": "CPU FP32",
+      "counts": {
+        "click record": {
+          "correct": 29,
+          "kind": 34,
+          "total": 36
+        },
+        "report selection": {
+          "correct": 24,
+          "kind": 24,
+          "total": 24
+        },
+        "click commit": {
+          "correct": 12,
+          "kind": 18,
+          "total": 24
+        },
+        "wait while pending": {
+          "correct": 83,
+          "kind": 83,
+          "total": 84
+        },
+        "report acknowledgement": {
+          "correct": 36,
+          "kind": 36,
+          "total": 36
+        },
+        "click commit after rejection": {
+          "correct": 1,
+          "kind": 4,
+          "total": 4
+        },
+        "click record after rejection": {
+          "correct": 1,
+          "kind": 2,
+          "total": 2
+        }
+      },
+      "receipt": "Canberra/structural/scope/structural31-stepstatus-teacher-phases.json"
+    }
+  ],
+  "published_broad_development_seal": "Canberra/structural/scope/broad32-seal.json"
 }
