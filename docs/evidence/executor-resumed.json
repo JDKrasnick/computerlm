@@ -655,8 +655,79 @@
         "id": "ap-tqslnnZjIcbNb6yVaggMmf",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.06206334",
+        "metered_at_last_dispatch": "0.07365973",
         "bound": "0.1850406666666666666666666667"
+      }
+    ]
+  },
+  "structural45-question": {
+    "checkpoint": "6c39905832d594f80c21b1dd3d04af0d4e829ead85b865d024683aa59860462f",
+    "parent": "bd2c76e0f702fb67d9ab12f2e6b28696fdb76177b0277a3f8e008174528d71e7",
+    "volume": "computerlm-stage3b-executor/structural45-question/run/adapter.pt",
+    "train_manifest": "0112660910611d1ea54bd43bb6b96aac61954915fae7b0dab39f53bf84230ef5",
+    "inputs": "a78f9eefd42c9218ab4e16caf8f82bc6e2e6618d4b5a2a378892783a43996e90",
+    "samples": 2885,
+    "updates": 450,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 632.996664245,
+    "strict": {
+      "cases": 36,
+      "verified": 34,
+      "original": 34,
+      "both": 16,
+      "pairs": 18,
+      "first": 35,
+      "exact": 34,
+      "ack": 34,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 23,
+      "issued_intermediate": 23,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 12,
+        "listening": 10,
+        "roster": 12
+      },
+      "failures": {
+        "verified": 34,
+        "requested selection never observed": 1,
+        "no durable write": 1
+      }
+    },
+    "selected_weight": 0.5,
+    "actual_question_sha": "3333607d4d97bcaf3f20adc01dd602219482984b5f62181f3ba82d8cf8041422",
+    "pairs": {
+      "same_goal": 429,
+      "same_screen": 462
+    },
+    "source_receipts": {
+      "structural/scope/structural45-question-admission.json": "8a02e03dd5cce9842f6f4928e3b5785865f2097c45c920652649def000904ebc",
+      "paired-campaign/structural45-question-structural-question.json": "bb74f6150b2e39eee29cd86e7aae82102c05f94053373eb7e5218c153bf5742e",
+      "structural/scope/structural45-question-strict.json": "6adc32cf7d7dc0b3e671b9a2bab147b21844da6bcb815497b1b798e632cf813d",
+      "paired-campaign/structural45-question-structural-scoped.json": "44db0990badb01edea929ab1f23ae650750d6e67cfe6708ee3756b43f7a27050"
+    },
+    "jobs": [
+      {
+        "id": "ap-ndznM7FfgkGZokuEW8kaT1",
+        "job": "structural-question",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.95246686",
+        "bound": "2.042632888888888888888888889"
+      },
+      {
+        "id": "ap-9ipSD0jBYb2JT76jDU5c2c",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.04941936",
+        "bound": "0.1850406666666666666666666667"
+      },
+      {
+        "id": null,
+        "job": "retention",
+        "rc": null,
+        "metered_at_last_dispatch": null,
+        "bound": "1.113872888888888888888888889"
       }
     ]
   }
