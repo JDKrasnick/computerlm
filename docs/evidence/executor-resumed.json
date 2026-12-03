@@ -1512,6 +1512,15 @@
     },
     "selected_threshold": "0.45/0.45/0.95",
     "actual_question_sha": "aa67553ccec369d27d7eb130706e664fc7944f2b246e42ebd3c7d4c0c45c265d",
+    "django_first_pair": {
+      "verified": 0,
+      "total": 2,
+      "writes": [
+        [],
+        []
+      ],
+      "unscored": 0
+    },
     "retired_panel_development": {
       "verified": 17,
       "both": 7,
@@ -1541,6 +1550,7 @@
       "paired-campaign/structural50-messages-structural-lines.json": "c972de0f0f03cd326e97dcc61b7dcdd0b0c5452e0f06358333a322133c0bb904",
       "structural/scope/structural50-messages-strict.json": "b98baf58e4461db97991b496794ed32e86213d9c1f73b3fa6e72dfa1bd15252f",
       "paired-campaign/structural50-messages-structural-scoped.json": "7bb73de1aaaedc14939f45a5b86b4f9174edebff6fcc7a11f5518fcf82291c22",
+      "resumed/structural50-messages-django-first-pair.json": "fc9e2021fa8ceda728dfb2e4569ba6501e55d1304bfce1043ef195d8f2bb388a",
       "paired-campaign/structural50-messages-retired-review.json": "6fb92518a1a7a2ec48642e48a7ee162d4be137a97f1303c36a7dc68c3dc673fc",
       "paired-campaign/structural50-messages-retired-review-3.json": "0be90a45136e288cac9a82b01f2428372ff75dcbed61f8e89fa43b4a4e0742d2"
     },
@@ -1581,5 +1591,108 @@
       "local_receipt_sha256": "c972de0f0f03cd326e97dcc61b7dcdd0b0c5452e0f06358333a322133c0bb904",
       "updates": 840
     }
+  },
+  "structural51-names": {
+    "checkpoint": "50b3100d12b56678407933b9158f328b882941fcdb130294ad8f114679e2d1ec",
+    "parent": "5d39a679143b5dab05356e3753ff8dd62a55268f4063d1c0fca30349d255f76c",
+    "volume": "computerlm-stage3b-executor/structural51-names/run/adapter.pt",
+    "train_manifest": "a09a9ab5fd04eefa5f732c3cc45d6c03b10b4584dec2a8f334eca052d3a43c8f",
+    "inputs": "ea5e1354a6cbe80195efa7622fa384e5650e118856a8d406348225b6897b3df5",
+    "samples": 428,
+    "updates": 1,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 200.417911734,
+    "strict": {
+      "cases": 36,
+      "verified": 35,
+      "original": 35,
+      "both": 17,
+      "pairs": 18,
+      "first": 36,
+      "exact": 36,
+      "ack": 35,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 24,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 12,
+        "listening": 11,
+        "roster": 12
+      },
+      "failures": {
+        "verified": 35,
+        "missing or incorrect terminal acknowledgement": 1
+      }
+    },
+    "selected_threshold": [
+      0.0,
+      0.18,
+      1.0
+    ],
+    "actual_question_sha": "0bc8ccd160a14d4885eabff1564d80945b0dea341d7de8c605b0cef030cfd3bc",
+    "retired_panel_development": {
+      "verified": 18,
+      "both": 8,
+      "multiple": 0,
+      "extra": 0,
+      "first": 21,
+      "families": {
+        "field-service": 8,
+        "excursions": 2,
+        "invoice-desk": 8
+      }
+    },
+    "retired_third_panel_development": {
+      "verified": 18,
+      "both": 8,
+      "multiple": 6,
+      "first": 20,
+      "extra": 18,
+      "families": {
+        "print-archive": 8,
+        "equipment-locker": 8,
+        "theatre-callboard": 2
+      }
+    },
+    "source_receipts": {
+      "structural/scope/structural51-names-admission.json": "8910b94246ba7c05a3646afd642a851ce7bfe5a343da6c4a13fd05ffbd8fae72",
+      "paired-campaign/structural51-names-structural-names.json": "b542a6db1e5893a132f17320ec0073c6f107963bccda7d3099a586e4c00dd45f",
+      "structural/scope/structural51-names-strict.json": "8d67b52522ee3ea33ee0f200a8aa9ecb6f22e9d4273e6595110529d5c22f492b",
+      "paired-campaign/structural51-names-structural-scoped.json": "baa340486843f56277c6f54f4e9e89d3e42369b8fbc3ce07cd5f186c5bcb1e76",
+      "paired-campaign/structural51-names-retired-review.json": "1e960f5f2ef1d9192faca26aaa76d83e1b863b969161c2cdd08d1ea55eadd74e",
+      "paired-campaign/structural51-names-retired-review-3.json": "6881299d5d841377a70ed2371a18561d7a4f2ee97d7654496b9df507dd222e0f"
+    },
+    "jobs": [
+      {
+        "id": "ap-USsDySZnbz5tYn71p2wpr1",
+        "job": "structural-names",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.32730498",
+        "bound": "1.069646222222222222222222222"
+      },
+      {
+        "id": "ap-v86HFG9DNuaNtgzFKpnAuZ",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.06689912",
+        "bound": "0.1850406666666666666666666667"
+      },
+      {
+        "id": "ap-xLUAZtAKQVczKR1XtQ5qxZ",
+        "job": "retired-review",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.03490172",
+        "bound": "0.208534"
+      },
+      {
+        "id": "ap-hezrWwKImm3B9qztebxxiI",
+        "job": "retired-review-3",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.02939521",
+        "bound": "0.208534"
+      }
+    ]
   }
 }
