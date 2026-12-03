@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T05:54:02.573807+00:00",
-  "lifetime_posted_usd": "34.58122579",
-  "conservative_committed_at_last_check_usd": "35.76314843111111111111111111",
-  "decision": "The routing-only control retained all 36 guided action traces and side effects from run 31, including 24/36 strict completions, 9/18 complete pairs and zero duplicate writes. It also matched run 28 on all 168 standalone retention cases. It is the strongest retention-passing development checkpoint to date. Its 4/12 on listening and 9/18 complete pairs keep the independent panel sealed.",
+  "meter_as_of_utc": "2026-12-03T05:57:00.522745+00:00",
+  "lifetime_posted_usd": "34.63164688",
+  "conservative_committed_at_last_check_usd": "35.81496879777777777777777778",
+  "decision": "The routing-only control completed 24/40 training-disjoint workflows on the indexed planner interface. It completed 0/10 entry, 8/10 attachment, 6/10 navigation and 10/10 unavailable-control workflows. The reference passed all 40. These scores measure how the guided policy handles other supplied steps alongside the fixed retention floors. Run 32 was admitted after its 1,482 scoped inputs were verified. Posted spend was $34.63 and the admitted lifetime upper bound was $38.98.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -833,6 +833,7 @@
     "Canberra/paired-campaign/structural28-29-attribution-structural-stages.json": "af82575808b3b9925ab402d68e8f03c65c2e3e43c3b08f3bffbecb50f389e24a",
     "Canberra/paired-campaign/structural30-swaps-structural-crossed.json": "b461c97967c74ff210350af4bb1ab3e17dff86ab947bb08e1ed02cfc02a5baac",
     "Canberra/paired-campaign/structural31-stepstatus-structural-status.json": "e63bc3eb7494904b491ba2d9ffaee6f9d0d47bffbc9650aac015b3b19178f4fc",
+    "Canberra/paired-campaign/structural31-indexed-structural-indexed-broad.json": "715eb78f2ef7c1554bce29695c17464a6b8dbef52f5bb3e8a1d10545f575456c",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
@@ -846,7 +847,7 @@
     "Canberra/paired-campaign/94-structural28-roles-structural-scoped.log": "9adc5733cd4a1e12ddf3f0eae685f47e5d6d987386a1e27f838bbfd7acd6f37c",
     "Canberra/paired-campaign/95-goal-browser-h200-10-focus-resumed-structural-scoped.log": "0806353e6c3d579b5731b6e41191ca98730d9b29a1193f094142b4f037876e1b",
     "Canberra/structural/scope/structural31-stepstatus-admission.json": "2899a989ffe6284aceb9f810a08ad50b12b91e7dd199ffc06e7efaf406e2f595",
-    "Canberra/structural/scope/structural32-identity-admission.json": "4a63825c908cffc8a1a5e4a7c624ce192de2348175cd28d643b9d37769a82109",
+    "Canberra/structural/scope/structural32-identity-admission.json": "12cbb2c09357cd8d0bd692c80419303be8a1af1168073d0104a7c0ed45779ab8",
     "Canberra/structural/scope/structural31-stepstatus-teacher-phases.json": "36cc6b444ee1db39bfebb1e6166b0af53c80bc1d31c8cd798ba3ed3897606783",
     "Canberra/structural/scope/broad32-seal.json": "6033dc9e3fa008620bf3528e146c620865493dcf2b9fe487fbfd5cc699749923"
   },
@@ -1117,5 +1118,32 @@
       "receipt": "Canberra/structural/scope/structural31-stepstatus-teacher-phases.json"
     }
   ],
-  "published_broad_development_seal": "Canberra/structural/scope/broad32-seal.json"
+  "published_broad_development_seal": "Canberra/structural/scope/broad32-seal.json",
+  "published_broad_development": [
+    {
+      "checkpoint": "structural31-indexed",
+      "sha256": "d107b2fd5d83ba04f7b5bb85a66c61695892a523ece294843a42710913ec242b",
+      "receipt": "Canberra/paired-campaign/structural31-indexed-structural-indexed-broad.json",
+      "references": {
+        "total": 40,
+        "cases": 40,
+        "families": {
+          "entry": 10,
+          "attachment": 10,
+          "navigation": 10,
+          "unavailable": 10
+        }
+      },
+      "rows": {
+        "total": 24,
+        "cases": 40,
+        "families": {
+          "entry": 0,
+          "attachment": 8,
+          "navigation": 6,
+          "unavailable": 10
+        }
+      }
+    }
+  ]
 }
