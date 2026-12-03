@@ -323,6 +323,69 @@
       }
     ]
   },
+  "structural40-native": {
+    "checkpoint": "463bf9e54e0d2e1888246ef6a0953c6b86f0419c962535a251ec6d39fa4bd53b",
+    "parent": "de2edfecf4fb14c0725f2f69e2944fedc55ae8dfd4c2421579d2d946356f9942",
+    "volume": "computerlm-stage3b-executor/structural40-native/run/adapter.pt",
+    "train_manifest": "0794db63d007140821dca0a2f73bd6f358a9c8ee02f15591c2437c5b31b90dda",
+    "inputs": "777ec0de18ed63417422b9c4097fc9fea7314d318a815b47f19139e017a3fa5e",
+    "samples": 2179,
+    "updates": 500,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 316.354595285,
+    "strict": {
+      "cases": 36,
+      "verified": 23,
+      "original": 23,
+      "both": 10,
+      "pairs": 18,
+      "first": 27,
+      "exact": 23,
+      "ack": 23,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 16,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 9,
+        "listening": 2,
+        "roster": 12
+      },
+      "failures": {
+        "advanced without visible requested selection": 8,
+        "verified": 23,
+        "no durable write": 5
+      }
+    },
+    "django_first_action": [
+      0,
+      24
+    ],
+    "source_receipts": {
+      "structural/scope/structural40-native-admission.json": "279fb53e8965fa5b90adb88658ec01245abf10d389da28433ceb8d8fff106574",
+      "paired-campaign/structural40-native-structural-observed.json": "8d90a524796462bdd1c8b9902cfa85f03f712878af3225c84c524c36b7ead255",
+      "structural/scope/structural40-native-strict.json": "83ba5f9548d3705f308df3d4282448901cc25aac576904f06201e19c1eacbf97",
+      "paired-campaign/structural40-native-structural-scoped.json": "ff52e96c2911f4b0f4e5402853fb9459be6a8f97f29afcf59bb91b6e9165d59e",
+      "resumed/structural40-native-django-first.json": "c6fa1a039d48962e192e29e16675b906eebbad4bc426b6b007696ce4ad4804a1"
+    },
+    "jobs": [
+      {
+        "id": "ap-sT8L16NtsaVJTj92rndMJf",
+        "job": "structural-observed",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.48170611",
+        "bound": "1.276037333333333333333333333"
+      },
+      {
+        "id": "ap-RCvFP9Tp4N3DaPoIuoFBGw",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.04501941",
+        "bound": "0.1850406666666666666666666667"
+      }
+    ]
+  },
   "structural41-controls": {
     "checkpoint": "e891896dd731fe7d9f23e59727f704a77825e84ef8c3bd99c9ef16514eeafbec",
     "parent": "f090693ae2d60bc3bcea86f31ffc5b1bd36e067cb0efeac08af8945a4cba3927",
@@ -455,7 +518,65 @@
         "id": "ap-VobpypyMoXtVBccX4ivgi2",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.04669965",
+        "metered_at_last_dispatch": "0.04879966",
+        "bound": "0.1850406666666666666666666667"
+      }
+    ]
+  },
+  "structural43-router": {
+    "checkpoint": "2452f4e855d78011fe508bceb370cc4353f5e3c417f804d7fd8a8d651aebdeff",
+    "parent": "e7ad32ef15de780cbe11a68aeb4a5f82907c1f19f7860124e4575e73be8dc364",
+    "volume": "computerlm-stage3b-executor/structural43-router/run/adapter.pt",
+    "train_manifest": "fb95ac85584bf752b9e827ad7c5c0f05c62e6c59057939d94c0546ed59cb3cf6",
+    "inputs": "75af39dd8a00c4dd037d3d7b5987d7460e91de74521f23b7e2f83f42da9f3d8a",
+    "samples": 1474,
+    "updates": 180,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 229.87269944,
+    "strict": {
+      "cases": 36,
+      "verified": 31,
+      "original": 31,
+      "both": 13,
+      "pairs": 18,
+      "first": 34,
+      "exact": 31,
+      "ack": 31,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 21,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 12,
+        "listening": 7,
+        "roster": 12
+      },
+      "failures": {
+        "no durable write": 2,
+        "verified": 31,
+        "advanced without visible requested selection": 3
+      }
+    },
+    "source_receipts": {
+      "structural/scope/structural43-router-admission.json": "e8518b2af8f066f738035ed4c1e164edfa112da139c1b7a94c3ae90d472ee913",
+      "paired-campaign/structural43-router-structural-router.json": "efccc8b64794f2e27220f1d85d73e2967abe5cc6a7475ce1e42f6c54c4547fcb",
+      "structural/scope/structural43-router-strict.json": "887ffcd20260df8636439a6299b5140a29995523af2fd06963d33306becff41f",
+      "paired-campaign/structural43-router-structural-scoped.json": "2f9d5ed0fefd6f41b30abc1f17a3c19c8822a08b9b71116022b9abcbdde05932"
+    },
+    "jobs": [
+      {
+        "id": "ap-tcNkSHVqick6bsfM18oLHI",
+        "job": "structural-router",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.36425248",
+        "bound": "1.113872888888888888888888889"
+      },
+      {
+        "id": "ap-tE4o0ZL1720JoPF8BzKpmj",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.03472792",
         "bound": "0.1850406666666666666666666667"
       }
     ]
