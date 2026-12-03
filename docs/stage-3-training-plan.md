@@ -183,9 +183,9 @@ The structural development panel has 36 live cases from three sites and 18 match
 
 The first confirmation of checkpoint 15 yielded 33/36 completions, 15/18 complete pairs and two cases with repeated writes. On the separate 24-case confirmation of checkpoint 19, run 10 completed 1/24 and checkpoint 19 completed 4/24, with 0/12 complete pairs for each. Multiple-write cases fell from 13 to one. Both panels were retired after review.
 
-Checkpoint 27 retained all three minimum scores and improved structural completion by one case over checkpoint 26. Its 21/36 completions and 6/18 complete pairs fall below the development selection criteria of 27/36 and 14/18. Continue single-action training under the existing cap. The next independent panel remains sealed and action-chunk training awaits independent promotion.
+Checkpoint 27 retained 45/48 ordered, 105/108 familiar and 11/12 chain workflows. On the 36 development starts, it selected the correct first control 26 times. On the 24 teacher-selected states needing a commit, it chose that control 15 times. It reached a commit opportunity in 17 live workflows and chose the correct control on 12 first opportunities. A fresh singleton candidate must still qualify for independent review. Learned chunk training remains gated.
 
-Metered lifetime spend at 2026-12-03 03:48:38 UTC was $30.58 of $35. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+Metered lifetime spend at 2026-12-03 03:55:32 UTC was $30.83 of $35. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.

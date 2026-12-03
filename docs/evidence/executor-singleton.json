@@ -1,10 +1,10 @@
 {
   "paths": "Paths start under the named workspace's .context directory. Adapter files are RUN/adapter.pt in Canberra.",
   "campaign_cap_usd": 35,
-  "meter_as_of_utc": "2026-12-03T03:48:38.492328+00:00",
-  "lifetime_posted_usd": "30.57944604",
-  "conservative_committed_at_last_check_usd": "31.97055912555555555555555555",
-  "decision": "Checkpoint 27 retained all three minimum scores and improved structural completion by one case over checkpoint 26. Its 21/36 completions and 6/18 complete pairs fall below the development selection criteria of 27/36 and 14/18. Continue single-action training under the existing cap. The next independent panel remains sealed and action-chunk training awaits independent promotion.",
+  "meter_as_of_utc": "2026-12-03T03:55:32.066348+00:00",
+  "lifetime_posted_usd": "30.83027324",
+  "conservative_committed_at_last_check_usd": "32.26808795888888888888888889",
+  "decision": "Checkpoint 27 retained 45/48 ordered, 105/108 familiar and 11/12 chain workflows. On the 36 development starts, it selected the correct first control 26 times. On the 24 teacher-selected states needing a commit, it chose that control 15 times. It reached a commit opportunity in 17 live workflows and chose the correct control on 12 first opportunities. A fresh singleton candidate must still qualify for independent review. Learned chunk training remains gated.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -382,6 +382,8 @@
     "Canberra/paired-campaign/structural26-routed-structural-mine.json": "b3ff691e0217d43c2e5261d7ce278b2c670c4795bef218bb22c5526a96d163af",
     "Canberra/paired-campaign/structural26-routed-structural-stages.json": "81a2c3094a453fdd3d589de11cda1f0389749c7814f90e6a365f32a23c4f68e9",
     "Canberra/paired-campaign/structural27-feedback-structural-feedback.json": "671072e0aa8b76b2053101c6d4a7aeba1296ae490a7dc018a44bf87dadeca323",
+    "Canberra/paired-campaign/structural27-feedback-structural-bank-compare.json": "e0194eaa89347a601cf631d2cfba5dd393b0fb5d8861a6ca277b2ffb06c1ed70",
+    "Canberra/paired-campaign/structural27-feedback-structural-stages.json": "0353b0720c5549b9c0b245d34965e22d21b95f369a10fccca83a23dca6727670",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
