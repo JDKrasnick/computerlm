@@ -720,6 +720,170 @@
       "unscored": 0
     },
     "runtime_sha256": "4193357bbca64483b0e1cdfc19ac1f1d139064b43621e48dde7b09e21fa96094",
+    "published_plan_broad": {
+      "entry": [
+        0,
+        10
+      ],
+      "attachment": [
+        5,
+        10
+      ],
+      "navigation": [
+        2,
+        10
+      ],
+      "unavailable": [
+        10,
+        10
+      ]
+    },
+    "independent": {
+      "scoped": {
+        "reference": {
+          "run": "reference",
+          "families": {
+            "field-service": 8,
+            "excursions": 8,
+            "invoice-desk": 8
+          },
+          "metrics": {
+            "first_correct": 24,
+            "exact_write": 24,
+            "acknowledged": 24,
+            "extra_write_cases": 0,
+            "verified": 24,
+            "complete_pairs": 12
+          },
+          "panel_passed": true
+        },
+        "goal-browser-h200-10-focus-resumed": {
+          "run": "goal-browser-h200-10-focus-resumed",
+          "families": {
+            "field-service": 0,
+            "excursions": 0,
+            "invoice-desk": 0
+          },
+          "metrics": {
+            "first_correct": 7,
+            "exact_write": 5,
+            "acknowledged": 0,
+            "extra_write_cases": 0,
+            "verified": 0,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        "paired19-conditional": {
+          "run": "paired19-conditional",
+          "families": {
+            "field-service": 1,
+            "excursions": 0,
+            "invoice-desk": 5
+          },
+          "metrics": {
+            "first_correct": 9,
+            "exact_write": 6,
+            "acknowledged": 6,
+            "extra_write_cases": 0,
+            "verified": 6,
+            "complete_pairs": 1
+          },
+          "panel_passed": false
+        },
+        "structural45-question": {
+          "run": "structural45-question",
+          "families": {
+            "field-service": 1,
+            "excursions": 0,
+            "invoice-desk": 6
+          },
+          "metrics": {
+            "first_correct": 19,
+            "exact_write": 7,
+            "acknowledged": 7,
+            "extra_write_cases": 7,
+            "verified": 7,
+            "complete_pairs": 2
+          },
+          "panel_passed": false
+        }
+      },
+      "objective": {
+        "reference": {
+          "run": "reference",
+          "families": {
+            "field-service": 8,
+            "excursions": 8,
+            "invoice-desk": 8
+          },
+          "metrics": {
+            "first_correct": 24,
+            "exact_write": 24,
+            "acknowledged": 24,
+            "extra_write_cases": 0,
+            "verified": 24,
+            "complete_pairs": 12
+          },
+          "panel_passed": true
+        },
+        "goal-browser-h200-10-focus-resumed": {
+          "run": "goal-browser-h200-10-focus-resumed",
+          "families": {
+            "field-service": 0,
+            "excursions": 0,
+            "invoice-desk": 0
+          },
+          "metrics": {
+            "first_correct": 7,
+            "exact_write": 3,
+            "acknowledged": 0,
+            "extra_write_cases": 5,
+            "verified": 0,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        "paired19-conditional": {
+          "run": "paired19-conditional",
+          "families": {
+            "field-service": 1,
+            "excursions": 0,
+            "invoice-desk": 2
+          },
+          "metrics": {
+            "first_correct": 9,
+            "exact_write": 3,
+            "acknowledged": 3,
+            "extra_write_cases": 0,
+            "verified": 3,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        "structural45-question": {
+          "run": "structural45-question",
+          "families": {
+            "field-service": 8,
+            "excursions": 0,
+            "invoice-desk": 6
+          },
+          "metrics": {
+            "first_correct": 21,
+            "exact_write": 14,
+            "acknowledged": 14,
+            "extra_write_cases": 0,
+            "verified": 14,
+            "complete_pairs": 7
+          },
+          "panel_passed": false
+        }
+      }
+    },
+    "independent_traces": {
+      "scoped": "2f9bfee14641be27f92dee51648568cd38ad12e352bf81d506f42ba6fb3fe051",
+      "objective": "aa11527fbc0abb290ba184079aad4e881dc2efd36ce1aebda471f56e7e6f1dbe"
+    },
     "source_receipts": {
       "structural/scope/structural45-question-admission.json": "8a02e03dd5cce9842f6f4928e3b5785865f2097c45c920652649def000904ebc",
       "paired-campaign/structural45-question-structural-question.json": "bb74f6150b2e39eee29cd86e7aae82102c05f94053373eb7e5218c153bf5742e",
@@ -728,7 +892,9 @@
       "paired-campaign/structural45-question-retention.json": "f529748df6dbdae3ba0c3d1f4c9f8a1f8d2f9f821b6ee78b28164a5d57d4f4bd",
       "resumed/structural45-question-django-first.json": "36e238715b7759d8ed00b14dd34dba6349ae42aa06911cbe4b27eae374c52b1c",
       "resumed/structural45-question-django-first-pair.json": "c4af330e18f0e2bad343ac820f5ad21407acd76a40b1960653ea559da90ca3ca",
-      "resumed/runtime-structural45-question/freeze.json": "700c4a0047dfe57b3c07bb9ce376cc55e9fa2bf5e21cfc475bc9974f47206d32"
+      "resumed/runtime-structural45-question/freeze.json": "700c4a0047dfe57b3c07bb9ce376cc55e9fa2bf5e21cfc475bc9974f47206d32",
+      "paired-campaign/structural45-question-structural-indexed-broad.json": "3d6c6cf160763e5616a6c8930668bf0244dfaa406a4eda13c6d053b9d7a612ab",
+      "resumed/structural45-question-independent.json": "973a6dd6a19fd8700a746c9fac94e310b497a25b590ba13c05a5d44dd795d611"
     },
     "jobs": [
       {
@@ -749,15 +915,22 @@
         "id": "ap-FfMgZpf5DkUUKMkikk7DbA",
         "job": "retention",
         "rc": 0,
-        "metered_at_last_dispatch": "0.59343209",
+        "metered_at_last_dispatch": "0.63177005",
         "bound": "1.113872888888888888888888889"
       },
       {
-        "id": null,
+        "id": "ap-rOfXNPL2pJ6Xi2VcEjIoMn",
         "job": "structural-indexed-broad",
-        "rc": null,
-        "metered_at_last_dispatch": null,
+        "rc": 0,
+        "metered_at_last_dispatch": "0.09228581",
         "bound": "0.1967873333333333333333333333"
+      },
+      {
+        "id": "ap-BaTpyfR1nL6BnLEotUOu1n",
+        "job": "sealed-review",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.08749528",
+        "bound": "0.2921821666666666666666666667"
       }
     ]
   }
