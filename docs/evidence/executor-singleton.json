@@ -1,10 +1,10 @@
 {
   "paths": "Paths start under the named workspace's .context directory. Adapter files are RUN/adapter.pt in Canberra.",
   "campaign_cap_usd": 35,
-  "meter_as_of_utc": "2026-12-03T04:01:12.551604+00:00",
+  "meter_as_of_utc": "2026-12-03T04:06:26.726628+00:00",
   "lifetime_posted_usd": "30.83027324",
-  "conservative_committed_at_last_check_usd": "32.23664885444444444444444445",
-  "decision": "Checkpoint 27 completed 30/36 delayed-write workflows, with 13/18 complete pairs and four cases with multiple writes. Checkpoint 19 had completed 34/36 with zero multiple writes on the same panel. Alongside 26/48 on the retry panel, these results keep the singleton below the working transfer criteria. The independent panel remains sealed.",
+  "conservative_committed_at_last_check_usd": "32.14081130777777777777777778",
+  "decision": "Checkpoint 27 completed 10/12 unfamiliar print/ticket workflows, 9/9 familiar controls and 6/9 relocated controls. It made zero multiple writes on the 12 unfamiliar workflows. On the separate Save probe it chose 8/24 reference actions, including 4/9 clicks and 4/6 completions. It missed all six waits and all three missing-target cases. Continue singleton training and preserve the fresh confirmation panel.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -422,6 +422,7 @@
     "Canberra/paired-campaign/structural27-feedback-structural-feedback.json": "671072e0aa8b76b2053101c6d4a7aeba1296ae490a7dc018a44bf87dadeca323",
     "Canberra/paired-campaign/structural27-feedback-structural-bank-compare.json": "e0194eaa89347a601cf631d2cfba5dd393b0fb5d8861a6ca277b2ffb06c1ed70",
     "Canberra/paired-campaign/structural27-feedback-structural-stages.json": "0353b0720c5549b9c0b245d34965e22d21b95f369a10fccca83a23dca6727670",
+    "Canberra/paired-campaign/structural27-feedback-diagnostic.json": "069eaf3b7d410c59732c459d537e9c4af9add88a790c9735e4a65ca7d4638478",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
