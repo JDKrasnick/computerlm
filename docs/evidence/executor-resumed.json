@@ -933,5 +933,84 @@
         "bound": "0.2921821666666666666666666667"
       }
     ]
+  },
+  "structural46-boundary": {
+    "checkpoint": "2d383a3ac341292c62386dc4c5528e2805122e932d4474226e5bdf97b2ada7d2",
+    "parent": "bd2c76e0f702fb67d9ab12f2e6b28696fdb76177b0277a3f8e008174528d71e7",
+    "volume": "computerlm-stage3b-executor/structural46-boundary/run/adapter.pt",
+    "train_manifest": "1a68b1a48a7025c5e8148ae994051d87e2b6f39fa9065b2d1d7eee15c2266ee7",
+    "inputs": "e2c9afd17723eecc6c93691cd1997b1390cee4b74f959dafc6ff59fb6cf736b1",
+    "samples": 1064,
+    "updates": 380,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 174.294211867,
+    "strict": {
+      "cases": 36,
+      "verified": 35,
+      "original": 35,
+      "both": 17,
+      "pairs": 18,
+      "first": 35,
+      "exact": 35,
+      "ack": 35,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 23,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 12,
+        "listening": 11,
+        "roster": 12
+      },
+      "failures": {
+        "verified": 35,
+        "advanced without visible requested selection": 1
+      }
+    },
+    "selected_threshold": 0.95,
+    "matched_screens": 122,
+    "retired_panel_development": {
+      "verified": 9,
+      "both": 2,
+      "multiple": 7,
+      "extra": 49,
+      "first": 19,
+      "families": {
+        "field-service": 1,
+        "excursions": 2,
+        "invoice-desk": 6
+      }
+    },
+    "source_receipts": {
+      "structural/scope/structural46-boundary-admission.json": "13c2bc460e21c1cfd8f11564d36f3cb52fa03f6f188a715c3556e4614efbd218",
+      "paired-campaign/structural46-boundary-structural-boundary.json": "5e3ade27fe5cd83e9ff27f1d71ab52c71dd6afca5d9c1d751ff2725034968489",
+      "structural/scope/structural46-boundary-strict.json": "e73dce81acfbe75a4edc5d84aa5287d8c46f52951c47331f0af54bb656cd4072",
+      "paired-campaign/structural46-boundary-structural-scoped.json": "46a113972ec153b9d5411159f2547167b81f46e423c64093b174f277275929d5",
+      "paired-campaign/structural46-boundary-retired-review.json": "be12fdfe0e709671ba142e0524be6b1002d9053f0f07170a5d7833c90d110dc0"
+    },
+    "jobs": [
+      {
+        "id": "ap-WeDHGjn6GyxJbhW04hdEK0",
+        "job": "structural-boundary",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.28900885",
+        "bound": "0.9811928888888888888888888889"
+      },
+      {
+        "id": "ap-DNIIF2YZzYHfFEL5mwkeGZ",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.04745436",
+        "bound": "0.1850406666666666666666666667"
+      },
+      {
+        "id": "ap-W0s6oRhrsMPKUar37xfHDB",
+        "job": "retired-review",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.02721994",
+        "bound": "0.208534"
+      }
+    ]
   }
 }
