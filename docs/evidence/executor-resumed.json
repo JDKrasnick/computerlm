@@ -1690,8 +1690,128 @@
         "id": "ap-hezrWwKImm3B9qztebxxiI",
         "job": "retired-review-3",
         "rc": 0,
-        "metered_at_last_dispatch": "0.02939521",
+        "metered_at_last_dispatch": "0.04030815",
         "bound": "0.208534"
+      }
+    ]
+  },
+  "structural52-commit": {
+    "checkpoint": "125684bc24b2a8d0db522e12860aedb7a5dcc8bb9382e773ea064525938f992d",
+    "parent": "50b3100d12b56678407933b9158f328b882941fcdb130294ad8f114679e2d1ec",
+    "volume": "computerlm-stage3b-executor/structural52-commit/run/adapter.pt",
+    "train_manifest": "be0e7fb963a8bb0aceb50ba98d3a56363d38ef9b7d08e6592ecc158de7e3fa07",
+    "inputs": "de4f90ddb57fd822ec91b9d9d4e3c55a856ba8478d0ecc931d019582c9bc0167",
+    "samples": 1208,
+    "updates": 220,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 514.600134693,
+    "strict": {
+      "cases": 36,
+      "verified": 35,
+      "original": 35,
+      "both": 17,
+      "pairs": 18,
+      "first": 36,
+      "exact": 36,
+      "ack": 35,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 24,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 12,
+        "listening": 11,
+        "roster": 12
+      },
+      "failures": {
+        "verified": 35,
+        "missing or incorrect terminal acknowledgement": 1
+      }
+    },
+    "selected_threshold": [
+      0.4,
+      1.5,
+      0.55
+    ],
+    "actual_question_sha": "6bd1e64f566a01b61caba0e0f2b4905b834cd5c732734444eea1fed71a6ff354",
+    "django_first_pair": {
+      "verified": 0,
+      "total": 2,
+      "writes": [
+        [],
+        []
+      ],
+      "unscored": 0
+    },
+    "retired_panel_development": {
+      "verified": 18,
+      "both": 8,
+      "multiple": 0,
+      "extra": 0,
+      "first": 21,
+      "families": {
+        "field-service": 8,
+        "excursions": 2,
+        "invoice-desk": 8
+      }
+    },
+    "retired_third_panel_development": {
+      "verified": 22,
+      "both": 10,
+      "multiple": 0,
+      "first": 20,
+      "extra": 0,
+      "families": {
+        "print-archive": 8,
+        "equipment-locker": 8,
+        "theatre-callboard": 6
+      }
+    },
+    "source_receipts": {
+      "structural/scope/structural52-commit-admission.json": "91bb3e947a7bd001af8353ff6d872182a187c573d4684f0d5e595e6d7288d109",
+      "paired-campaign/structural52-commit-structural-commit.json": "9780f0e2c57d966c1d59fe109aab6c26b546dcb1dabcc90098af553463f562b3",
+      "structural/scope/structural52-commit-strict.json": "2e8d5b8677fae839e67ba8899f8e9d88c105a830a863f7b4f36d087c1a473ae2",
+      "paired-campaign/structural52-commit-structural-scoped.json": "b36e4cdc92e4c1cbeda461a046fbf7bc6677b3dbf5745937d6ec94427ca70794",
+      "resumed/structural52-commit-django-first-pair.json": "ceef5ece715764b453bf402e49a96f33aecef442334cb131b14b50e0b2503d3d",
+      "paired-campaign/structural52-commit-retired-review.json": "3a3ed7c5774bc7d9875e0025ec17f56b9bb9c89b5642340fe393a0ef315ba0e4",
+      "paired-campaign/structural52-commit-retired-review-3.json": "6a4f28cb53ed484ceb390b49a77e53f1e937a54785aacb173d93bc054968687c"
+    },
+    "jobs": [
+      {
+        "id": "ap-7QzNyDRlCvqWX9ULnUVO2W",
+        "job": "structural-commit",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.79039522",
+        "bound": "1.747788444444444444444444444"
+      },
+      {
+        "id": "ap-SWirpKN4yJfAdPthOOP5GS",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.06468479",
+        "bound": "0.1850406666666666666666666667"
+      },
+      {
+        "id": "ap-GqI1niizLF6WSC2Nma7VS9",
+        "job": "retired-review",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.03490795",
+        "bound": "0.208534"
+      },
+      {
+        "id": "ap-GYANYlmJuCpntkMTcqA4A1",
+        "job": "retired-review-3",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.03709898",
+        "bound": "0.208534"
+      },
+      {
+        "id": null,
+        "job": "retention",
+        "rc": null,
+        "metered_at_last_dispatch": null,
+        "bound": "1.113872888888888888888888889"
       }
     ]
   }
