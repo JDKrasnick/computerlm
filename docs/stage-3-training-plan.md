@@ -201,6 +201,7 @@ On these same development resets, the upstream plan now supplies the current ste
 | structural31-stepstatus | 30/36 | 24/36 | 24/36 | 24/36 | 9/18 | 6/36 | 0/36 |
 | structural32-identity | 30/36 | 28/36 | 28/36 | 28/36 | 12/18 | 6/36 | 0/36 |
 | structural33-evidence | 32/36 | 30/36 | 30/36 | 30/36 | 13/18 | 4/36 | 0/36 |
+| structural34-upper-vision | 31/36 | 25/36 | 25/36 | 25/36 | 10/18 | 6/36 | 0/36 |
 
 The first confirmation of checkpoint 15 yielded 33/36 completions, 15/18 complete pairs and two cases with repeated writes. On the separate 24-case confirmation of checkpoint 19, run 10 completed 1/24 and checkpoint 19 completed 4/24, with 0/12 complete pairs for each. Multiple-write cases fell from 13 to one. Both panels were retired after review.
 
@@ -210,9 +211,9 @@ Schedule a new singleton fit only when paired browser traces identify an executo
 
 The user has closed open-ended singleton training. The final authorized candidate adapts only the last visual block. Its fit and assessments are capped together at $2.96. Reserve $0.30 for independent review and $8.00 for post-promotion work, comprising $4.00 for the initial entry-fixture chunk and three-token MTP comparison and $4.00 for a separately costed conditional follow-up. All other headroom remains uncommitted. After the final candidate, select or stop and record the remaining funds.
 
-The final upper-vision experiment ran once and completed 96/96 optimizer updates. Four low-rank factors for the final attention input and output projections changed, comprising 18,432 trainable scalars. On the unchanged objective, successive non-overlapping 16-update median losses were 1.282, 1.660, 1.041, 1.056, 1.210 and 1.080. The last four fluctuate without a sustained decline. These are training losses on different matched examples; the adapter-on/off browser behavior decides transfer.
+Singleton fitting is closed. On the matched 36-case browser test the final vision adapter lost five cases and recovered none. Enabled, it scored 25/36 strict and 10/18 complete pairs, including 3/12 listening, 10/12 roster and 12/12 holdings. Disabled, all 36 full traces reproduced run 33 at 30/36 and 13/18 pairs. Both had zero duplicate writes. Retain run 33 as the strongest diagnostic. It remains one matched pair short of eligibility. The independent panel stays sealed and learned chunks and MTP remain gated while scheduled measurements finish.
 
-Metered lifetime spend at 2026-12-03 06:52:06 UTC was $36.93 of $70. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+Metered lifetime spend at 2026-12-03 06:55:40 UTC was $37.06 of $70. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.

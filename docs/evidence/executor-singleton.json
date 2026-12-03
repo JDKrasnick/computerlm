@@ -21,10 +21,10 @@
       "basis": "Direct user raised lifetime only for later-phase headroom; $8 post-pass and $0.30 review ring-fenced. Final singleton stays $2.96 inclusive, one attempt."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:52:06.331890+00:00",
-  "lifetime_posted_usd": "36.93232001",
-  "conservative_committed_at_last_check_usd": "37.93978519111111111111111111",
-  "decision": "The final upper-vision experiment ran once and completed 96/96 optimizer updates. Four low-rank factors for the final attention input and output projections changed, comprising 18,432 trainable scalars. On the unchanged objective, successive non-overlapping 16-update median losses were 1.282, 1.660, 1.041, 1.056, 1.210 and 1.080. The last four fluctuate without a sustained decline. These are training losses on different matched examples; the adapter-on/off browser behavior decides transfer.",
+  "meter_as_of_utc": "2026-12-03T06:55:40.518897+00:00",
+  "lifetime_posted_usd": "37.06120314",
+  "conservative_committed_at_last_check_usd": "37.99225938000000000000000000",
+  "decision": "Singleton fitting is closed. On the matched 36-case browser test the final vision adapter lost five cases and recovered none. Enabled, it scored 25/36 strict and 10/18 complete pairs, including 3/12 listening, 10/12 roster and 12/12 holdings. Disabled, all 36 full traces reproduced run 33 at 30/36 and 13/18 pairs. Both had zero duplicate writes. Retain run 33 as the strongest diagnostic. It remains one matched pair short of eligibility. The independent panel stays sealed and learned chunks and MTP remain gated while scheduled measurements finish.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -804,6 +804,66 @@
         "both_succeeded": 28,
         "both_failed": 6
       }
+    },
+    {
+      "checkpoint": "structural34-upper-vision",
+      "sha256": "78fa0916396cb12ba97c3f7b01180c281eae5b744b412f92297fdc1fefe3f7b3",
+      "manifest": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
+      "receipt": "Canberra/paired-campaign/structural34-upper-vision-structural-scoped.json",
+      "references": {
+        "intermediate_done": 24,
+        "factual_intermediate_done": 24,
+        "first": 36,
+        "exact": 36,
+        "acknowledgement": 36,
+        "verified": 36,
+        "excess_writes": 0,
+        "single_wrong_write": 0,
+        "no_durable_write": 0,
+        "intermediate_status_error": 0,
+        "multiple": 0,
+        "cases": 36,
+        "both": 18,
+        "pairs": 18,
+        "families": {
+          "listening": 12,
+          "roster": 12,
+          "holdings": 12
+        }
+      },
+      "rows": {
+        "intermediate_done": 24,
+        "factual_intermediate_done": 18,
+        "first": 31,
+        "exact": 25,
+        "acknowledgement": 25,
+        "verified": 25,
+        "excess_writes": 0,
+        "single_wrong_write": 3,
+        "no_durable_write": 8,
+        "intermediate_status_error": 6,
+        "multiple": 0,
+        "cases": 36,
+        "both": 10,
+        "pairs": 18,
+        "families": {
+          "listening": 3,
+          "roster": 10,
+          "holdings": 12
+        }
+      },
+      "adapter_off": {
+        "checkpoint": "structural33-evidence",
+        "sha256": "41e8a8b2dc3e324399840688c823049186cfe8f9bd90012da2b9bd41182f95f2",
+        "matching_full_traces": 36
+      },
+      "matched_parent": {
+        "checkpoint": "structural33-evidence",
+        "recovered": 0,
+        "regressed": 5,
+        "both_succeeded": 25,
+        "both_failed": 6
+      }
     }
   ],
   "independent_reviews": [
@@ -969,6 +1029,7 @@
     "Canberra/paired-campaign/structural31-stepstatus-structural-scoped.json": "80f03308e732d74d42683e8b6b41228e70d3cb344542868f308ff5f87eccfe41",
     "Canberra/paired-campaign/structural32-identity-structural-scoped.json": "22c7cc25e5a345f57b1574511115c7dbd0b70aea2ec8bde283f64dd3a48b9e57",
     "Canberra/paired-campaign/structural33-evidence-structural-scoped.json": "d65a8d3093bb77250f0960f5ed291e77eedd4446d0bdb86932347ba476d92a7b",
+    "Canberra/paired-campaign/structural34-upper-vision-structural-scoped.json": "a626e81f22f81e558c97d775f49b31c16a8152db9942142097249af8b785b92d",
     "Canberra/paired-campaign/prep01-prepare.json": "39c759f85565923e49c8d2cd657007a27f040d7e6e532b47fae276a16000069f",
     "Canberra/paired-campaign/paired11-focus-fit.json": "b390d0a83f61e68b71e8c0aa04fefb3890e6d7f82a19bc9945ee44976ea82991",
     "Canberra/paired-campaign/paired11-control-fit.json": "bddd9e290a464b00e20234a90fe829a851fadd3413838e5b10debd7532836d15",
