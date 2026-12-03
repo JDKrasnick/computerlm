@@ -5,25 +5,36 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from .action_chunks import FRAME, execute
+from .action_chunks import FRAME, execute_plan
 
 
 def episode(browser, seed, policy, *, group_reference, training_folder=None):
-    from .goal_actions import decision_state, validate
+    from .goal_actions import validate
     from .goal_suite import SIZE, setup, teacher_action
 
     rows, annotations, history = [], [], []
     with browser.new_context(viewport=SIZE) as ctx, TemporaryDirectory() as temp:
-        surface, goal, bindings, recipe, verify = setup(ctx, "entry", seed, Path(temp))
+        surface, _, bindings, recipe, verify = setup(ctx, "entry", seed, Path(temp))
+        plan = ["Enter the supplied contact in the Contact field.",
+                "Enter the reference printed on the invoice in the Reference field.",
+                "Submit once and wait for visible confirmation."]
+        # The fixed publisher sees only executor signals. The scripted teacher uses
+        # separate per-step recipes; these and the grader never enter a policy input.
+        recipes = [recipe[:2] + [("done",)], recipe[2:4] + [("done",)], recipe[4:]]
+        issued_counts = [0] * len(plan)
+        correct_boundaries = []
+        out_of_step_actions = []
         initial = sha256(surface.capture()).hexdigest()
         def predict(frame, state):
             if policy:
                 return policy(frame, state)
-            index = len(history)
-            first = teacher_action(surface, recipe[index])
+            active = state["active_index"]
+            index = issued_counts[active]
+            commands = recipes[active]
+            first = teacher_action(surface, commands[index])
             suffix = [FRAME]
             # This named fixture has a visible contact field and a supplied text binding.
-            if recipe[index:index + 2] == [("click", "#contact"), ("type", "contact")]:
+            if commands[index:index + 2] == [("click", "#contact"), ("type", "contact")]:
                 suffix = [["type", "contact"], FRAME]
             if training_folder:
                 digest = sha256(frame).hexdigest()
@@ -36,21 +47,37 @@ def episode(browser, seed, policy, *, group_reference, training_folder=None):
                                         suffix=suffix))
             return [first, *(suffix if group_reference else [FRAME])]
 
-        def after(action):
+        def after(active, action):
+            issued_counts[active] += 1
+            # Read-only grading. Never use these observations to choose the next step.
+            if active < 2:
+                focused, writes = surface.page.evaluate(
+                    "() => [document.activeElement?.id, Number(sessionStorage.submits || 0)]"
+                )
+                wrong_field = (action[0] in {"click", "write", "type"}
+                               and focused in {"ref", "contact"}
+                               and focused != ("contact", "ref")[active])
+                if writes or wrong_field:
+                    out_of_step_actions.append(len(history))
+            if action == ["done"] and active < 2:
+                selector, expected = (("#contact", bindings["contact"]["value"]) if active == 0
+                                      else ("#ref", f"INV-{1900 + seed}"))
+                correct_boundaries.append(surface.page.evaluate("s => document.querySelector(s)?.value", selector) == expected)
+
             history.append(action)
             if action[0] not in {"done", "target_absent"}:
                 surface.page.evaluate("observeTick()")
 
         error = None
         try:
-            metrics = execute(surface, decision_state(goal, bindings, None), predict, validate,
-                              after_action=after)
+            metrics = execute_plan(surface, plan, bindings, predict, validate, after_action=after)
         except Exception as exc:
             if not policy:
                 raise
             error = str(exc)
             metrics = {"history": history}
-        success = bool(not error and history[-1:] == [["done"]] and verify([c[0] for c in history]))
+        success = bool(not error and metrics["completed_plan"] and not out_of_step_actions and correct_boundaries == [True, True]
+                       and verify([c[0] for c in history]))
         if not policy and not success:
             raise RuntimeError(f"scripted entry verification failed for {seed}")
         writes = surface.page.evaluate("Number(sessionStorage.submits||0)")
@@ -64,7 +91,9 @@ def episode(browser, seed, policy, *, group_reference, training_folder=None):
                    and contact["y"] <= y < contact["y"] + contact["height"])
         saved = surface.page.evaluate("() => [localStorage.contact, localStorage.ref]")
         expected = [bindings["contact"]["value"], f"INV-{1900 + seed}"]
-        return dict(seed=seed, initial=initial, success=success, first_target=hit,
+        return dict(seed=seed, initial=initial, plan=plan, correct_boundaries=correct_boundaries,
+                    out_of_step_actions=out_of_step_actions,
+                    success=success, first_target=hit,
                     exact_single_write=(writes == 1 and saved == expected), writes=writes,
                     duplicate_write=writes > 1, error=error, **metrics), rows, annotations
 
@@ -106,7 +135,7 @@ def main():
             a, examples, annotations = episode(browser, seed, single, group_reference=False,
                                               training_folder=args.training_folder)
             b, _, _ = episode(browser, seed, multi, group_reference=True)
-            if a["initial"] != b["initial"]:
+            if (a["initial"], a["plan"]) != (b["initial"], b["plan"]):
                 raise ValueError("unmatched initial screenshots")
             record = dict(single=a, chunk=b)
             if args.draft:

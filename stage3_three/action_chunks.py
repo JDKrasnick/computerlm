@@ -56,6 +56,41 @@ def execute(surface, state, predict, validate, *, current=lambda: True, after_ac
                 wall_seconds=perf_counter() - started)
 
 
+def execute_plan(surface, plan, bindings, predict, validate, *, after_action=None, max_actions=20):
+    """Publish one step at a time; only the executor's done signal advances the index."""
+    from .goal_actions import decision_state
+
+    history = []
+    lengths = []
+    decisions = []
+    complete = False
+    started = perf_counter()
+    for index, goal in enumerate(plan):
+        if len(history) >= max_actions:
+            break
+        state = decision_state(goal, bindings, history[-1] if history else None,
+                               plan=plan, active_index=index)
+
+        def decide(frame, published):
+            decisions.append({"active_index": index, "goal": goal,
+                              "last_receipt": published["last_receipt"]})
+            return predict(frame, published)
+
+        def issued(command):
+            if after_action:
+                after_action(index, command)
+
+        step = execute(surface, state, decide, validate, after_action=issued,
+                       max_actions=max_actions - len(history))
+        history.extend(step["history"])
+        lengths.extend(step["chunk_lengths"])
+        if step["history"][-1:] != [["done"]]:
+            break
+        complete = index == len(plan) - 1
+    return dict(history=history, decisions=decisions, observations=len(decisions),
+                chunk_lengths=lengths, completed_plan=complete, wall_seconds=perf_counter() - started)
+
+
 class NativeChunkPolicy:
     """Frozen singleton chooses command one. A separate native adapter predicts its suffix."""
 
