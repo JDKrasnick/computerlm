@@ -120,7 +120,71 @@
         "id": "ap-YC494tDbe0EYftf95hx09J",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.03883918",
+        "metered_at_last_dispatch": "0.04794828",
+        "bound": "0.1850406666666666666666666667"
+      }
+    ]
+  },
+  "structural37-language": {
+    "checkpoint": "ffe782b24387beb76c8dced33ff1d6445f71c863c1fbed22e4f33c3f52708748",
+    "parent": "41e8a8b2dc3e324399840688c823049186cfe8f9bd90012da2b9bd41182f95f2",
+    "volume": "computerlm-stage3b-executor/structural37-language/run/adapter.pt",
+    "train_manifest": "db1a521255a84c72443fc64eeb3c964fccbf95b7f5229b675da2ca212423bd77",
+    "inputs": "4274683831c2aa621910c21d08849326f85e607d9e73c9af28cd90afcad37f2a",
+    "samples": 1619,
+    "updates": 280,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 238.65260092999998,
+    "strict": {
+      "cases": 36,
+      "verified": 22,
+      "original": 22,
+      "both": 10,
+      "pairs": 18,
+      "first": 35,
+      "exact": 22,
+      "ack": 23,
+      "extra": 23,
+      "multiple": 3,
+      "correct_intermediate": 23,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 10,
+        "listening": 2,
+        "roster": 10
+      },
+      "failures": {
+        "no durable write": 10,
+        "verified": 22,
+        "advanced without visible requested selection": 1,
+        "extra writes": 3
+      }
+    },
+    "django_first_action": [
+      0,
+      24
+    ],
+    "source_receipts": {
+      "structural/scope/structural37-language-admission.json": "9378b5c187d2a5d55ac139640494bc811398c264fc3344f30061aff625b9a0f9",
+      "paired-campaign/structural37-language-structural-language.json": "cbc9a30419cd4839892d7671cd9f93f3892e23a151b5a1e50e3b03ca38a58351",
+      "structural/scope/structural37-language-strict.json": "c21ced1fda0c985cf9ebc957c3ec9906d8b2693833e0c77516eff81112032417",
+      "paired-campaign/structural37-language-structural-scoped.json": "5a076c15fef9084ed07cd6fe7f228926b4dbe61f389118ba6cf09b0cbc7ef7d4",
+      "resumed/structural37-language-django-first.json": "dc1b76baf628b9e9cf0a7921fbb7a9086447b56baae03fb0a3fdb607b81eadd4"
+    },
+    "jobs": [
+      {
+        "id": "ap-Pg2c0z3ZKC7PooLsahCLjI",
+        "job": "structural-language",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.37294782",
+        "bound": "1.747788444444444444444444444"
+      },
+      {
+        "id": "ap-TvAoWd2Y1boPbfSWkZovMp",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.03120108",
         "bound": "0.1850406666666666666666666667"
       }
     ]
