@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T05:36:11.707996+00:00",
+  "meter_as_of_utc": "2026-12-03T05:38:24.987416+00:00",
   "lifetime_posted_usd": "33.39651289",
-  "conservative_committed_at_last_check_usd": "34.43525109777777777777777777",
-  "decision": "Run 31 recovered 12 guided development cases and kept all 12 parent wins, reaching 24/36 and 9/18 complete pairs. It issued no duplicate writes, down from 101 excess writes across 21 parent cases. Factual intermediate signals rose from 2/19 to 18/24. First targets fell from 31/36 to 30/36. Site totals of 4/12, 8/12 and 12/12 miss the family and pair floors. In failed traces the executor sometimes reported done on an unselected or wrong record, or clicked a record after receiving the commit instruction. The independent reviewer has held the reservation.",
+  "conservative_committed_at_last_check_usd": "34.46879290444444444444444444",
+  "decision": "Run 31 completed 20/36 in the objective-only diagnostic, down from run 28's 27/36, with 9/18 complete pairs and zero multiple writes. The 36-case guided comparison rose from 12 to 24 with the supplied step. The two input contracts give different outcomes and are reported separately. Matched retention evaluation is in progress.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -329,6 +329,24 @@
       "pairs": 18,
       "families": {
         "listening": 7,
+        "roster": 8,
+        "holdings": 12
+      }
+    },
+    {
+      "checkpoint": "structural31-stepstatus",
+      "sha256": "6fe8ac052e128ff11612e46f2a25327a2057ecc6fdbbf31ef07d7c2b20731cb0",
+      "transfer_receipt": "Canberra/paired-campaign/structural31-stepstatus-structural-dev.json",
+      "first": 27,
+      "exact": 20,
+      "acknowledgement": 20,
+      "multiple": 0,
+      "verified": 20,
+      "cases": 36,
+      "both": 9,
+      "pairs": 18,
+      "families": {
+        "listening": 0,
         "roster": 8,
         "holdings": 12
       }
@@ -679,6 +697,7 @@
     "Canberra/paired-campaign/structural29-phase-structural-dev.json": "e471fbfedcba3318ad2f65539c25e99fa714aa82ad5bce479ee0cdeb4f3b5c8a",
     "Canberra/paired-campaign/structural29-phase-retention.json": "9d2c12cb1fbc5455dfe991a27b756ee1b1185082a6cc227b507a081c422a5cb7",
     "Canberra/paired-campaign/structural30-swaps-structural-dev.json": "6e56cad1d9d5fdb84779e92226845ea8334faeacac08707277ecc65d55ee8a4a",
+    "Canberra/paired-campaign/structural31-stepstatus-structural-dev.json": "1defe137a8351b84463d775c895e6be61fcd2bdb26d200c72871123b83e0463e",
     "Canberra/structural/scope/scoped-dev-seal.json": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
     "Canberra/paired-campaign/goal-browser-h200-10-focus-resumed-structural-scoped.json": "e20770b166e549543217e53fc7fc91d5d761f70df688bfcbc2ea0998615c600b",
     "Canberra/paired-campaign/paired19-conditional-structural-scoped.json": "bfba039c79b9fed4420e6c397257dd9fb0006ade7a321bf810dd88091f3ab29f",
