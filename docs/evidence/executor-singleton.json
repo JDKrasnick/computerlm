@@ -1,10 +1,10 @@
 {
   "paths": "Paths start under the named workspace's .context directory. Adapter files are RUN/adapter.pt in Canberra.",
   "campaign_cap_usd": 35,
-  "meter_as_of_utc": "2026-12-03T04:45:05.947672+00:00",
-  "lifetime_posted_usd": "31.88446158",
-  "conservative_committed_at_last_check_usd": "32.85358301555555555555555556",
-  "decision": "Checkpoint 29 tied checkpoint 28 on every reported structural development count. Both completed 27/36 workflows and 11/18 instruction pairs, with zero multiple writes. The additional training has yet to improve transfer on this panel. Compare retention before ranking the two checkpoints. Independent confirmation remains sealed.",
+  "meter_as_of_utc": "2026-12-03T04:51:58.077572+00:00",
+  "lifetime_posted_usd": "32.46439715",
+  "conservative_committed_at_last_check_usd": "33.45423463666666666666666667",
+  "decision": "Checkpoint 29 retained 45/48 ordered workflows, 104/108 familiar workflows and 11/12 chains, tying checkpoint 28. All 36 structural workflow pass/fail outcomes also matched, although action traces differed on 28 resets. The pair criterion is still short at 11/18. Keep both frozen during the remaining budget assessment.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -292,7 +292,13 @@
         "listening": 7,
         "roster": 8,
         "holdings": 12
-      }
+      },
+      "retention": [
+        45,
+        104,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural29-phase-retention.json"
     }
   ],
   "independent_reviews": [
@@ -427,6 +433,7 @@
     "Canberra/paired-campaign/structural28-roles-structural-dev.json": "67340bc42419964329338b27c1322083cfb92ce26753b757040d4ddd4eeacff2",
     "Canberra/paired-campaign/structural28-roles-retention.json": "2e6d280b71203a19b96dd59d7de9d4554ad2c9b37cf787f8585878c1280420a5",
     "Canberra/paired-campaign/structural29-phase-structural-dev.json": "e471fbfedcba3318ad2f65539c25e99fa714aa82ad5bce479ee0cdeb4f3b5c8a",
+    "Canberra/paired-campaign/structural29-phase-retention.json": "9d2c12cb1fbc5455dfe991a27b756ee1b1185082a6cc227b507a081c422a5cb7",
     "Canberra/paired-campaign/prep01-prepare.json": "39c759f85565923e49c8d2cd657007a27f040d7e6e532b47fae276a16000069f",
     "Canberra/paired-campaign/paired11-focus-fit.json": "b390d0a83f61e68b71e8c0aa04fefb3890e6d7f82a19bc9945ee44976ea82991",
     "Canberra/paired-campaign/paired11-control-fit.json": "bddd9e290a464b00e20234a90fe829a851fadd3413838e5b10debd7532836d15",
