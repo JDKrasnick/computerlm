@@ -387,7 +387,75 @@
         "id": "ap-61KNNevyT0tStxEDp71zaa",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.03531633",
+        "metered_at_last_dispatch": "0.04472558",
+        "bound": "0.1850406666666666666666666667"
+      }
+    ]
+  },
+  "structural42-reliability": {
+    "checkpoint": "bd2c76e0f702fb67d9ab12f2e6b28696fdb76177b0277a3f8e008174528d71e7",
+    "parent": "e7ad32ef15de780cbe11a68aeb4a5f82907c1f19f7860124e4575e73be8dc364",
+    "volume": "computerlm-stage3b-executor/structural42-reliability/run/adapter.pt",
+    "train_manifest": "5f7e472526c9c0fdfd56149cdea91a68e29328397b14785ea7523fe2c6c63944",
+    "inputs": "8e631d131b272250ea084eeba22db0d26b9c14435dec4c692abaf64d57cad384",
+    "samples": 1034,
+    "updates": 300,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 158.730611332,
+    "strict": {
+      "cases": 36,
+      "verified": 31,
+      "original": 31,
+      "both": 13,
+      "pairs": 18,
+      "first": 35,
+      "exact": 31,
+      "ack": 31,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 23,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 12,
+        "listening": 7,
+        "roster": 12
+      },
+      "failures": {
+        "no durable write": 4,
+        "verified": 31,
+        "advanced without visible requested selection": 1
+      }
+    },
+    "django_first_action": [
+      24,
+      24
+    ],
+    "django_teacher_checkbox": [
+      0,
+      24
+    ],
+    "source_receipts": {
+      "structural/scope/structural42-reliability-admission.json": "b880ab2df2232315c0e9cc169aab8850f3fc43ac00f48c9f285851c3ed7ffafe",
+      "paired-campaign/structural42-reliability-structural-reliability.json": "4235dc59e39e560f2e2c12d51cade5fe12beb5f4790c8c19d3ece3470b2d897c",
+      "structural/scope/structural42-reliability-strict.json": "475a654acf746ec4fc1f47108d3bcaaf56ea4735a8f866d96f95ea4b9c122104",
+      "paired-campaign/structural42-reliability-structural-scoped.json": "7384c208a0e77782df2d7b14532af0317a49d74883c88b75047cc7c43936eb6b",
+      "resumed/structural42-reliability-django-first.json": "508b486c88e59fac17ba46f1ed7ef59a1af3818168f3089cb8f489bd83c04871",
+      "resumed/structural42-reliability-django-checkbox.json": "444af4f4cf875868853b6dc1ef9e7204095badd80abd9e7c578e26e9684058b8"
+    },
+    "jobs": [
+      {
+        "id": "ap-UeI3TetPzN6iVyfEwK6HIF",
+        "job": "structural-reliability",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.25663198",
+        "bound": "0.9664506666666666666666666667"
+      },
+      {
+        "id": "ap-VobpypyMoXtVBccX4ivgi2",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.04669965",
         "bound": "0.1850406666666666666666666667"
       }
     ]

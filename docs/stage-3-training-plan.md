@@ -229,6 +229,7 @@ The user reopened single-action training after run 34. Run 33 remains the refere
 | 38 | Trained a status head on the active instruction after Qwen had processed the screenshot. Froze run 35’s backbone and click positions. | 31/36 | 13/18 | 0/36 | All 31 successes matched run 35. Django opening verification improved from 0/24 to 24/24. |
 | 39 | Added 560 verified decisions spanning displayed operations, changes in selection and acknowledged writes. Used the run-38 readout design on a frozen run-35 parent. | 31/36 | 13/18 | 0/36 | Identical case outcomes to 38. Verified 24/24 Django opening actions. |
 | 41 | Jointly trained continuous click location and status on 3,255 decisions. The 288 new workflows included master checkboxes and 636 matched name substitutions. | 23/36 | 7/18 | 0/36 | Rejected on guided selection. On identical Django teacher states, the exact checkbox hit rate rose from 0/24 for 38 to 5/24. |
+| 42 | Calibrated trust between run 39’s frozen action predictors on 716 fresh decisions, reserving 318 decisions for validation. | 31/36 | 13/18 | 0/36 | Correct intermediate selection signals rose from 21/24 to 23/24. Four workflows still ended before the write. |
 
 Run 38 finished 0/24 Django workflows despite correct opening verification in 24/24. Three cases wrote all three rows and 21 made no write. Run 41 retained 24/24 opening verifications. Its checkbox-only replay supplies the correct preceding step and measures the first point against the intended checkbox.
 
