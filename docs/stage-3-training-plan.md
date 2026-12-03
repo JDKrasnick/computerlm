@@ -187,13 +187,19 @@ The structural development panel has 36 live cases from three sites and 18 match
 | structural29-phase | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
 | structural30-swaps | 28/36 | 27/36 | 11/18 | 0/36 | Unmeasured |
 
+On these same development resets, the upstream plan now supplies the current step. Each intermediate completion requires the requested selection to be visible. The scripted reference completed 36/36. Compare later fits with their parents under this same contract.
+
+| Checkpoint | First correct | Exact write | Final acknowledgement | Verified | Complete pairs | False intermediate completion | Multiple writes |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| structural28-roles | 31/36 | 13/36 | 15/36 | 12/36 | 5/18 | 17/36 | 21/36 |
+
 The first confirmation of checkpoint 15 yielded 33/36 completions, 15/18 complete pairs and two cases with repeated writes. On the separate 24-case confirmation of checkpoint 19, run 10 completed 1/24 and checkpoint 19 completed 4/24, with 0/12 complete pairs for each. Multiple-write cases fell from 13 to one. Both panels were retired after review.
 
 Run 30's 753 click targets carried a goal, bindings and the previous receipt. Of 80 follow-up commit labels under the original transaction goal, four were skipped by the frozen action selector. The other 76 were available to train the pointer without a supplied active commit step. Keep run 30 as a diagnostic. Require each later fit to identify its supplied step and demonstrate equivalent runtime guidance, including the planner's ownership of retries and step changes.
 
-The first step-supplied development evaluations of run 10 and checkpoint 28 stopped at the manifest identity check before model scoring. The saved and reconstructed manifests used different JSON serializations. The evaluator now compares the same canonical bytes and preserves the frozen cases. Both interrupted jobs remain in the spend ledger. The fit scope audit continues.
+Run 28 is the first measured baseline with an explicit active step. It grounded the first target in 31/36 cases, yet only 12/36 completed with the requested write and factual status. Both instructions succeeded in 5/18 pairs. The retained checkpoint reported premature or incorrect intermediate completion in 17 cases and wrote multiple times in 21. Prioritize train-only examples of selected, pending and visibly acknowledged states under the deployed instruction. Stop paid fitting if a changed data mixture produces no reproducible progress and the remaining errors suggest no affordable intervention.
 
-Metered lifetime spend at 2026-12-03 05:15:10 UTC was $32.70 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+Metered lifetime spend at 2026-12-03 05:18:38 UTC was $32.70 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.

@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T05:15:10.048010+00:00",
+  "meter_as_of_utc": "2026-12-03T05:18:38.989941+00:00",
   "lifetime_posted_usd": "32.70486625",
-  "conservative_committed_at_last_check_usd": "33.55044981222222222222222222",
-  "decision": "The first step-supplied development evaluations of run 10 and checkpoint 28 stopped at the manifest identity check before model scoring. The saved and reconstructed manifests used different JSON serializations. The evaluator now compares the same canonical bytes and preserves the frozen cases. Both interrupted jobs remain in the spend ledger. The fit scope audit continues.",
+  "conservative_committed_at_last_check_usd": "33.57331872555555555555555555",
+  "decision": "Run 28 is the first measured baseline with an explicit active step. It grounded the first target in 31/36 cases, yet only 12/36 completed with the requested write and factual status. Both instructions succeeded in 5/18 pairs. The retained checkpoint reported premature or incorrect intermediate completion in 17 cases and wrote multiple times in 21. Prioritize train-only examples of selected, pending and visibly acknowledged states under the deployed instruction. Stop paid fitting if a changed data mixture produces no reproducible progress and the remaining errors suggest no affordable intervention.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -334,6 +334,46 @@
       }
     }
   ],
+  "active_step_development": [
+    {
+      "checkpoint": "structural28-roles",
+      "sha256": "80347b1251c48630babd900a12b880287a5cbdba23db6289baf96f764577d229",
+      "manifest": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
+      "receipt": "Canberra/paired-campaign/structural28-roles-structural-scoped.json",
+      "references": {
+        "first": 36,
+        "exact": 36,
+        "acknowledgement": 36,
+        "verified": 36,
+        "intermediate_status_error": 0,
+        "multiple": 0,
+        "cases": 36,
+        "both": 18,
+        "pairs": 18,
+        "families": {
+          "listening": 12,
+          "roster": 12,
+          "holdings": 12
+        }
+      },
+      "rows": {
+        "first": 31,
+        "exact": 13,
+        "acknowledgement": 15,
+        "verified": 12,
+        "intermediate_status_error": 17,
+        "multiple": 21,
+        "cases": 36,
+        "both": 5,
+        "pairs": 18,
+        "families": {
+          "listening": 1,
+          "roster": 0,
+          "holdings": 11
+        }
+      }
+    }
+  ],
   "independent_reviews": [
     {
       "receipt": "Port-au-Prince/reviewer-eval/paired19-conditional-results.json",
@@ -445,7 +485,7 @@
       "job": "structural-scoped",
       "log": "Canberra/paired-campaign/94-structural28-roles-structural-scoped.log",
       "exit_code": 1,
-      "scored_receipt_present": false
+      "scored_receipt_present": true
     },
     {
       "run": "goal-browser-h200-10-focus-resumed",
@@ -482,6 +522,8 @@
     "Canberra/paired-campaign/structural29-phase-structural-dev.json": "e471fbfedcba3318ad2f65539c25e99fa714aa82ad5bce479ee0cdeb4f3b5c8a",
     "Canberra/paired-campaign/structural29-phase-retention.json": "9d2c12cb1fbc5455dfe991a27b756ee1b1185082a6cc227b507a081c422a5cb7",
     "Canberra/paired-campaign/structural30-swaps-structural-dev.json": "6e56cad1d9d5fdb84779e92226845ea8334faeacac08707277ecc65d55ee8a4a",
+    "Canberra/structural/scope/scoped-dev-seal.json": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
+    "Canberra/paired-campaign/structural28-roles-structural-scoped.json": "5c856fc0a3f0b2e165cbff0cf2aef17be55ec947ef26f1f813f6abd5dfa89d3a",
     "Canberra/paired-campaign/prep01-prepare.json": "39c759f85565923e49c8d2cd657007a27f040d7e6e532b47fae276a16000069f",
     "Canberra/paired-campaign/paired11-focus-fit.json": "b390d0a83f61e68b71e8c0aa04fefb3890e6d7f82a19bc9945ee44976ea82991",
     "Canberra/paired-campaign/paired11-control-fit.json": "bddd9e290a464b00e20234a90fe829a851fadd3413838e5b10debd7532836d15",
