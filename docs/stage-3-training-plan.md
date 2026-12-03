@@ -191,15 +191,16 @@ On these same development resets, the upstream plan now supplies the current ste
 
 | Checkpoint | First correct | Exact write | Final acknowledgement | Verified | Complete pairs | False intermediate completion | Multiple writes |
 |---|---:|---:|---:|---:|---:|---:|---:|
+| goal-browser-h200-10-focus-resumed | 1/36 | 0/36 | 0/36 | 0/36 | 0/18 | 11/36 | 3/36 |
 | structural28-roles | 31/36 | 13/36 | 15/36 | 12/36 | 5/18 | 17/36 | 21/36 |
 
 The first confirmation of checkpoint 15 yielded 33/36 completions, 15/18 complete pairs and two cases with repeated writes. On the separate 24-case confirmation of checkpoint 19, run 10 completed 1/24 and checkpoint 19 completed 4/24, with 0/12 complete pairs for each. Multiple-write cases fell from 13 to one. Both panels were retired after review.
 
 Run 30's 753 click targets carried a goal, bindings and the previous receipt. Of 80 follow-up commit labels under the original transaction goal, four were skipped by the frozen action selector. The other 76 were available to train the pointer without a supplied active commit step. Keep run 30 as a diagnostic. Require each later fit to identify its supplied step and demonstrate equivalent runtime guidance, including the planner's ownership of retries and step changes.
 
-Run 31 will compare a fit that freezes grounding with its run 28 parent on the active-step development panel. Its new training manifest contains 1,768 distinct policy inputs and 1,115 distinct screenshot streams. We verified every active instruction and packed image. The data include 588 factual completion and 132 wait labels. Both runtime callers reproduced all six persisted model input fields on 37/37 sampled decisions. Across independent browser launches, 35/37 screenshots matched byte for byte. The parent carries earlier workflow-level training.
+The original run 10 checkpoint completed 0/36 cases with a supplied step, including 0/18 matched pairs and 0/11 factual intermediate completion signals. Run 28 completed 12/36 with the same guidance and resets. The trainer expanded the proposed run 31 data to 2,239 decisions, including 48 sets of three instructions contrasted on identical screens and last clicks. The earlier 1,768-row pack is a recorded draft. The expanded pack requires its own input audit before use.
 
-Metered lifetime spend at 2026-12-03 05:18:38 UTC was $32.70 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+Metered lifetime spend at 2026-12-03 05:25:16 UTC was $32.77 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.

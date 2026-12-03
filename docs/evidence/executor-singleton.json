@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T05:18:38.989941+00:00",
-  "lifetime_posted_usd": "32.70486625",
-  "conservative_committed_at_last_check_usd": "33.57331872555555555555555555",
-  "decision": "Run 31 will compare a fit that freezes grounding with its run 28 parent on the active-step development panel. Its new training manifest contains 1,768 distinct policy inputs and 1,115 distinct screenshot streams. We verified every active instruction and packed image. The data include 588 factual completion and 132 wait labels. Both runtime callers reproduced all six persisted model input fields on 37/37 sampled decisions. Across independent browser launches, 35/37 screenshots matched byte for byte. The parent carries earlier workflow-level training.",
+  "meter_as_of_utc": "2026-12-03T05:25:16.642964+00:00",
+  "lifetime_posted_usd": "32.76698211",
+  "conservative_committed_at_last_check_usd": "33.72668751222222222222222222",
+  "decision": "The original run 10 checkpoint completed 0/36 cases with a supplied step, including 0/18 matched pairs and 0/11 factual intermediate completion signals. Run 28 completed 12/36 with the same guidance and resets. The trainer expanded the proposed run 31 data to 2,239 decisions, including 48 sets of three instructions contrasted on identical screens and last clicks. The earlier 1,768-row pack is a recorded draft. The expanded pack requires its own input audit before use.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -336,6 +336,44 @@
   ],
   "active_step_development": [
     {
+      "checkpoint": "goal-browser-h200-10-focus-resumed",
+      "sha256": "269ff33af2c681cf9abf2dda7b60d2abdab54054fa9f2becb608e683ed728fc9",
+      "manifest": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
+      "receipt": "Canberra/paired-campaign/goal-browser-h200-10-focus-resumed-structural-scoped.json",
+      "references": {
+        "first": 36,
+        "exact": 36,
+        "acknowledgement": 36,
+        "verified": 36,
+        "intermediate_status_error": 0,
+        "multiple": 0,
+        "cases": 36,
+        "both": 18,
+        "pairs": 18,
+        "families": {
+          "listening": 12,
+          "roster": 12,
+          "holdings": 12
+        }
+      },
+      "rows": {
+        "first": 1,
+        "exact": 0,
+        "acknowledgement": 0,
+        "verified": 0,
+        "intermediate_status_error": 11,
+        "multiple": 3,
+        "cases": 36,
+        "both": 0,
+        "pairs": 18,
+        "families": {
+          "listening": 0,
+          "roster": 0,
+          "holdings": 0
+        }
+      }
+    },
+    {
       "checkpoint": "structural28-roles",
       "sha256": "80347b1251c48630babd900a12b880287a5cbdba23db6289baf96f764577d229",
       "manifest": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
@@ -492,7 +530,7 @@
       "job": "structural-scoped",
       "log": "Canberra/paired-campaign/95-goal-browser-h200-10-focus-resumed-structural-scoped.log",
       "exit_code": 1,
-      "scored_receipt_present": false
+      "scored_receipt_present": true
     }
   ],
   "receipts_sha256": {
@@ -523,6 +561,7 @@
     "Canberra/paired-campaign/structural29-phase-retention.json": "9d2c12cb1fbc5455dfe991a27b756ee1b1185082a6cc227b507a081c422a5cb7",
     "Canberra/paired-campaign/structural30-swaps-structural-dev.json": "6e56cad1d9d5fdb84779e92226845ea8334faeacac08707277ecc65d55ee8a4a",
     "Canberra/structural/scope/scoped-dev-seal.json": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
+    "Canberra/paired-campaign/goal-browser-h200-10-focus-resumed-structural-scoped.json": "e20770b166e549543217e53fc7fc91d5d761f70df688bfcbc2ea0998615c600b",
     "Canberra/paired-campaign/structural28-roles-structural-scoped.json": "5c856fc0a3f0b2e165cbff0cf2aef17be55ec947ef26f1f813f6abd5dfa89d3a",
     "Canberra/paired-campaign/prep01-prepare.json": "39c759f85565923e49c8d2cd657007a27f040d7e6e532b47fae276a16000069f",
     "Canberra/paired-campaign/paired11-focus-fit.json": "b390d0a83f61e68b71e8c0aa04fefb3890e6d7f82a19bc9945ee44976ea82991",
