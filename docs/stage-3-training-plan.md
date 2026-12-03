@@ -181,13 +181,13 @@ The structural development panel has 36 live cases from three sites and 18 match
 | structural26-routed | 27/36 | 20/36 | 5/18 | 0/36 | 46/48, 106/108, 11/12 |
 | structural27-feedback | 26/36 | 21/36 | 6/18 | 0/36 | 45/48, 105/108, 11/12 |
 | structural28-roles-gate | 27/36 | 25/36 | 9/18 | 0/36 | Unmeasured |
-| structural28-roles | 29/36 | 27/36 | 11/18 | 0/36 | Unmeasured |
+| structural28-roles | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
 
 The first confirmation of checkpoint 15 yielded 33/36 completions, 15/18 complete pairs and two cases with repeated writes. On the separate 24-case confirmation of checkpoint 19, run 10 completed 1/24 and checkpoint 19 completed 4/24, with 0/12 complete pairs for each. Multiple-write cases fell from 13 to one. Both panels were retired after review.
 
-The jointly trained checkpoint 28 reached the 27/36 development completion threshold. It got the first control right 29/36 times and produced 27 exact, acknowledged completions with zero extra writes. Both instructions passed in 11/18 pairs, below the 14/18 development threshold. Its retention check is running. The independent panel remains sealed.
+Checkpoint 28 retained 45/48 ordered workflows, 104/108 familiar workflows and 11/12 chains. It leads retained candidates at 27/36 structural completions, but 11/18 complete instruction pairs fall below the 14/18 development threshold. Checkpoint 29 is training within a maximum admitted campaign exposure of $34.85, including evaluation and independent review.
 
-Metered lifetime spend at 2026-12-03 04:25:37 UTC was $31.05 of $35. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+Metered lifetime spend at 2026-12-03 04:32:36 UTC was $31.80 of $35. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.
