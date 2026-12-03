@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:17:42.143758+00:00",
+  "meter_as_of_utc": "2026-12-03T06:22:25.177401+00:00",
   "lifetime_posted_usd": "35.68524747",
-  "conservative_committed_at_last_check_usd": "36.92923429666666666666666667",
-  "decision": "Run 32 passed all retention floors at 45/48, 104/108 and 11/12. Its 28/36 guided result makes it the strongest qualified-by-retention diagnostic. On 96 fresh teacher states, the correct click kind on all 48 empty or wrong selections produced the right target only 22 times. It reported completion on 0/24 already-correct selections. Both sides of matched verb and visible-identity contrasts succeeded 0/24 each. A next fit is justified by this specific missed distinction between the named record and its current visible state.",
+  "conservative_committed_at_last_check_usd": "36.91923293000000000000000000",
+  "decision": "Run 32 completed 11/12 print and ticket workflows and 26/30 original transfer cases on the standalone path. On the static Save test it chose the correct action kind in 11/24 examples, including 0/6 waits and 0/3 unavailable controls. These are known diagnostics. Run 33 admission verified 1,738 supplied-step decisions on 1,049 screenshot streams across 128 matched groups. Its new data teach the relationship between the requested label and the currently visible selected label across Bootstrap components.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -944,6 +944,7 @@
     "Canberra/paired-campaign/structural31-indexed-structural-indexed-broad.json": "715eb78f2ef7c1554bce29695c17464a6b8dbef52f5bb3e8a1d10545f575456c",
     "Canberra/paired-campaign/structural32-identity-structural-grounding.json": "6f1ee3caf8b2166fb2d781dd9d67e2ddccb056b9c419a3b317df37b00026081c",
     "Canberra/paired-campaign/structural32-identity-structural-indexed-broad.json": "e2e340adec1ad14cdf531fcd66d699690c7ee6bc0dd0ecb6bf3bdfed053a593e",
+    "Canberra/paired-campaign/structural32-identity-diagnostic.json": "decf3d37d6a6921518839f17aceffb3238cfd082d3fcfcf053dece17986e31b7",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
@@ -958,6 +959,7 @@
     "Canberra/paired-campaign/95-goal-browser-h200-10-focus-resumed-structural-scoped.log": "0806353e6c3d579b5731b6e41191ca98730d9b29a1193f094142b4f037876e1b",
     "Canberra/structural/scope/structural31-stepstatus-admission.json": "2899a989ffe6284aceb9f810a08ad50b12b91e7dd199ffc06e7efaf406e2f595",
     "Canberra/structural/scope/structural32-identity-admission.json": "12cbb2c09357cd8d0bd692c80419303be8a1af1168073d0104a7c0ed45779ab8",
+    "Canberra/structural/scope/structural33-evidence-admission.json": "7306b741d57070117855d3ec02fd3f64570c71de23e9c9375f15dc2d96fea7c1",
     "Canberra/structural/scope/structural31-stepstatus-teacher-phases.json": "36cc6b444ee1db39bfebb1e6166b0af53c80bc1d31c8cd798ba3ed3897606783",
     "Canberra/structural/scope/structural32-identity-teacher-phases.json": "23fbc3b6f0fd2213aa029c887031cd1646e8b8f76fbcfc7527e1ec29cc34d30e",
     "Canberra/structural/scope/factor-probe/result.json": "aef547e927948519d48afe0f28e0176fffbf75fb52937189b0d0a7a5bacc6284",
@@ -1170,6 +1172,40 @@
         "case_gains_in_other_family": 4,
         "status": "The 32 fit used distinct training layouts. The literal name overlaps across training and development. Next data exclude local development names."
       }
+    },
+    {
+      "run": "structural33-evidence",
+      "parent": "structural32-identity",
+      "parent_sha256": "3cc4b29fde6493abf5f5f2cced9f0286f1b9cd3576bb3e1bfbc910aae76d40ba",
+      "admission": "Verified all packed images, serialized active instructions, indexed plans and distinct input hashes.",
+      "manifest_sha256": "cbd8fdc10f1bffbcb3dc37a1a7f17f373be7577c245c1076504a52c62b5742c5",
+      "pack_sha256": "f81b8e8ddb1f270f1c7fb289ca64b7cc75612ceac97f7afe6f74808bcdf7f581",
+      "admission_sha256": "7306b741d57070117855d3ec02fd3f64570c71de23e9c9375f15dc2d96fea7c1",
+      "input_hashes_sha256": "738809882c6ccf84e4662906da706c6e6cfc56aba1a6bebca5073544f0cc4c9e",
+      "rows": 1738,
+      "distinct_screenshots": 1049,
+      "full_plan": 1738,
+      "source_counts": {
+        "bootstrap-evidence": 824,
+        "identity-train": 175,
+        "broad-published": 214,
+        "flask-published": 210,
+        "scoped-train": 210,
+        "step-contrasts": 105
+      },
+      "action_counts": {
+        "click": 819,
+        "done": 740,
+        "type": 16,
+        "upload": 16,
+        "select": 16,
+        "press": 32,
+        "target_absent": 16,
+        "wait": 67,
+        "write": 16
+      },
+      "matched_groups": 128,
+      "design": "Localize the requested name tokens, the record label pixels and present visible status region. Compare these representations and learn factual match and acknowledgement before choosing the primitive and exact control. A published-plan-only residual, all unindexed callers use retained 28. No site or screen rules."
     }
   ],
   "scoped_fit_admissions": [
@@ -1204,6 +1240,11 @@
         "changed_lora": 0,
         "pack": "003b9afb422c98d5c573cd02a4646a4cf311573756132715b9e088fa1731a5b4"
       }
+    },
+    {
+      "run": "structural33-evidence",
+      "parent": "structural32-identity",
+      "admission": "Canberra/structural/scope/structural33-evidence-admission.json"
     }
   ],
   "teacher_reached_phase_diagnostics": [
