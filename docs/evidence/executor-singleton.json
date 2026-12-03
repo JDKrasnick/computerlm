@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:07:35.075598+00:00",
+  "meter_as_of_utc": "2026-12-03T06:11:06.422221+00:00",
   "lifetime_posted_usd": "35.12507594",
-  "conservative_committed_at_last_check_usd": "36.24292513666666666666666667",
-  "decision": "Run 32 completed 23/40 training-disjoint indexed broad workflows versus the routing control's 24/40. Entry rose from 0 to 1 and attachment from 8 to 10, while navigation fell from 6 to 2 and unavailable-control remained 10/10. An audit found Atlas in 15 training states and as a visible choice in 33 training rows. It is also a holdings development name. Holdings was already 12/12 for the parent and all four structural gains were on roster. This lexical overlap limits the claim of name transfer. Exclude all local development names from subsequent data.",
+  "conservative_committed_at_last_check_usd": "36.28755091666666666666666667",
+  "decision": "Run 32's objective-only diagnostic returned to run 28's measured 27/36, 11/18 complete pairs and zero multiple writes. Its indexed guided result is 28/36 with 12/18 pairs. The fixed comparison still lacks sufficient credit on the weakest guided family. The next decision awaits a fresh, training-domain causal probe and measured retention.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -356,6 +356,24 @@
         0
       ],
       "retention_receipt": "Canberra/paired-campaign/structural31-stepstatus-retention.json"
+    },
+    {
+      "checkpoint": "structural32-identity",
+      "sha256": "3cc4b29fde6493abf5f5f2cced9f0286f1b9cd3576bb3e1bfbc910aae76d40ba",
+      "transfer_receipt": "Canberra/paired-campaign/structural32-identity-structural-dev.json",
+      "first": 29,
+      "exact": 27,
+      "acknowledgement": 27,
+      "multiple": 0,
+      "verified": 27,
+      "cases": 36,
+      "both": 11,
+      "pairs": 18,
+      "families": {
+        "listening": 7,
+        "roster": 8,
+        "holdings": 12
+      }
     }
   ],
   "active_step_development": [
@@ -836,6 +854,7 @@
     "Canberra/paired-campaign/structural30-swaps-structural-dev.json": "6e56cad1d9d5fdb84779e92226845ea8334faeacac08707277ecc65d55ee8a4a",
     "Canberra/paired-campaign/structural31-stepstatus-structural-dev.json": "1defe137a8351b84463d775c895e6be61fcd2bdb26d200c72871123b83e0463e",
     "Canberra/paired-campaign/structural31-stepstatus-retention.json": "bedd6353826fc08a4e01591cec5eca0594ec8fa2f96ab33b5f097ca88f131615",
+    "Canberra/paired-campaign/structural32-identity-structural-dev.json": "6e101f552afbe54bbc224c82f474092856ca286d279dd33ef6e7eb5f567b3ffd",
     "Canberra/structural/scope/scoped-dev-seal.json": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
     "Canberra/paired-campaign/goal-browser-h200-10-focus-resumed-structural-scoped.json": "e20770b166e549543217e53fc7fc91d5d761f70df688bfcbc2ea0998615c600b",
     "Canberra/paired-campaign/paired19-conditional-structural-scoped.json": "bfba039c79b9fed4420e6c397257dd9fb0006ade7a321bf810dd88091f3ab29f",
