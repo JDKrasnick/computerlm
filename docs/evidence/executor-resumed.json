@@ -1475,5 +1475,111 @@
         "bound": "0.208534"
       }
     ]
+  },
+  "structural50-messages": {
+    "checkpoint": "5d39a679143b5dab05356e3753ff8dd62a55268f4063d1c0fca30349d255f76c",
+    "parent": "dacb4699de3ffe3e0aa8dcd0bd561f8b84fdaf5e04037a81284efd5a9a9521b5",
+    "volume": "computerlm-stage3b-executor/structural50-messages/run/adapter.pt",
+    "train_manifest": "0de044f9397fb9462490e0731b03eaaee9014cfd741a81a06f6bcde1951865cc",
+    "inputs": "df0e45adda23c59c1255f638a2a78620b26a27dbeb4faad03d6c5d4a8b08da01",
+    "samples": 2461,
+    "updates": 840,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 991.374311916,
+    "strict": {
+      "cases": 36,
+      "verified": 35,
+      "original": 35,
+      "both": 17,
+      "pairs": 18,
+      "first": 36,
+      "exact": 36,
+      "ack": 35,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 24,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 12,
+        "listening": 11,
+        "roster": 12
+      },
+      "failures": {
+        "verified": 35,
+        "missing or incorrect terminal acknowledgement": 1
+      }
+    },
+    "selected_threshold": "0.45/0.45/0.95",
+    "actual_question_sha": "aa67553ccec369d27d7eb130706e664fc7944f2b246e42ebd3c7d4c0c45c265d",
+    "retired_panel_development": {
+      "verified": 17,
+      "both": 7,
+      "multiple": 0,
+      "extra": 0,
+      "first": 20,
+      "families": {
+        "field-service": 7,
+        "excursions": 2,
+        "invoice-desk": 8
+      }
+    },
+    "retired_third_panel_development": {
+      "verified": 14,
+      "both": 4,
+      "multiple": 6,
+      "first": 12,
+      "extra": 18,
+      "families": {
+        "print-archive": 4,
+        "equipment-locker": 8,
+        "theatre-callboard": 2
+      }
+    },
+    "source_receipts": {
+      "structural/scope/structural50-messages-admission.json": "d0fb678d4deb7fecdb3591d2516e0bb5ca6cf87669b2f1d48578ea91274e5f6b",
+      "paired-campaign/structural50-messages-structural-lines.json": "c972de0f0f03cd326e97dcc61b7dcdd0b0c5452e0f06358333a322133c0bb904",
+      "structural/scope/structural50-messages-strict.json": "b98baf58e4461db97991b496794ed32e86213d9c1f73b3fa6e72dfa1bd15252f",
+      "paired-campaign/structural50-messages-structural-scoped.json": "7bb73de1aaaedc14939f45a5b86b4f9174edebff6fcc7a11f5518fcf82291c22",
+      "paired-campaign/structural50-messages-retired-review.json": "6fb92518a1a7a2ec48642e48a7ee162d4be137a97f1303c36a7dc68c3dc673fc",
+      "paired-campaign/structural50-messages-retired-review-3.json": "0be90a45136e288cac9a82b01f2428372ff75dcbed61f8e89fa43b4a4e0742d2"
+    },
+    "jobs": [
+      {
+        "id": "ap-yXE0RByJhS28oNF0dB2Wmm",
+        "job": "structural-lines",
+        "rc": 1,
+        "metered_at_last_dispatch": "1.50493866",
+        "bound": "2.927166222222222222222222222"
+      },
+      {
+        "id": "ap-jo2bVhT4oFKiXmdiIQHUUF",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.05399291",
+        "bound": "0.1850406666666666666666666667"
+      },
+      {
+        "id": "ap-ELKgHowUgOueTvPJo0s43m",
+        "job": "retired-review",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.03268675",
+        "bound": "0.208534"
+      },
+      {
+        "id": "ap-X5Cs7eAS8s7PUJuT7joUeT",
+        "job": "retired-review-3",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.04198190",
+        "bound": "0.208534"
+      }
+    ],
+    "recovered_fit": {
+      "reason": "Client heartbeat timed out. Both checkpoint and completed fit receipt verified against separately downloaded committed volume files. Modal app stopped with zero tasks.",
+      "adapter_sha256": "5d39a679143b5dab05356e3753ff8dd62a55268f4063d1c0fca30349d255f76c",
+      "volume_receipt_sha256": "08b63ccc27f84f1c7154593bf9663c51fa5ec1f0e552c470595b85491848e982",
+      "local_receipt_sha256": "c972de0f0f03cd326e97dcc61b7dcdd0b0c5452e0f06358333a322133c0bb904",
+      "updates": 840
+    }
   }
 }
