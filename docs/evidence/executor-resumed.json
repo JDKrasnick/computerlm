@@ -120,7 +120,7 @@
         "id": "ap-YC494tDbe0EYftf95hx09J",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.04794828",
+        "metered_at_last_dispatch": "0.04794829",
         "bound": "0.1850406666666666666666666667"
       }
     ]
@@ -184,7 +184,7 @@
         "id": "ap-TvAoWd2Y1boPbfSWkZovMp",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.04436978",
+        "metered_at_last_dispatch": "0.04436977",
         "bound": "0.1850406666666666666666666667"
       }
     ]
@@ -443,7 +443,7 @@
         "id": "ap-qyGL4xTCRzCyNGq0bwXtaX",
         "job": "structural-control",
         "rc": 0,
-        "metered_at_last_dispatch": "0.75031869",
+        "metered_at_last_dispatch": "0.75031870",
         "bound": "1.968921777777777777777777778"
       },
       {
@@ -579,7 +579,7 @@
         "id": "ap-tcNkSHVqick6bsfM18oLHI",
         "job": "structural-router",
         "rc": 0,
-        "metered_at_last_dispatch": "0.36425248",
+        "metered_at_last_dispatch": "0.36425247",
         "bound": "1.113872888888888888888888889"
       },
       {
@@ -655,7 +655,7 @@
         "id": "ap-tqslnnZjIcbNb6yVaggMmf",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.07365973",
+        "metered_at_last_dispatch": "0.07365972",
         "bound": "0.1850406666666666666666666667"
       }
     ]
@@ -994,7 +994,7 @@
         "id": "ap-WeDHGjn6GyxJbhW04hdEK0",
         "job": "structural-boundary",
         "rc": 0,
-        "metered_at_last_dispatch": "0.28900885",
+        "metered_at_last_dispatch": "0.28900886",
         "bound": "0.9811928888888888888888888889"
       },
       {
@@ -1073,21 +1073,21 @@
         "id": "ap-UfrunYbnwKJjz8jAv0qw27",
         "job": "structural-settlement",
         "rc": 0,
-        "metered_at_last_dispatch": "0.77840866",
+        "metered_at_last_dispatch": "0.77840867",
         "bound": "1.674077333333333333333333333"
       },
       {
         "id": "ap-UzCnpdb0hnqZUNZMby0SOY",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.05712012",
+        "metered_at_last_dispatch": "0.05712011",
         "bound": "0.1850406666666666666666666667"
       },
       {
         "id": "ap-0kY3KcV30blRcHjumYTey4",
         "job": "retired-review",
         "rc": 0,
-        "metered_at_last_dispatch": "0.02735911",
+        "metered_at_last_dispatch": "0.02735912",
         "bound": "0.208534"
       }
     ]
@@ -1335,7 +1335,7 @@
         "id": "ap-bK9tSY85ojOC7eKkEKC3Ex",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.04181116",
+        "metered_at_last_dispatch": "0.04181115",
         "bound": "0.1850406666666666666666666667"
       },
       {
@@ -1349,7 +1349,7 @@
         "id": "ap-YaQzROvqztGSjB3nKAue4Z",
         "job": "retention",
         "rc": 0,
-        "metered_at_last_dispatch": "0.59875519",
+        "metered_at_last_dispatch": "0.59875520",
         "bound": "1.113872888888888888888888889"
       },
       {
@@ -1450,7 +1450,7 @@
         "id": "ap-lccOhFal0X7aIf3NPmLytp",
         "job": "structural-precise",
         "rc": 0,
-        "metered_at_last_dispatch": "0.48360247",
+        "metered_at_last_dispatch": "0.48360246",
         "bound": "1.895210666666666666666666667"
       },
       {
@@ -1464,14 +1464,14 @@
         "id": "ap-bqvIyKLzZOkFzGX9PI0S3e",
         "job": "retired-review",
         "rc": 0,
-        "metered_at_last_dispatch": "0.02505177",
+        "metered_at_last_dispatch": "0.02505178",
         "bound": "0.208534"
       },
       {
         "id": "ap-gS6LOhCHM4Mbax5AllNt0c",
         "job": "retired-review-3",
         "rc": 0,
-        "metered_at_last_dispatch": "0.02779496",
+        "metered_at_last_dispatch": "0.02779497",
         "bound": "0.208534"
       }
     ]
@@ -1566,7 +1566,7 @@
         "id": "ap-jo2bVhT4oFKiXmdiIQHUUF",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.05399291",
+        "metered_at_last_dispatch": "0.05399292",
         "bound": "0.1850406666666666666666666667"
       },
       {
@@ -1774,6 +1774,235 @@
         "theatre-callboard": 6
       }
     },
+    "independent_round4": {
+      "scoped": {
+        "reference": {
+          "run": "reference",
+          "families": {
+            "greenhouse-admissions": 8,
+            "sailing-manifest": 8,
+            "ceramics-studio": 8
+          },
+          "metrics": {
+            "verified": 24,
+            "acknowledged": 24,
+            "exact_write": 24,
+            "first_correct": 24,
+            "extra_write_cases": 0,
+            "complete_pairs": 12
+          },
+          "panel_passed": true
+        },
+        "goal-browser-h200-10-focus-resumed": {
+          "run": "goal-browser-h200-10-focus-resumed",
+          "families": {
+            "greenhouse-admissions": 0,
+            "sailing-manifest": 0,
+            "ceramics-studio": 0
+          },
+          "metrics": {
+            "verified": 0,
+            "acknowledged": 0,
+            "exact_write": 6,
+            "first_correct": 7,
+            "extra_write_cases": 0,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        "paired19-conditional": {
+          "run": "paired19-conditional",
+          "families": {
+            "greenhouse-admissions": 3,
+            "sailing-manifest": 1,
+            "ceramics-studio": 0
+          },
+          "metrics": {
+            "verified": 4,
+            "acknowledged": 4,
+            "exact_write": 5,
+            "first_correct": 8,
+            "extra_write_cases": 0,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        "structural52-commit": {
+          "run": "structural52-commit",
+          "families": {
+            "greenhouse-admissions": 8,
+            "sailing-manifest": 7,
+            "ceramics-studio": 8
+          },
+          "metrics": {
+            "verified": 23,
+            "acknowledged": 23,
+            "exact_write": 23,
+            "first_correct": 23,
+            "extra_write_cases": 0,
+            "complete_pairs": 11
+          },
+          "panel_passed": true
+        }
+      },
+      "objective": {
+        "reference": {
+          "run": "reference",
+          "families": {
+            "greenhouse-admissions": 8,
+            "sailing-manifest": 8,
+            "ceramics-studio": 8
+          },
+          "metrics": {
+            "verified": 24,
+            "acknowledged": 24,
+            "exact_write": 24,
+            "first_correct": 24,
+            "extra_write_cases": 0,
+            "complete_pairs": 12
+          },
+          "panel_passed": true
+        },
+        "goal-browser-h200-10-focus-resumed": {
+          "run": "goal-browser-h200-10-focus-resumed",
+          "families": {
+            "greenhouse-admissions": 0,
+            "sailing-manifest": 0,
+            "ceramics-studio": 0
+          },
+          "metrics": {
+            "verified": 0,
+            "acknowledged": 0,
+            "exact_write": 6,
+            "first_correct": 6,
+            "extra_write_cases": 0,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        "paired19-conditional": {
+          "run": "paired19-conditional",
+          "families": {
+            "greenhouse-admissions": 1,
+            "sailing-manifest": 0,
+            "ceramics-studio": 0
+          },
+          "metrics": {
+            "verified": 1,
+            "acknowledged": 1,
+            "exact_write": 2,
+            "first_correct": 7,
+            "extra_write_cases": 0,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        "structural52-commit": {
+          "run": "structural52-commit",
+          "families": {
+            "greenhouse-admissions": 4,
+            "sailing-manifest": 0,
+            "ceramics-studio": 0
+          },
+          "metrics": {
+            "verified": 4,
+            "acknowledged": 4,
+            "exact_write": 8,
+            "first_correct": 11,
+            "extra_write_cases": 0,
+            "complete_pairs": 1
+          },
+          "panel_passed": false
+        }
+      }
+    },
+    "independent_round4_seal": "4ca9c7744fdab7120ac353ae2f5d7b33c1e6f5938fac3e4eeeec18dec22c866f",
+    "independent_round4_traces": {
+      "scoped": "9376c5f86d6184318b1d59f4c0184955aa87b0d8a01ac51467802616a07b8f5c",
+      "objective": "11ad26b7e9d7023152ef33f18fa7a3b14053dbc05f0c9c734d3d77de646f0569"
+    },
+    "promotion": {
+      "candidate": "structural52-commit",
+      "checkpoint": "125684bc24b2a8d0db522e12860aedb7a5dcc8bb9382e773ea064525938f992d",
+      "runtime": "dfeddb1f841020b15c43e82a949944e2775d4df63a6efc020505d09c90eb3a17",
+      "freeze_receipt": "32e31c22524e6b62597699e3a1d4a3e364c7f2979460c2cf257539ffb0083052",
+      "retention": [
+        45,
+        104,
+        11
+      ],
+      "development": {
+        "cases": 36,
+        "verified": 35,
+        "original": 35,
+        "both": 17,
+        "pairs": 18,
+        "first": 36,
+        "exact": 36,
+        "ack": 35,
+        "extra": 0,
+        "multiple": 0,
+        "correct_intermediate": 24,
+        "issued_intermediate": 24,
+        "expected_intermediate": 24,
+        "families": {
+          "holdings": 12,
+          "listening": 11,
+          "roster": 12
+        },
+        "failures": {
+          "verified": 35,
+          "missing or incorrect terminal acknowledgement": 1
+        }
+      },
+      "independent": {
+        "scoped": {
+          "run": "structural52-commit",
+          "families": {
+            "greenhouse-admissions": 8,
+            "sailing-manifest": 7,
+            "ceramics-studio": 8
+          },
+          "metrics": {
+            "verified": 23,
+            "acknowledged": 23,
+            "exact_write": 23,
+            "first_correct": 23,
+            "extra_write_cases": 0,
+            "complete_pairs": 11
+          },
+          "panel_passed": true
+        },
+        "objective": {
+          "run": "structural52-commit",
+          "families": {
+            "greenhouse-admissions": 4,
+            "sailing-manifest": 0,
+            "ceramics-studio": 0
+          },
+          "metrics": {
+            "verified": 4,
+            "acknowledged": 4,
+            "exact_write": 8,
+            "first_correct": 11,
+            "extra_write_cases": 0,
+            "complete_pairs": 1
+          },
+          "panel_passed": false
+        }
+      },
+      "independent_sources": {
+        "scoped": {
+          "evaluator": "4ca9c7744fdab7120ac353ae2f5d7b33c1e6f5938fac3e4eeeec18dec22c866f",
+          "results": "9376c5f86d6184318b1d59f4c0184955aa87b0d8a01ac51467802616a07b8f5c"
+        },
+        "objective": {
+          "evaluator": "4ca9c7744fdab7120ac353ae2f5d7b33c1e6f5938fac3e4eeeec18dec22c866f",
+          "results": "11ad26b7e9d7023152ef33f18fa7a3b14053dbc05f0c9c734d3d77de646f0569"
+        }
+      },
+      "decision": "single-action executor promoted under supplied plans"
+    },
     "source_receipts": {
       "structural/scope/structural52-commit-admission.json": "91bb3e947a7bd001af8353ff6d872182a187c573d4684f0d5e595e6d7288d109",
       "paired-campaign/structural52-commit-structural-commit.json": "9780f0e2c57d966c1d59fe109aab6c26b546dcb1dabcc90098af553463f562b3",
@@ -1783,14 +2012,16 @@
       "resumed/structural52-commit-django-first-pair.json": "ceef5ece715764b453bf402e49a96f33aecef442334cb131b14b50e0b2503d3d",
       "resumed/runtime-structural52-commit/freeze.json": "32e31c22524e6b62597699e3a1d4a3e364c7f2979460c2cf257539ffb0083052",
       "paired-campaign/structural52-commit-retired-review.json": "3a3ed7c5774bc7d9875e0025ec17f56b9bb9c89b5642340fe393a0ef315ba0e4",
-      "paired-campaign/structural52-commit-retired-review-3.json": "6a4f28cb53ed484ceb390b49a77e53f1e937a54785aacb173d93bc054968687c"
+      "paired-campaign/structural52-commit-retired-review-3.json": "6a4f28cb53ed484ceb390b49a77e53f1e937a54785aacb173d93bc054968687c",
+      "resumed/structural52-commit-independent-round4.json": "0a528147a70b1df2d0bd8765a8c2de0b550f9c3eeeac7dfd80d5e6c4d0df70f0",
+      "resumed/structural52-commit-promotion.json": "a57cbf9ad8abb63ffb20d9e82416f078b5d5408922597bba1a8ecb77e1990369"
     },
     "jobs": [
       {
         "id": "ap-7QzNyDRlCvqWX9ULnUVO2W",
         "job": "structural-commit",
         "rc": 0,
-        "metered_at_last_dispatch": "0.79039522",
+        "metered_at_last_dispatch": "0.79039523",
         "bound": "1.747788444444444444444444444"
       },
       {
@@ -1804,7 +2035,7 @@
         "id": "ap-GqI1niizLF6WSC2Nma7VS9",
         "job": "retired-review",
         "rc": 0,
-        "metered_at_last_dispatch": "0.03490795",
+        "metered_at_last_dispatch": "0.03490794",
         "bound": "0.208534"
       },
       {
@@ -1818,14 +2049,14 @@
         "id": "ap-K0EhUVLFaaKqAtWN4CfOrp",
         "job": "retention",
         "rc": 0,
-        "metered_at_last_dispatch": "0.50143806",
+        "metered_at_last_dispatch": "0.58696857",
         "bound": "1.113872888888888888888888889"
       },
       {
-        "id": null,
+        "id": "ap-sFrOtCDsL5lgsrkzGUEIQu",
         "job": "sealed-review-4",
-        "rc": null,
-        "metered_at_last_dispatch": null,
+        "rc": 0,
+        "metered_at_last_dispatch": "0.10010123",
         "bound": "0.2921821666666666666666666667"
       }
     ]
