@@ -189,7 +189,7 @@ The structural development panel has 36 live cases from three sites and 18 match
 | structural31-stepstatus | 27/36 | 20/36 | 9/18 | 0/36 | 0/48, 51/108, 0/12 |
 | structural32-identity | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
 | structural33-evidence | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
-| structural34-upper-vision | 28/36 | 26/36 | 10/18 | 0/36 | Unmeasured |
+| structural34-upper-vision | 28/36 | 26/36 | 10/18 | 0/36 | 46/48, 108/108, 11/12 |
 
 On these same development resets, the upstream plan now supplies the current step. Each intermediate completion requires the requested selection to be visible. The scripted reference completed 36/36. Compare later fits with their parents under this same contract.
 
@@ -212,7 +212,7 @@ Schedule a new singleton fit only when paired browser traces identify an executo
 
 The user has closed open-ended singleton training. The final authorized candidate adapts only the last visual block. Its fit and assessments are capped together at $2.96. Reserve $0.30 for independent review and $8.00 for post-promotion work, comprising $4.00 for the initial entry-fixture chunk and three-token MTP comparison and $4.00 for a separately costed conditional follow-up. All other headroom remains uncommitted. After the final candidate, select or stop and record the remaining funds.
 
-On 96 fresh CPU teacher states, disabling the visual adapter reproduced run 33 on every action. Enabling it reduced matched name-pair success from 5/12 to 4/12 and geometry-pair success from 14/48 to 6/48. Both policies scored 0/24 on verb and selected-identity pairs. Correct commit-control grounding after the requested selection fell from 17/24 to 3/24. Both scored 0/24 on correctly reporting done when the selection instruction was already satisfied. This localizes the unresolved executor error and supports the singleton stop.
+Run 34 passed retention with 46/48 ordered workflows, 108/108 familiar workflows and 11/12 chains, versus 45/48, 104/108 and 11/12 for run 33. This is a measurable improvement on the original interface. The five lost primary guided cases and decline from 13 to 10 complete pairs still rule out promotion. All six authorized final paid jobs have returned their scheduled receipts. The remaining Django comparison uses local CPU.
 
 Metered lifetime spend at 2026-12-03 07:10:16 UTC was $37.22 of $70. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->

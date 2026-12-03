@@ -24,7 +24,7 @@
   "meter_as_of_utc": "2026-12-03T07:10:16.660702+00:00",
   "lifetime_posted_usd": "37.22185890",
   "conservative_committed_at_last_check_usd": "38.12254110888888888888888889",
-  "decision": "On 96 fresh CPU teacher states, disabling the visual adapter reproduced run 33 on every action. Enabling it reduced matched name-pair success from 5/12 to 4/12 and geometry-pair success from 14/48 to 6/48. Both policies scored 0/24 on verb and selected-identity pairs. Correct commit-control grounding after the requested selection fell from 17/24 to 3/24. Both scored 0/24 on correctly reporting done when the selection instruction was already satisfied. This localizes the unresolved executor error and supports the singleton stop.",
+  "decision": "Run 34 passed retention with 46/48 ordered workflows, 108/108 familiar workflows and 11/12 chains, versus 45/48, 104/108 and 11/12 for run 33. This is a measurable improvement on the original interface. The five lost primary guided cases and decline from 13 to 10 complete pairs still rule out promotion. All six authorized final paid jobs have returned their scheduled receipts. The remaining Django comparison uses local CPU.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -426,7 +426,13 @@
         "listening": 7,
         "roster": 8,
         "holdings": 11
-      }
+      },
+      "retention": [
+        46,
+        108,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural34-upper-vision-retention.json"
     }
   ],
   "active_step_development": [
@@ -875,6 +881,12 @@
         "sha256": "41e8a8b2dc3e324399840688c823049186cfe8f9bd90012da2b9bd41182f95f2",
         "matching_full_traces": 36
       },
+      "retention": [
+        46,
+        108,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural34-upper-vision-retention.json",
       "matched_parent": {
         "checkpoint": "structural33-evidence",
         "recovered": 0,
@@ -1039,6 +1051,7 @@
     "Canberra/paired-campaign/structural33-evidence-structural-dev.json": "6bbe95ea645034bca1cf11ac7cc21033d2526d0da6c71b0cf736129324186728",
     "Canberra/paired-campaign/structural33-evidence-retention.json": "a3357e58d627bfe32c6d64372bc802869ab9298a0738fdfc2a05470865f615d1",
     "Canberra/paired-campaign/structural34-upper-vision-structural-dev.json": "b038ed8fa9674b6b30ee3914b6de433196fe00f664e114d8116a5dd0c025ab3d",
+    "Canberra/paired-campaign/structural34-upper-vision-retention.json": "fa2b384a7dc2f9ab77c39b87017d6f3561342fd76f81c41b7016a5bb3d493c85",
     "Canberra/structural/scope/scoped-dev-seal.json": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
     "Canberra/paired-campaign/goal-browser-h200-10-focus-resumed-structural-scoped.json": "e20770b166e549543217e53fc7fc91d5d761f70df688bfcbc2ea0998615c600b",
     "Canberra/paired-campaign/paired19-conditional-structural-scoped.json": "bfba039c79b9fed4420e6c397257dd9fb0006ade7a321bf810dd88091f3ab29f",
