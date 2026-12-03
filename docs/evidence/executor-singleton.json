@@ -24,7 +24,7 @@
   "meter_as_of_utc": "2026-12-03T07:18:07.509882+00:00",
   "lifetime_posted_usd": "37.83205153",
   "conservative_committed_at_last_check_usd": "38.76061693333333333333333333",
-  "decision": "Paid singleton work has stopped. Run 33 is frozen as the strongest diagnostic, with 30/36 guided completions, 13/18 complete pairs and 45/48, 104/108 and 11/12 retention. It missed the 14-pair development floor. The final upper-vision candidate regressed to 25/36 and 10/18. At 07:18 UTC lifetime spend posted at $37.83205153, with $0.92856541 held for billing tails, $8.00 held for post-promotion work and $0.30 held for review. This leaves $22.93938306 uncommitted. Modal listed zero running apps, tasks and containers. The local Django CPU test is completing the remaining diagnostic.",
+  "decision": "Frozen run 33 scored 0/24 and made zero durable writes on the held-out Django Admin development comparison. Every actual first decision used the sealed screenshot and state, and the scripted reference completed all 24. Seven cases had post-episode reload errors; database ledgers were inspected on all 24. One initial-render mismatch was recovered in a pristine browser context before inference. The remaining visual adapter arms are being evaluated on local CPU. The separate promotion panel is still sealed.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -1157,6 +1157,8 @@
     "Canberra/structural/scope/factor-probe/result.json": "aef547e927948519d48afe0f28e0176fffbf75fb52937189b0d0a7a5bacc6284",
     "Canberra/structural/scope/factor-probe/structural33-evidence-result.json": "1d4751e65ff810204feaad55d854fabe2b6b102077792c243a1acd77609592a9",
     "Canberra/structural/scope/factor-probe/final34.json": "7ef426302d8a5adacebe718a1fcff2cecea82f8b76252001e3cf73d171c72530",
+    "Canberra/structural/scope/django-control/reference.json": "96bcfee3f296e90af09d835d5d86fd7b13942b973fab610b4e80a7a8deb8c939",
+    "Canberra/structural/scope/django-control/parent.json": "9c2bb36f3651e95b6abb5c79c716a65d9486c18a845a65be7cd1cf3b9c74ce3a",
     "Canberra/structural/scope/vision-weight-inventory.json": "3d7d0bd9ef61e3a3c24ba65d6cccdd616b4becf1a6789302ac98fdb4177b5c34",
     "Canberra/paired-campaign/campaign-cap.json": "5c9da0cbc7ab61c0fb1260662ac94405dc44d48fbb2eaae5773119ca6a5afce8",
     "Canberra/paired-campaign/dispatch.py": "5efb5cf91363076258f9f30111e40acf9f50be870475ff55e178f8e156113cdb",
@@ -1781,6 +1783,19 @@
     },
     "device": "CPU FP32",
     "receipt": "Canberra/structural/scope/factor-probe/final34.json"
+  },
+  "held_out_django_development": {
+    "references": 24,
+    "reference_receipt": "Canberra/structural/scope/django-control/reference.json",
+    "arms": {
+      "parent": {
+        "verified": 0,
+        "cases": 24,
+        "durable_writes": 0,
+        "cases_with_errors": 7,
+        "receipt": "Canberra/structural/scope/django-control/parent.json"
+      }
+    }
   },
   "pre_closeout_vision_weights": {
     "adapters": 34,
