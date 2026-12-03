@@ -192,13 +192,14 @@ On these same development resets, the upstream plan now supplies the current ste
 | Checkpoint | First correct | Exact write | Final acknowledgement | Verified | Complete pairs | False intermediate completion | Multiple writes |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | goal-browser-h200-10-focus-resumed | 1/36 | 0/36 | 0/36 | 0/36 | 0/18 | 11/36 | 3/36 |
+| paired19-conditional | 16/36 | 4/36 | 1/36 | 1/36 | 0/18 | 3/36 | 1/36 |
 | structural28-roles | 31/36 | 13/36 | 15/36 | 12/36 | 5/18 | 17/36 | 21/36 |
 
 The first confirmation of checkpoint 15 yielded 33/36 completions, 15/18 complete pairs and two cases with repeated writes. On the separate 24-case confirmation of checkpoint 19, run 10 completed 1/24 and checkpoint 19 completed 4/24, with 0/12 complete pairs for each. Multiple-write cases fell from 13 to one. Both panels were retired after review.
 
 Run 30's 753 click targets carried a goal, bindings and the previous receipt. Of 80 follow-up commit labels under the original transaction goal, four were skipped by the frozen action selector. The other 76 were available to train the pointer without a supplied active commit step. Keep run 30 as a diagnostic. Require each later fit to identify its supplied step and demonstrate equivalent runtime guidance, including the planner's ownership of retries and step changes.
 
-The original run 10 checkpoint completed 0/36 cases with a supplied step, including 0/18 matched pairs and 0/11 factual intermediate completion signals. Run 28 completed 12/36 with the same guidance and resets. The trainer expanded the proposed run 31 data to 2,239 decisions, including 48 sets of three instructions contrasted on identical screens and last clicks. The earlier 1,768-row pack is a recorded draft. The expanded pack requires its own input audit before use.
+Run 31's frozen training data contain 2,239 active-step decisions on 1,364 distinct screenshots, with 784 done and 232 wait targets. Forty-eight matched triples keep screenshot, bindings and prior receipt fixed while changing the supplied step and the correct response. All three targets survive in each triple. The archived processed inputs are distinct and free of conflicting labels. Compare the trained status head with the unchanged run 28 parent on the frozen guided development resets.
 
 Metered lifetime spend at 2026-12-03 05:25:16 UTC was $32.77 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->

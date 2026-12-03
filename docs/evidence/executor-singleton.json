@@ -19,7 +19,7 @@
   "meter_as_of_utc": "2026-12-03T05:25:16.642964+00:00",
   "lifetime_posted_usd": "32.76698211",
   "conservative_committed_at_last_check_usd": "33.72668751222222222222222222",
-  "decision": "The original run 10 checkpoint completed 0/36 cases with a supplied step, including 0/18 matched pairs and 0/11 factual intermediate completion signals. Run 28 completed 12/36 with the same guidance and resets. The trainer expanded the proposed run 31 data to 2,239 decisions, including 48 sets of three instructions contrasted on identical screens and last clicks. The earlier 1,768-row pack is a recorded draft. The expanded pack requires its own input audit before use.",
+  "decision": "Run 31's frozen training data contain 2,239 active-step decisions on 1,364 distinct screenshots, with 784 done and 232 wait targets. Forty-eight matched triples keep screenshot, bindings and prior receipt fixed while changing the supplied step and the correct response. All three targets survive in each triple. The archived processed inputs are distinct and free of conflicting labels. Compare the trained status head with the unchanged run 28 parent on the frozen guided development resets.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -374,6 +374,44 @@
       }
     },
     {
+      "checkpoint": "paired19-conditional",
+      "sha256": "03547ddab45f76904acd8e7b795c01fc34b7107d810cebc3d33ee499ecebf93d",
+      "manifest": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
+      "receipt": "Canberra/paired-campaign/paired19-conditional-structural-scoped.json",
+      "references": {
+        "first": 36,
+        "exact": 36,
+        "acknowledgement": 36,
+        "verified": 36,
+        "intermediate_status_error": 0,
+        "multiple": 0,
+        "cases": 36,
+        "both": 18,
+        "pairs": 18,
+        "families": {
+          "listening": 12,
+          "roster": 12,
+          "holdings": 12
+        }
+      },
+      "rows": {
+        "first": 16,
+        "exact": 4,
+        "acknowledgement": 1,
+        "verified": 1,
+        "intermediate_status_error": 3,
+        "multiple": 1,
+        "cases": 36,
+        "both": 0,
+        "pairs": 18,
+        "families": {
+          "listening": 1,
+          "roster": 0,
+          "holdings": 0
+        }
+      }
+    },
+    {
       "checkpoint": "structural28-roles",
       "sha256": "80347b1251c48630babd900a12b880287a5cbdba23db6289baf96f764577d229",
       "manifest": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
@@ -562,6 +600,7 @@
     "Canberra/paired-campaign/structural30-swaps-structural-dev.json": "6e56cad1d9d5fdb84779e92226845ea8334faeacac08707277ecc65d55ee8a4a",
     "Canberra/structural/scope/scoped-dev-seal.json": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
     "Canberra/paired-campaign/goal-browser-h200-10-focus-resumed-structural-scoped.json": "e20770b166e549543217e53fc7fc91d5d761f70df688bfcbc2ea0998615c600b",
+    "Canberra/paired-campaign/paired19-conditional-structural-scoped.json": "bfba039c79b9fed4420e6c397257dd9fb0006ade7a321bf810dd88091f3ab29f",
     "Canberra/paired-campaign/structural28-roles-structural-scoped.json": "5c856fc0a3f0b2e165cbff0cf2aef17be55ec947ef26f1f813f6abd5dfa89d3a",
     "Canberra/paired-campaign/prep01-prepare.json": "39c759f85565923e49c8d2cd657007a27f040d7e6e532b47fae276a16000069f",
     "Canberra/paired-campaign/paired11-focus-fit.json": "b390d0a83f61e68b71e8c0aa04fefb3890e6d7f82a19bc9945ee44976ea82991",
@@ -749,6 +788,61 @@
         "all-input-hashes.json": "69e3cac837c3a34de48010ec0f85f632ef4b6c29d6c426231889fc146583a60d",
         "live-input-parity.json": "d06c9c1abcd445e778e083d4b0d89b382f497130baab934c7801a40125363fd8"
       }
+    },
+    {
+      "run": "run31 final scoped pack",
+      "parent_sha256": "80347b1251c48630babd900a12b880287a5cbdba23db6289baf96f764577d229",
+      "admission": "Verified every active step, active index when present, packed screenshot, and label mix. Standalone rows contain explicit local clicks; 64 carry an issued background click as prior receipt. The parent includes earlier workflow-level fits.",
+      "rows": 2239,
+      "distinct_screenshots": 1364,
+      "full_plan": 2043,
+      "standalone": 196,
+      "action_counts": {
+        "type": 16,
+        "upload": 16,
+        "select": 16,
+        "click": 1111,
+        "press": 32,
+        "target_absent": 16,
+        "wait": 232,
+        "write": 16,
+        "done": 784
+      },
+      "source_counts": {
+        "broad-published": 344,
+        "flask-published": 576,
+        "reviewed-public": 4,
+        "scoped-train": 652,
+        "step-contrasts": 471,
+        "swap-guided": 192
+      },
+      "manifest_sha256": "e4e72ad5a54808c56a6ca664f1b2886c0cc104be110879202c89df4f34cec466",
+      "pack_sha256": "9ddae42f95118b2bc3388d47ece0d2e800484540f40d31f8d48a131c564c4841",
+      "unique_model_inputs": 2239,
+      "input_conflicts": 0,
+      "parity": {
+        "parent_sha": "80347b1251c48630babd900a12b880287a5cbdba23db6289baf96f764577d229",
+        "normal_planner_browser_agree": true,
+        "persisted_trace_tensor_matches": 37,
+        "identical_cross_run_pixels": 35,
+        "independent_render_count": 37,
+        "count": 37,
+        "fields": [
+          "attention_mask",
+          "image_grid_thw",
+          "input_ids",
+          "issued_receipt",
+          "mm_token_type_ids",
+          "pixel_values"
+        ]
+      },
+      "receipts_sha256": {
+        "clean31-final-scope.json": "4c4961fd7c7bd7450e1596eff0af403a8adf46fdeac87f070bb2fdd75603e095",
+        "all-final-input-audit.json": "e8fa5b15ae376dddc2bb3a4ae1bcab7195979c2acd80ad40730403afa499c3eb",
+        "all-final-input-hashes.json": "e08f88cadb642d753a962bc254aa79471b317c60fa78a74754c82795f0b1594f",
+        "live-input-parity.json": "d06c9c1abcd445e778e083d4b0d89b382f497130baab934c7801a40125363fd8"
+      },
+      "matched_three_way_status_contrasts": 48
     }
   ]
 }
