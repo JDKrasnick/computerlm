@@ -701,11 +701,34 @@
       "same_goal": 429,
       "same_screen": 462
     },
+    "retention": [
+      45,
+      104,
+      11
+    ],
+    "django_first_action": [
+      0,
+      24
+    ],
+    "django_first_pair": {
+      "verified": 0,
+      "total": 2,
+      "writes": [
+        [],
+        []
+      ],
+      "unscored": 0
+    },
+    "runtime_sha256": "4193357bbca64483b0e1cdfc19ac1f1d139064b43621e48dde7b09e21fa96094",
     "source_receipts": {
       "structural/scope/structural45-question-admission.json": "8a02e03dd5cce9842f6f4928e3b5785865f2097c45c920652649def000904ebc",
       "paired-campaign/structural45-question-structural-question.json": "bb74f6150b2e39eee29cd86e7aae82102c05f94053373eb7e5218c153bf5742e",
       "structural/scope/structural45-question-strict.json": "6adc32cf7d7dc0b3e671b9a2bab147b21844da6bcb815497b1b798e632cf813d",
-      "paired-campaign/structural45-question-structural-scoped.json": "44db0990badb01edea929ab1f23ae650750d6e67cfe6708ee3756b43f7a27050"
+      "paired-campaign/structural45-question-structural-scoped.json": "44db0990badb01edea929ab1f23ae650750d6e67cfe6708ee3756b43f7a27050",
+      "paired-campaign/structural45-question-retention.json": "f529748df6dbdae3ba0c3d1f4c9f8a1f8d2f9f821b6ee78b28164a5d57d4f4bd",
+      "resumed/structural45-question-django-first.json": "36e238715b7759d8ed00b14dd34dba6349ae42aa06911cbe4b27eae374c52b1c",
+      "resumed/structural45-question-django-first-pair.json": "c4af330e18f0e2bad343ac820f5ad21407acd76a40b1960653ea559da90ca3ca",
+      "resumed/runtime-structural45-question/freeze.json": "700c4a0047dfe57b3c07bb9ce376cc55e9fa2bf5e21cfc475bc9974f47206d32"
     },
     "jobs": [
       {
@@ -719,15 +742,22 @@
         "id": "ap-9ipSD0jBYb2JT76jDU5c2c",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.04941936",
+        "metered_at_last_dispatch": "0.05764817",
         "bound": "0.1850406666666666666666666667"
       },
       {
-        "id": null,
+        "id": "ap-FfMgZpf5DkUUKMkikk7DbA",
         "job": "retention",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.59343209",
+        "bound": "1.113872888888888888888888889"
+      },
+      {
+        "id": null,
+        "job": "structural-indexed-broad",
         "rc": null,
         "metered_at_last_dispatch": null,
-        "bound": "1.113872888888888888888888889"
+        "bound": "0.1967873333333333333333333333"
       }
     ]
   }
