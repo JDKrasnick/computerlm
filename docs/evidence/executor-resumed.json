@@ -1129,6 +1129,20 @@
     },
     "selected_threshold": 0.0,
     "actual_question_sha": "0dd9509de04719914562963dc469ff59d4227d8d8160d8cf8e8eec29bee26378",
+    "retention": [
+      45,
+      104,
+      11
+    ],
+    "django_first_action": [
+      24,
+      24
+    ],
+    "django_teacher_checkbox": [
+      0,
+      24
+    ],
+    "runtime_sha256": "50975baa52812255d4461b44c6d8176a2a8f98f976d75e4f25300103dd1742ea",
     "retired_panel_development": {
       "verified": 16,
       "both": 6,
@@ -1146,6 +1160,10 @@
       "paired-campaign/structural48-projected-structural-projected.json": "641c71e47d69a5c26be1de8b42ea534ae23275b88b696ceb28287e78ee399dc7",
       "structural/scope/structural48-projected-strict.json": "4804db261dd9bd378a0226ae95015e1f8a0854991e3f64e88d68ac08850585c0",
       "paired-campaign/structural48-projected-structural-scoped.json": "f464a3c0fc2b4154c0b1cc09429e3e4ea125e80f211aead85eba12747efeb945",
+      "paired-campaign/structural48-projected-retention.json": "c1e5e34912f0de37538af01fd7b110df10a122feac970b2947ba03280f509e7f",
+      "resumed/structural48-projected-django-first.json": "82ce2f12b2331946a696483dabcc999fc2e399c0584727e11bc96410febb8be8",
+      "resumed/structural48-projected-django-checkbox.json": "a3bd7e6eca35ee4a251c78136026840980df15a214ddd5d31912899652429e62",
+      "resumed/runtime-structural48-projected/freeze.json": "ea09a01f834c5eaedf130e599b4767a31faf2a4e5db662231de1488ac1665373",
       "paired-campaign/structural48-projected-retired-review.json": "e99863bc012dcd6a608a800d50ad33600c6fcf65499f5da2ec7e05dec4aa6ed7"
     },
     "jobs": [
@@ -1167,15 +1185,29 @@
         "id": "ap-R86xbW4d3Mn8sapyMlrSLG",
         "job": "retired-review",
         "rc": 0,
-        "metered_at_last_dispatch": "0.01145768",
+        "metered_at_last_dispatch": "0.02342128",
         "bound": "0.208534"
       },
       {
-        "id": null,
+        "id": "ap-YaQzROvqztGSjB3nKAue4Z",
         "job": "retention",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.59875519",
+        "bound": "1.113872888888888888888888889"
+      },
+      {
+        "id": null,
+        "job": "sealed-review-3",
+        "rc": 1,
+        "metered_at_last_dispatch": null,
+        "bound": "0.2921821666666666666666666667"
+      },
+      {
+        "id": null,
+        "job": "sealed-review-3",
         "rc": null,
         "metered_at_last_dispatch": null,
-        "bound": "1.113872888888888888888888889"
+        "bound": "0.2921821666666666666666666667"
       }
     ]
   }
