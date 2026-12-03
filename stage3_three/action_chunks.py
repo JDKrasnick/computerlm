@@ -111,13 +111,14 @@ class NativeChunkPolicy:
             return [first, FRAME]
         batch = self.suffix.inputs(rgb(frame), {**state, "first_action": first}, INSTRUCTION)
         if self.reference_decode or self.draft is not None:
-            from .chunk_speculation import decode, native_step
+            from .chunk_speculation import cached_native_step, decode, native_step
             eos = self.suffix.model.generation_config.eos_token_id
             eos = {eos} if isinstance(eos, int) else set(eos)
             def propose(hidden):
                 return [int(scores.argmax()) for scores in
                         self.draft.scores(hidden.float(), self.suffix.model.lm_head)]
-            tail, stats = decode(native_step(self.suffix, batch), propose if self.draft else None,
+            verifier = cached_native_step if self.draft is not None else native_step
+            tail, stats = decode(verifier(self.suffix, batch), propose if self.draft else None,
                                  eos, 256)
             stats["tokens_sha256"] = sha256(json.dumps(tail).encode()).hexdigest()
             self.decode_stats.append(stats)

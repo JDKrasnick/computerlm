@@ -70,3 +70,26 @@ def native_step(policy, batch):
         hidden = policy.model.model(**inputs, use_cache=False).last_hidden_state[0, -max(1,len(block)):]
         return policy.model.lm_head(hidden).argmax(-1), hidden
     return step
+
+
+def cached_native_step(policy, batch):
+    """Reuse the immutable screenshot prefill; replay only accepted text plus the proposal."""
+    from copy import deepcopy
+
+    prompt_cache = None
+
+    def step(prefix, block):
+        nonlocal prompt_cache
+        if not block:
+            output = policy.model.model(**batch, use_cache=True)
+            prompt_cache = output.cache
+            hidden = output.last_hidden_state[0, -1:]
+        else:
+            # A rejected block also changes Qwen's recurrent state. Fork the whole
+            # prompt cache so no rejected token can leak into a later decision.
+            ids = batch["input_ids"].new_tensor([prefix + block])
+            output = policy.model.model(input_ids=ids, cache=deepcopy(prompt_cache),
+                                        use_cache=True)
+            hidden = output.last_hidden_state[0, -len(block):]
+        return policy.model.lm_head(hidden).argmax(-1), hidden
+    return step
