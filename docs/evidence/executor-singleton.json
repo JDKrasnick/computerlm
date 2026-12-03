@@ -21,10 +21,10 @@
       "basis": "Direct user raised lifetime only for later-phase headroom; $8 post-pass and $0.30 review ring-fenced. Final singleton stays $2.96 inclusive, one attempt."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:55:40.518897+00:00",
-  "lifetime_posted_usd": "37.06120314",
-  "conservative_committed_at_last_check_usd": "37.99225938000000000000000000",
-  "decision": "Singleton fitting is closed. On the matched 36-case browser test the final vision adapter lost five cases and recovered none. Enabled, it scored 25/36 strict and 10/18 complete pairs, including 3/12 listening, 10/12 roster and 12/12 holdings. Disabled, all 36 full traces reproduced run 33 at 30/36 and 13/18 pairs. Both had zero duplicate writes. Retain run 33 as the strongest diagnostic. It remains one matched pair short of eligibility. The independent panel stays sealed and learned chunks and MTP remain gated while scheduled measurements finish.",
+  "meter_as_of_utc": "2026-12-03T07:00:59.823607+00:00",
+  "lifetime_posted_usd": "37.14148182",
+  "conservative_committed_at_last_check_usd": "38.11625215000000000000000000",
+  "decision": "The upper-vision adapter added two entry-workflow wins on the indexed broad panel, reaching 25/40 versus 23/40 with the adapter disabled. All 40 disabled traces matched run 33. Entry rose to 3/10, with attachment 10/10, navigation 2/10 and unavailable-control 10/10. No case regressed on this panel. Its five losses on the primary guided panel still close singleton selection with run 33 retained.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -1102,6 +1102,7 @@
     "Canberra/paired-campaign/structural33-evidence-structural-evidence.json": "bf64f9f56fae5254c326fb66494f9cadd335a501b95c7f7c3a4916db79c71449",
     "Canberra/paired-campaign/structural33-evidence-structural-indexed-broad.json": "f4db042cc66f7e949c8d00f9987d51f82fb39a4f569adc763ccb810c2bfcede5",
     "Canberra/paired-campaign/structural34-upper-vision-structural-upper.json": "435812752bb7ad170dec5ea38c63363c6e36774d586d9d695628d0de3c5cd997",
+    "Canberra/paired-campaign/structural34-upper-vision-structural-indexed-broad.json": "6e7e20325cdf4152c7362bafbec0a1dfb797569bba44d1d4db78860c541f13b5",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
@@ -1798,6 +1799,31 @@
         "cases": 40,
         "families": {
           "entry": 1,
+          "attachment": 10,
+          "navigation": 2,
+          "unavailable": 10
+        }
+      }
+    },
+    {
+      "checkpoint": "structural34-upper-vision",
+      "sha256": "78fa0916396cb12ba97c3f7b01180c281eae5b744b412f92297fdc1fefe3f7b3",
+      "receipt": "Canberra/paired-campaign/structural34-upper-vision-structural-indexed-broad.json",
+      "references": {
+        "total": 40,
+        "cases": 40,
+        "families": {
+          "entry": 10,
+          "attachment": 10,
+          "navigation": 10,
+          "unavailable": 10
+        }
+      },
+      "rows": {
+        "total": 25,
+        "cases": 40,
+        "families": {
+          "entry": 3,
           "attachment": 10,
           "navigation": 2,
           "unavailable": 10
