@@ -11,7 +11,7 @@ December 2 pilot. Train bottom-up using the structured instructions each model w
 | Model | Input | Responsibility |
 | --- | --- | --- |
 | Qwen3.8-27B | User request, screen, recent events and explicit task state | Supervise the route. Publish ordered milestones and mark one active. Prepare the next milestone near a boundary, activate it on confirmed evidence, and revise strategy when needed. |
-| Qwen3.5-2B | Route, active milestone, current screen, outstanding steps and action receipts | Supervise execution continuously as observations arrive. Publish one to three guarded UI steps with an active index. Keep, replace or hold the plan. On hold, publish the evidence to the already-running 27B. |
+| Qwen3.5-2B | Route, active milestone, current screen, outstanding steps and action receipts | Supervise execution continuously as observations arrive. Publish a variable-length plan of guarded UI steps with an active index. Keep, replace or hold the plan. On hold, publish the evidence to the already-running 27B. |
 | Qwen3.5-0.8B | Entire short plan, active index, latest screenshot and last action receipt | Execute the active step. Produce one grounded action or a factual execution status such as pending, target absent or step satisfied. Planning, recovery strategy and escalation belong upstream. |
 | Qwen3.5-4B | Same route, milestone and observations as the 2B | Choose the local procedure and execute it directly in the comparison arm. |
 
@@ -73,7 +73,27 @@ Use the same reviewed routes, milestones and workflows. Train next-action and ex
 
 **Why train this branch separately.** For “reach the sweater catalog,” supervise the next action when a category menu is present and when only search is available. A successful trajectory teaches the 4B which procedure to choose and how to ground it. Use identical route constraints, screens, receipts and final-state checks across arms. The 4B can start under supplied milestones before 27B adaptation or 2B training. Save a standalone checkpoint and establish its supplied-guidance performance before connecting the learned publisher.
 
-## 3B.3. Train the 2B with a frozen executor
+## 3B.3. Train the 2B local planner in three stages
+
+**Human review and stop points.** Stages 1 and 2 use offline workflows and can proceed while the executor trains. Stage 3 requires a frozen trained 0.8B. At the end of **each** stage, save the checkpoint or evaluated checkpoint ID, data split and judge versions, metrics, representative successes and failures, and open decisions. Send J.D. the evidence and stop. Wait for explicit approval before beginning the next stage. At Stage 3 completion, stop for final review. The judge reviews below are additional pauses within their respective stages.
+
+### Stage 1 — Write executable plans
+
+Split complete workflows by workflow or template before sampling decisions. Start with the indexed browser demonstrations. At each decision point a teacher sees only the available history, supplied milestone, values, and current screen. It proposes a plan with grounded steps and observable guards. In a separate pass, match its steps to the recorded actions to locate the next decision point. Record plausible alternatives that the demonstration did not execute separately. Trace alignment establishes coverage of the recording, not route optimality.
+
+Validate schema, references and observation provenance deterministically. An independent multimodal judge sees only the decision-time input and proposed plan and decides whether the executor could use it as written. Repair and re-review flawed candidates or omit them. **Before bulk labeling or fitting, pause for J.D. to inspect the Stage 1 judge.** Provide representative accepts, rejects and repairs, including short and long plans, plus false accepts and false rejects against human-labeled examples. Wait for J.D. to approve the judge.
+
+Supervised fine-tuning (SFT) uses the accepted plan as the target and learns content and length together. Preserve naturally longer targets. The current three-position head and schema enforce a pilot cap of three. Support longer targets through training and inference before fitting them. Evaluate held-out plans for target, value, guard and stopping errors. Stop for Stage 1 checkpoint review.
+
+### Stage 2 — Keep, replace or hold
+
+Sample both the initial plan before the first action and intermediate decisions with actions already in flight. Include unchanged plans, recoverable failures, missing prerequisites and viable competing routes. Given the visible state, active plan/index and receipts, label keep, replace or hold. For replace, supply a usable revised plan. Compare expected time remaining to verified completion, including switching, waits and retries. Mark measured comparisons separately from estimated preferences.
+
+**J.D. authors the Stage 2 gold labels.** Prepare an unlabeled review set with decision-time evidence, including ambiguous route choices. Allow ties or insufficient evidence for route rankings. Reserve whole workflows for blind evaluation. Pause for J.D.'s labels. Calibrate the judge on the calibration portion, freeze it, and report blind per-class errors, needless switches, missed replacements, missed holds, and replacement quality. Obtain J.D.'s approval before using the judge to label the larger training pool. Keep blind human labels out of fitting. Continue SFT on dispositions and replacement plans, retaining Stage 1 examples. Grade the 2B on held-out human labels and recheck plan writing. Stop for Stage 2 checkpoint review.
+
+### Stage 3 — Execute with the frozen 0.8B
+
+Compare reviewed guidance, the Stage 1 planner called at plan boundaries, and the Stage 2 planner supervising in flight. Use matched resets, milestones, and the same frozen executor. Measure wall-clock time through independently verified task completion, including waiting, retries and planner calls. Report completion rate and failures alongside timing. Compare alternative routes and plan lengths on matched workflows. Attribute failures to plan writing, supervision, or executor grounding using reviewed-plan reruns. Stop for final human review before any follow-on training.
 
 Build 2B supervision with the same history builder used by the deployed planner. At each plan publication or revision, replay the screenshots, issued-action receipts, pending operations, route version and active step that were available at that instant. Apply the runtime frame-selection and truncation policy before serializing each training input. Use later state only for grading. Check that offline replay and the live planner produce the same input from the same trace prefix. Lumine 2 used recent consecutive observations and sparse earlier episodes in both reasoning training and deployment. Its GUI comparison also illustrates why grounding and completion need separate scores: first-click accuracy among episodes with a click rose from 50% to 100% between its three-epoch generalist and five-epoch reasoning models, while overall success rose from 72% to 76%. These are different checkpoints and denominators. [Lumine 2, Table 3 and inference-aligned sequence construction](https://arxiv.org/pdf/2612.02332)
 
@@ -81,7 +101,7 @@ For a matched Save pair, keep the record, intended value, plan, last issued clic
 
 For interruption recovery, hold the current screenshot, explicit task state, receipts and frozen executor fixed. Compare the deployed state alone with that state plus one earlier screenshot selected causally by a runtime-available rule, such as the last verified record immediately before the interruption. Match training and inference representation in each arm. Report paired recoveries and regressions, wrong-record or duplicate writes, latency and added visual tokens.
 
-From reviewed routes and active milestones, teach one-to-three-step procedures, observable guards and expected results. Use hand-authored plans, reference scripts and reviewed candidates. Include examples during execution where a still-valid plan can continue, a different procedure can achieve the same milestone, or a strategic obstacle warrants holding the plan.
+From reviewed routes and active milestones, teach variable-length procedures, observable guards and expected results. Use hand-authored plans, reference scripts and reviewed candidates. Include examples during execution where a still-valid plan can continue, a different procedure can achieve the same milestone, or a strategic obstacle warrants holding the plan.
 
 Primarily grade generated plans by running them with a fixed trained 0.8B and independently checking milestone progress. Terra can critique ambiguity. On matched resets, compare failed generated plans with reviewed alternatives. Inspect executor or verifier failures when both fail. Keep alternative procedures that work. Favor coverage across unfamiliar interfaces over polishing familiar examples.
 
