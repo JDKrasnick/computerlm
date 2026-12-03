@@ -212,7 +212,7 @@ Schedule a new singleton fit only when paired browser traces identify an executo
 
 The user has closed open-ended singleton training. The final authorized candidate adapts only the last visual block. Its fit and assessments are capped together at $2.96. Reserve $0.30 for independent review and $8.00 for post-promotion work, comprising $4.00 for the initial entry-fixture chunk and three-token MTP comparison and $4.00 for a separately costed conditional follow-up. All other headroom remains uncommitted. After the final candidate, select or stop and record the remaining funds.
 
-Run 34 completed 11/12 print and 12/12 ticket cases across the two known seed blocks. It completed 25/30 on the original transfer panel. On the static Save test it picked the correct action kind 10/24 times, including 3/6 done, 7/9 click, 0/6 wait and 0/3 unavailable-control. These diagnostics contribute no cases to independent confirmation. Run 33 remains retained.
+On 96 fresh CPU teacher states, disabling the visual adapter reproduced run 33 on every action. Enabling it reduced matched name-pair success from 5/12 to 4/12 and geometry-pair success from 14/48 to 6/48. Both policies scored 0/24 on verb and selected-identity pairs. Correct commit-control grounding after the requested selection fell from 17/24 to 3/24. Both scored 0/24 on correctly reporting done when the selection instruction was already satisfied. This localizes the unresolved executor error and supports the singleton stop.
 
 Metered lifetime spend at 2026-12-03 07:10:16 UTC was $37.22 of $70. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->

@@ -24,7 +24,7 @@
   "meter_as_of_utc": "2026-12-03T07:10:16.660702+00:00",
   "lifetime_posted_usd": "37.22185890",
   "conservative_committed_at_last_check_usd": "38.12254110888888888888888889",
-  "decision": "Run 34 completed 11/12 print and 12/12 ticket cases across the two known seed blocks. It completed 25/30 on the original transfer panel. On the static Save test it picked the correct action kind 10/24 times, including 3/6 done, 7/9 click, 0/6 wait and 0/3 unavailable-control. These diagnostics contribute no cases to independent confirmation. Run 33 remains retained.",
+  "decision": "On 96 fresh CPU teacher states, disabling the visual adapter reproduced run 33 on every action. Enabling it reduced matched name-pair success from 5/12 to 4/12 and geometry-pair success from 14/48 to 6/48. Both policies scored 0/24 on verb and selected-identity pairs. Correct commit-control grounding after the requested selection fell from 17/24 to 3/24. Both scored 0/24 on correctly reporting done when the selection instruction was already satisfied. This localizes the unresolved executor error and supports the singleton stop.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -1143,6 +1143,7 @@
     "Canberra/structural/scope/structural32-identity-teacher-phases.json": "23fbc3b6f0fd2213aa029c887031cd1646e8b8f76fbcfc7527e1ec29cc34d30e",
     "Canberra/structural/scope/factor-probe/result.json": "aef547e927948519d48afe0f28e0176fffbf75fb52937189b0d0a7a5bacc6284",
     "Canberra/structural/scope/factor-probe/structural33-evidence-result.json": "1d4751e65ff810204feaad55d854fabe2b6b102077792c243a1acd77609592a9",
+    "Canberra/structural/scope/factor-probe/final34.json": "7ef426302d8a5adacebe718a1fcff2cecea82f8b76252001e3cf73d171c72530",
     "Canberra/structural/scope/vision-weight-inventory.json": "3d7d0bd9ef61e3a3c24ba65d6cccdd616b4becf1a6789302ac98fdb4177b5c34",
     "Canberra/paired-campaign/campaign-cap.json": "5c9da0cbc7ab61c0fb1260662ac94405dc44d48fbb2eaae5773119ca6a5afce8",
     "Canberra/paired-campaign/dispatch.py": "5efb5cf91363076258f9f30111e40acf9f50be870475ff55e178f8e156113cdb",
@@ -1721,6 +1722,51 @@
       }
     }
   ],
+  "final_on_off_factorial": {
+    "checkpoint": "78fa0916396cb12ba97c3f7b01180c281eae5b744b412f92297fdc1fefe3f7b3",
+    "cases": 96,
+    "off_parent_matches": 96,
+    "paired": {
+      "True": {
+        "name on empty": [
+          4,
+          12
+        ],
+        "step verb": [
+          0,
+          24
+        ],
+        "selected identity": [
+          0,
+          24
+        ],
+        "geometry": [
+          6,
+          48
+        ]
+      },
+      "False": {
+        "name on empty": [
+          5,
+          12
+        ],
+        "step verb": [
+          0,
+          24
+        ],
+        "selected identity": [
+          0,
+          24
+        ],
+        "geometry": [
+          14,
+          48
+        ]
+      }
+    },
+    "device": "CPU FP32",
+    "receipt": "Canberra/structural/scope/factor-probe/final34.json"
+  },
   "pre_closeout_vision_weights": {
     "adapters": 34,
     "adapters_with_vision_block_weights": 0,
