@@ -21,10 +21,10 @@
       "basis": "Direct user raised lifetime only for later-phase headroom; $8 post-pass and $0.30 review ring-fenced. Final singleton stays $2.96 inclusive, one attempt."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T07:05:19.078631+00:00",
-  "lifetime_posted_usd": "37.18228132",
-  "conservative_committed_at_last_check_usd": "38.07121329888888888888888889",
-  "decision": "On the objective-only diagnostic, run 34 scored 26/36 and 10/18 pairs versus run 33's 27/36 and 11/18. First correct targets fell from 29 to 28; exact and acknowledged writes fell from 27 to 26. Each issued 31 durable writes across the panel with zero duplicate-write cases. The local Django test is checking reset isolation against the original sealed reference frames; unmatched resets cannot establish a comparative result.",
+  "meter_as_of_utc": "2026-12-03T07:10:16.660702+00:00",
+  "lifetime_posted_usd": "37.22185890",
+  "conservative_committed_at_last_check_usd": "38.12254110888888888888888889",
+  "decision": "Run 34 completed 11/12 print and 12/12 ticket cases across the two known seed blocks. It completed 25/30 on the original transfer panel. On the static Save test it picked the correct action kind 10/24 times, including 3/6 done, 7/9 click, 0/6 wait and 0/3 unavailable-control. These diagnostics contribute no cases to independent confirmation. Run 33 remains retained.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -1122,6 +1122,7 @@
     "Canberra/paired-campaign/structural33-evidence-structural-indexed-broad.json": "f4db042cc66f7e949c8d00f9987d51f82fb39a4f569adc763ccb810c2bfcede5",
     "Canberra/paired-campaign/structural34-upper-vision-structural-upper.json": "435812752bb7ad170dec5ea38c63363c6e36774d586d9d695628d0de3c5cd997",
     "Canberra/paired-campaign/structural34-upper-vision-structural-indexed-broad.json": "6e7e20325cdf4152c7362bafbec0a1dfb797569bba44d1d4db78860c541f13b5",
+    "Canberra/paired-campaign/structural34-upper-vision-diagnostic.json": "1a5d4395738f8f82c8ecfdd47d45a3c6716e1070d63d6ecb6b139bc07b1b4490",
     "Port-au-Prince/reviewer-eval/paired19-conditional-results.json": "4ce7651253fe0204e987136c8d9634defa3cef356a64620405ba1ca24ea63f2d",
     "Canberra/paired-campaign/confirm.json": "864e8aec61e4bfe7c0acb3185d622236672773811dc9586262e2c40cbb95d45e",
     "Canberra/paired-campaign/select.json": "254eb8678a160a44338cac4c443d1e685a5f89451f7281cff63eb2d19b49aeef",
@@ -1892,6 +1893,31 @@
       "save_correct": {
         "click": 7,
         "done": 4,
+        "target_absent": 0,
+        "wait": 0
+      },
+      "save_total": {
+        "click": 9,
+        "done": 6,
+        "target_absent": 3,
+        "wait": 6
+      }
+    },
+    {
+      "checkpoint": "78fa0916396cb12ba97c3f7b01180c281eae5b744b412f92297fdc1fefe3f7b3",
+      "receipt": "Canberra/paired-campaign/structural34-upper-vision-diagnostic.json",
+      "transfer": [
+        25,
+        30
+      ],
+      "combined_print_ticket": {
+        "print": 11,
+        "tickets": 12
+      },
+      "per_family_cases": 12,
+      "save_correct": {
+        "click": 7,
+        "done": 3,
         "target_absent": 0,
         "wait": 0
       },
