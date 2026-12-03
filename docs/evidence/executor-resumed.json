@@ -247,7 +247,70 @@
         "id": "ap-cCFOQdSZlPsKi8uLpfQm7R",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.04790743",
+        "metered_at_last_dispatch": "0.05437292",
+        "bound": "0.1850406666666666666666666667"
+      }
+    ]
+  },
+  "structural39-status": {
+    "checkpoint": "e7ad32ef15de780cbe11a68aeb4a5f82907c1f19f7860124e4575e73be8dc364",
+    "parent": "de2edfecf4fb14c0725f2f69e2944fedc55ae8dfd4c2421579d2d946356f9942",
+    "volume": "computerlm-stage3b-executor/structural39-status/run/adapter.pt",
+    "train_manifest": "0794db63d007140821dca0a2f73bd6f358a9c8ee02f15591c2437c5b31b90dda",
+    "inputs": "777ec0de18ed63417422b9c4097fc9fea7314d318a815b47f19139e017a3fa5e",
+    "samples": 2179,
+    "updates": 500,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 325.23759084100004,
+    "strict": {
+      "cases": 36,
+      "verified": 31,
+      "original": 31,
+      "both": 13,
+      "pairs": 18,
+      "first": 34,
+      "exact": 31,
+      "ack": 31,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 21,
+      "issued_intermediate": 24,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 12,
+        "listening": 7,
+        "roster": 12
+      },
+      "failures": {
+        "no durable write": 2,
+        "verified": 31,
+        "advanced without visible requested selection": 3
+      }
+    },
+    "django_first_action": [
+      24,
+      24
+    ],
+    "source_receipts": {
+      "structural/scope/structural39-status-admission.json": "8c8beb708b8177fbc179b4517976816799b31637ef7b8e8cda5d7b1d8a62b614",
+      "paired-campaign/structural39-status-structural-observed.json": "4147ef2d7d75eeab72a3b78cc1e5e9830b261513957a822bb5eae015c570e9e7",
+      "structural/scope/structural39-status-strict.json": "11be5bfbe6ed58a9951b14ce6ed0de5ea1e57b37439c776209c480cca43b178d",
+      "paired-campaign/structural39-status-structural-scoped.json": "9ade57fc59ed021a9d54d5fffd7b9e967402725d24b3bf60e6d7744f73c894d6",
+      "resumed/structural39-status-django-first.json": "d57cfb6ee7efa0e6675bd7b7e662bc01a2d86702e588d75c248a9bc238740c50"
+    },
+    "jobs": [
+      {
+        "id": "ap-cGWjbmkbziVdxxUK99GRk6",
+        "job": "structural-observed",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.51616580",
+        "bound": "1.276037333333333333333333333"
+      },
+      {
+        "id": "ap-F5PypABlFiUtMAsrPt9Uvl",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.03845124",
         "bound": "0.1850406666666666666666666667"
       }
     ]
