@@ -228,12 +228,20 @@
       24,
       24
     ],
+    "django_workflows": {
+      "verified": 0,
+      "total": 24,
+      "extra_writes": 6,
+      "multiple_cases": 3,
+      "unscored": 0
+    },
     "source_receipts": {
       "structural/scope/structural38-observed-admission.json": "e8e495dcdfab9b42fb01b1556cdbadb6dbf8807c1ae45e8b441ddbe5f31b25c5",
       "paired-campaign/structural38-observed-structural-observed.json": "83ea3ea1f095d9d6d3130c9c7194cb0dbb993a6d9d62280eca766429186bf654",
       "structural/scope/structural38-observed-strict.json": "4155ce60c413386ec6c9359e572012b7bceb1665b79d4ea0a2a105bbf1b1ee3e",
       "paired-campaign/structural38-observed-structural-scoped.json": "43ce7c64130a05069a9acdcf4193930399467064ccce618d2c52be796d36555d",
-      "resumed/structural38-observed-django-first.json": "776b2810d489e92c4094973dada132657ac574d75e00fa8ad904e745a6aa520b"
+      "resumed/structural38-observed-django-first.json": "776b2810d489e92c4094973dada132657ac574d75e00fa8ad904e745a6aa520b",
+      "structural/scope/django-control/structural38-observed.json": "b5f07c2b67c5a180b1452b784bc2023ef4eaeb2d684b2a26e7f92c49eb5182be"
     },
     "jobs": [
       {
@@ -310,7 +318,76 @@
         "id": "ap-F5PypABlFiUtMAsrPt9Uvl",
         "job": "structural-scoped",
         "rc": 0,
-        "metered_at_last_dispatch": "0.03845124",
+        "metered_at_last_dispatch": "0.05148606",
+        "bound": "0.1850406666666666666666666667"
+      }
+    ]
+  },
+  "structural41-controls": {
+    "checkpoint": "e891896dd731fe7d9f23e59727f704a77825e84ef8c3bd99c9ef16514eeafbec",
+    "parent": "f090693ae2d60bc3bcea86f31ffc5b1bd36e067cb0efeac08af8945a4cba3927",
+    "volume": "computerlm-stage3b-executor/structural41-controls/run/adapter.pt",
+    "train_manifest": "8733f544238a9001a9e2aa5a7bc58146bd91f120dd7fde5f3d7a6dab501e474f",
+    "inputs": "2c047af7c4e2b13179b993c334a091ca55edf47504905518e63a5ca79704b651",
+    "samples": 3255,
+    "updates": 580,
+    "gpu": "NVIDIA H200",
+    "fit_seconds": 493.303386607,
+    "strict": {
+      "cases": 36,
+      "verified": 23,
+      "original": 23,
+      "both": 7,
+      "pairs": 18,
+      "first": 30,
+      "exact": 23,
+      "ack": 23,
+      "extra": 0,
+      "multiple": 0,
+      "correct_intermediate": 20,
+      "issued_intermediate": 23,
+      "expected_intermediate": 24,
+      "families": {
+        "holdings": 10,
+        "listening": 4,
+        "roster": 9
+      },
+      "failures": {
+        "no durable write": 9,
+        "verified": 23,
+        "advanced without visible requested selection": 3,
+        "requested selection never observed": 1
+      }
+    },
+    "django_first_action": [
+      24,
+      24
+    ],
+    "django_teacher_checkbox": [
+      5,
+      24
+    ],
+    "source_receipts": {
+      "structural/scope/structural41-controls-admission.json": "a4aa39ede6fafb9c8dee9e8aa538004b30ea7b094f9317f4491a0a631eb3ab9a",
+      "paired-campaign/structural41-controls-structural-control.json": "d4c2ad1136670deeb413ac718aacc17d734b39029845aab8ad486352ee6a15c2",
+      "structural/scope/structural41-controls-strict.json": "a94b9904b1c7fafde172215fec5d8b4a9634c0d7d0ca78aa64e7b0ddf2dddaf7",
+      "paired-campaign/structural41-controls-structural-scoped.json": "ada5ee5385295ae2bb966ff0876fb9727035a8b41f2af3600ffe5d716dc00139",
+      "resumed/structural41-controls-django-first.json": "e61d8fd2eb8cf1a57d50140b3a816b6894455528bee88114329d2f05dc854742",
+      "resumed/structural41-controls-django-checkbox.json": "b95370c73700a8b5baf60b38575d6ee4f564280d8f7f9e3d7075ffbdd20dd328"
+    },
+    "jobs": [
+      {
+        "id": "ap-qyGL4xTCRzCyNGq0bwXtaX",
+        "job": "structural-control",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.75031869",
+        "bound": "1.968921777777777777777777778"
+      },
+      {
+        "id": "ap-61KNNevyT0tStxEDp71zaa",
+        "job": "structural-scoped",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.03531633",
         "bound": "0.1850406666666666666666666667"
       }
     ]
