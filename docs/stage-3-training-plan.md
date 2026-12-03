@@ -188,6 +188,7 @@ The structural development panel has 36 live cases from three sites and 18 match
 | structural30-swaps | 28/36 | 27/36 | 11/18 | 0/36 | Unmeasured |
 | structural31-stepstatus | 27/36 | 20/36 | 9/18 | 0/36 | 0/48, 51/108, 0/12 |
 | structural32-identity | 29/36 | 27/36 | 11/18 | 0/36 | 45/48, 104/108, 11/12 |
+| structural33-evidence | 29/36 | 27/36 | 11/18 | 0/36 | Unmeasured |
 
 On these same development resets, the upstream plan now supplies the current step. Each intermediate completion requires the requested selection to be visible. The scripted reference completed 36/36. Compare later fits with their parents under this same contract.
 
@@ -207,9 +208,11 @@ Run 30's 753 click targets carried a goal, bindings and the previous receipt. Of
 
 Schedule a new singleton fit only when paired browser traces identify an executor error, a concrete intervention and an affordable matched comparison. Stop fitting and release remaining funds when those conditions fail. Once a candidate clears guided development (27/36, 6/12 per family, 14/18 pairs and zero duplicate writes) and retention, send its frozen adapter to the independent reviewer. Independent promotion requires 18/24, 4/8 per family, 9/12 pairs, zero duplicate writes and retention of 44/48, 104/108 and 10/12. A pass freezes singleton fitting and releases remaining funds for learned same-step chunks ending in `request_frame`, followed by three-token MTP verification and measured end-to-end latency for a selected chunk policy. All phases share one $50 lifetime budget.
 
-Run 33's indexed broad score was 23/40, the same family totals as run 32: 1/10 entry, 10/10 attachment, 2/10 navigation and 10/10 unavailable-control. Its two measured structural gains have yet to improve this broader guided check. The control previously scored 24/40. Retention and the fresh status comparison are pending.
+The user has closed open-ended singleton training. The final authorized candidate adapts only the last visual block. Its fit and assessments are capped together at $2.96. Reserve $0.30 for independent review and $4.00 for a post-promotion entry-fixture chunk and three-token MTP comparison. After the final candidate, select or stop and record the remaining funds.
 
-Metered lifetime spend at 2026-12-03 06:33:20 UTC was $36.30 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
+The 34 inventoried adapters contained zero upper visual-block, patch-embedding or merger weights; run 33 trained an external readout on frozen visual features. Its matched 96-state probe reproduced all four run 32 scores and its objective-only score remained 27/36. The one final comparison will fit 18,432 adapter scalars on the last visual block, with the same adapter disabled as the frozen control. Seal a new Django Admin development site before fitting. At allocation, conservative prior exposure was $38.53764. After the $2.96 final comparison, $0.30 independent review and $4.00 post-promotion comparison, $4.20236 remains as contingency under the lifetime cap.
+
+Metered lifetime spend at 2026-12-03 06:36:10 UTC was $36.30 of $50. The receipt index records the full adapter and evaluation hashes, denominators, independent scores and failed jobs. [Singleton evidence](evidence/executor-singleton.json)
 <!-- singleton-scores-end -->
 
 1. After promotion, freeze the qualifying singleton and derive chunk demonstrations from verified training trajectories. Condition on the initial frame, active plan, bindings and prior receipt. Serialize one or more primitive commands followed by an explicit request for a new frame. Use singleton examples for observation-dependent transitions, including menus, loading and write acknowledgements. Include positive multi-command examples such as focus plus exact typing. Check every argument was available at chunk start. Split by site before deriving windows.
