@@ -1155,6 +1155,162 @@
         "invoice-desk": 6
       }
     },
+    "independent_round3": {
+      "scoped": {
+        "reference": {
+          "run": "reference",
+          "families": {
+            "print-archive": 8,
+            "equipment-locker": 8,
+            "theatre-callboard": 8
+          },
+          "metrics": {
+            "verified": 24,
+            "acknowledged": 24,
+            "exact_write": 24,
+            "first_correct": 24,
+            "extra_write_cases": 0,
+            "complete_pairs": 12
+          },
+          "panel_passed": true
+        },
+        "goal-browser-h200-10-focus-resumed": {
+          "run": "goal-browser-h200-10-focus-resumed",
+          "families": {
+            "print-archive": 0,
+            "equipment-locker": 0,
+            "theatre-callboard": 0
+          },
+          "metrics": {
+            "verified": 0,
+            "acknowledged": 0,
+            "exact_write": 3,
+            "first_correct": 3,
+            "extra_write_cases": 1,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        "paired19-conditional": {
+          "run": "paired19-conditional",
+          "families": {
+            "print-archive": 0,
+            "equipment-locker": 0,
+            "theatre-callboard": 1
+          },
+          "metrics": {
+            "verified": 1,
+            "acknowledged": 1,
+            "exact_write": 1,
+            "first_correct": 0,
+            "extra_write_cases": 2,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        "structural48-projected": {
+          "run": "structural48-projected",
+          "families": {
+            "print-archive": 0,
+            "equipment-locker": 7,
+            "theatre-callboard": 2
+          },
+          "metrics": {
+            "verified": 9,
+            "acknowledged": 9,
+            "exact_write": 12,
+            "first_correct": 11,
+            "extra_write_cases": 6,
+            "complete_pairs": 3
+          },
+          "panel_passed": false
+        }
+      },
+      "objective": {
+        "reference": {
+          "run": "reference",
+          "families": {
+            "print-archive": 8,
+            "equipment-locker": 8,
+            "theatre-callboard": 8
+          },
+          "metrics": {
+            "verified": 24,
+            "acknowledged": 24,
+            "exact_write": 24,
+            "first_correct": 24,
+            "extra_write_cases": 0,
+            "complete_pairs": 12
+          },
+          "panel_passed": true
+        },
+        "goal-browser-h200-10-focus-resumed": {
+          "run": "goal-browser-h200-10-focus-resumed",
+          "families": {
+            "print-archive": 0,
+            "equipment-locker": 0,
+            "theatre-callboard": 0
+          },
+          "metrics": {
+            "verified": 0,
+            "acknowledged": 0,
+            "exact_write": 3,
+            "first_correct": 3,
+            "extra_write_cases": 0,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        "paired19-conditional": {
+          "run": "paired19-conditional",
+          "families": {
+            "print-archive": 0,
+            "equipment-locker": 0,
+            "theatre-callboard": 3
+          },
+          "metrics": {
+            "verified": 3,
+            "acknowledged": 3,
+            "exact_write": 3,
+            "first_correct": 3,
+            "extra_write_cases": 0,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        },
+        "structural48-projected": {
+          "run": "structural48-projected",
+          "families": {
+            "print-archive": 3,
+            "equipment-locker": 1,
+            "theatre-callboard": 4
+          },
+          "metrics": {
+            "verified": 8,
+            "acknowledged": 8,
+            "exact_write": 8,
+            "first_correct": 4,
+            "extra_write_cases": 0,
+            "complete_pairs": 0
+          },
+          "panel_passed": false
+        }
+      }
+    },
+    "independent_round3_seal": "ec5af38aa46cf81b4e6a4900a08d496475819e6810a7cdfbcd6a018dd1e356a2",
+    "independent_transport_amendment": {
+      "original_seal": "961667aebfb95d29becc8ad36ab8ddea98960e0ba79db81be9813a642d8877b0",
+      "current_seal": "ec5af38aa46cf81b4e6a4900a08d496475819e6810a7cdfbcd6a018dd1e356a2",
+      "original_driver": "1a570b0d07187d2ac6f1d1f3019c4ef503ffa1d06b7ae08c9e21ec2f09605959",
+      "current_driver": "f46fb01ec90c186d77abdc3da56f5dcec1718139f6d97637f4c0094b093c35fb",
+      "failed_start_log": "374c87b73d42802807590b01614126089642fa9946a6ccd01366915f045fb9d8",
+      "case_reports_before_retry": 0,
+      "change": "Remove explicit retries=0 from Modal generator registration. Modal generators do not support retries. Cases, draw, references, grader and checkpoint match the pretraining selection."
+    },
+    "independent_round3_traces": {
+      "scoped": "58b34f7414c68a2ff23258ffcf3e6cfe2d381471e1727108e08054856d4e11ee",
+      "objective": "65955c7299f44c5654ad3f94e2824691f5a245dbe232c2e39c5cc6b45f1c4cbd"
+    },
     "source_receipts": {
       "structural/scope/structural48-projected-admission.json": "cb66eeb0f58dce856cedada5bcbc80745e7d752ea09d53cb8804a8cdeeb5dd28",
       "paired-campaign/structural48-projected-structural-projected.json": "641c71e47d69a5c26be1de8b42ea534ae23275b88b696ceb28287e78ee399dc7",
@@ -1164,7 +1320,8 @@
       "resumed/structural48-projected-django-first.json": "82ce2f12b2331946a696483dabcc999fc2e399c0584727e11bc96410febb8be8",
       "resumed/structural48-projected-django-checkbox.json": "a3bd7e6eca35ee4a251c78136026840980df15a214ddd5d31912899652429e62",
       "resumed/runtime-structural48-projected/freeze.json": "ea09a01f834c5eaedf130e599b4767a31faf2a4e5db662231de1488ac1665373",
-      "paired-campaign/structural48-projected-retired-review.json": "e99863bc012dcd6a608a800d50ad33600c6fcf65499f5da2ec7e05dec4aa6ed7"
+      "paired-campaign/structural48-projected-retired-review.json": "e99863bc012dcd6a608a800d50ad33600c6fcf65499f5da2ec7e05dec4aa6ed7",
+      "resumed/structural48-projected-independent-round3.json": "dc200a4f90249ebfb9219cf08f6656b8b1ecff6ca90c6b9cb2034cc0afc512ac"
     },
     "jobs": [
       {
@@ -1199,14 +1356,14 @@
         "id": null,
         "job": "sealed-review-3",
         "rc": 1,
-        "metered_at_last_dispatch": null,
+        "metered_at_last_dispatch": "0",
         "bound": "0.2921821666666666666666666667"
       },
       {
-        "id": null,
+        "id": "ap-iXPruiUMus1DWX0lDrSGnV",
         "job": "sealed-review-3",
-        "rc": null,
-        "metered_at_last_dispatch": null,
+        "rc": 0,
+        "metered_at_last_dispatch": "0.11270375",
         "bound": "0.2921821666666666666666666667"
       }
     ]
