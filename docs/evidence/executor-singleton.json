@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T06:11:06.422221+00:00",
-  "lifetime_posted_usd": "35.12507594",
-  "conservative_committed_at_last_check_usd": "36.28755091666666666666666667",
-  "decision": "Run 32's objective-only diagnostic returned to run 28's measured 27/36, 11/18 complete pairs and zero multiple writes. Its indexed guided result is 28/36 with 12/18 pairs. The fixed comparison still lacks sufficient credit on the weakest guided family. The next decision awaits a fresh, training-domain causal probe and measured retention.",
+  "meter_as_of_utc": "2026-12-03T06:17:42.143758+00:00",
+  "lifetime_posted_usd": "35.68524747",
+  "conservative_committed_at_last_check_usd": "36.92923429666666666666666667",
+  "decision": "Run 32 passed all retention floors at 45/48, 104/108 and 11/12. Its 28/36 guided result makes it the strongest qualified-by-retention diagnostic. On 96 fresh teacher states, the correct click kind on all 48 empty or wrong selections produced the right target only 22 times. It reported completion on 0/24 already-correct selections. Both sides of matched verb and visible-identity contrasts succeeded 0/24 each. A next fit is justified by this specific missed distinction between the named record and its current visible state.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -373,7 +373,13 @@
         "listening": 7,
         "roster": 8,
         "holdings": 12
-      }
+      },
+      "retention": [
+        45,
+        104,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural32-identity-retention.json"
     }
   ],
   "active_step_development": [
@@ -695,6 +701,12 @@
           "holdings": 12
         }
       },
+      "retention": [
+        45,
+        104,
+        11
+      ],
+      "retention_receipt": "Canberra/paired-campaign/structural32-identity-retention.json",
       "matched_parent": {
         "checkpoint": "structural31-stepstatus",
         "recovered": 4,
@@ -855,6 +867,7 @@
     "Canberra/paired-campaign/structural31-stepstatus-structural-dev.json": "1defe137a8351b84463d775c895e6be61fcd2bdb26d200c72871123b83e0463e",
     "Canberra/paired-campaign/structural31-stepstatus-retention.json": "bedd6353826fc08a4e01591cec5eca0594ec8fa2f96ab33b5f097ca88f131615",
     "Canberra/paired-campaign/structural32-identity-structural-dev.json": "6e101f552afbe54bbc224c82f474092856ca286d279dd33ef6e7eb5f567b3ffd",
+    "Canberra/paired-campaign/structural32-identity-retention.json": "e0eeace472d8fef0b743cfc4bed0557f426387cbd367db9837c1a6a5133bbecb",
     "Canberra/structural/scope/scoped-dev-seal.json": "3a50a10f0f01f82d31822f3496310a7544c54d1237d4f72297915b23703ce242",
     "Canberra/paired-campaign/goal-browser-h200-10-focus-resumed-structural-scoped.json": "e20770b166e549543217e53fc7fc91d5d761f70df688bfcbc2ea0998615c600b",
     "Canberra/paired-campaign/paired19-conditional-structural-scoped.json": "bfba039c79b9fed4420e6c397257dd9fb0006ade7a321bf810dd88091f3ab29f",
@@ -946,6 +959,8 @@
     "Canberra/structural/scope/structural31-stepstatus-admission.json": "2899a989ffe6284aceb9f810a08ad50b12b91e7dd199ffc06e7efaf406e2f595",
     "Canberra/structural/scope/structural32-identity-admission.json": "12cbb2c09357cd8d0bd692c80419303be8a1af1168073d0104a7c0ed45779ab8",
     "Canberra/structural/scope/structural31-stepstatus-teacher-phases.json": "36cc6b444ee1db39bfebb1e6166b0af53c80bc1d31c8cd798ba3ed3897606783",
+    "Canberra/structural/scope/structural32-identity-teacher-phases.json": "23fbc3b6f0fd2213aa029c887031cd1646e8b8f76fbcfc7527e1ec29cc34d30e",
+    "Canberra/structural/scope/factor-probe/result.json": "aef547e927948519d48afe0f28e0176fffbf75fb52937189b0d0a7a5bacc6284",
     "Canberra/structural/scope/broad32-seal.json": "6033dc9e3fa008620bf3528e146c620865493dcf2b9fe487fbfd5cc699749923"
   },
   "executor_role_audits": [
@@ -1233,6 +1248,94 @@
         }
       },
       "receipt": "Canberra/structural/scope/structural31-stepstatus-teacher-phases.json"
+    },
+    {
+      "checkpoint": "3cc4b29fde6493abf5f5f2cced9f0286f1b9cd3576bb3e1bfbc910aae76d40ba",
+      "device": "CPU FP32",
+      "counts": {
+        "click record": {
+          "correct": 28,
+          "kind": 34,
+          "total": 36
+        },
+        "report selection": {
+          "correct": 24,
+          "kind": 24,
+          "total": 24
+        },
+        "click commit": {
+          "correct": 17,
+          "kind": 18,
+          "total": 24
+        },
+        "wait while pending": {
+          "correct": 83,
+          "kind": 83,
+          "total": 84
+        },
+        "report acknowledgement": {
+          "correct": 36,
+          "kind": 36,
+          "total": 36
+        },
+        "click commit after rejection": {
+          "correct": 4,
+          "kind": 4,
+          "total": 4
+        },
+        "click record after rejection": {
+          "correct": 1,
+          "kind": 2,
+          "total": 2
+        }
+      },
+      "receipt": "Canberra/structural/scope/structural32-identity-teacher-phases.json"
+    }
+  ],
+  "training_domain_factor_probes": [
+    {
+      "receipt": "Canberra/structural/scope/factor-probe/result.json",
+      "cases": 96,
+      "counts": {
+        "('record', 'empty')": {
+          "exact": 13,
+          "kind": 24,
+          "total": 24
+        },
+        "('done', 'match')": {
+          "exact": 0,
+          "kind": 0,
+          "total": 24
+        },
+        "('commit', 'match')": {
+          "exact": 17,
+          "kind": 22,
+          "total": 24
+        },
+        "('record', 'wrong')": {
+          "exact": 9,
+          "kind": 24,
+          "total": 24
+        }
+      },
+      "paired": {
+        "name on empty": [
+          5,
+          12
+        ],
+        "step verb": [
+          0,
+          24
+        ],
+        "selected identity": [
+          0,
+          24
+        ],
+        "geometry": [
+          14,
+          48
+        ]
+      }
     }
   ],
   "published_broad_development_seal": "Canberra/structural/scope/broad32-seal.json",
