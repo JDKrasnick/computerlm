@@ -16,10 +16,10 @@
       "basis": "Direct user replaced the $35 lifetime cap with $50 total inclusive of past usage, failures, pending usage, future parent review and subsequent gated chunk/MTP work."
     }
   ],
-  "meter_as_of_utc": "2026-12-03T05:02:40.651929+00:00",
+  "meter_as_of_utc": "2026-12-03T05:15:10.048010+00:00",
   "lifetime_posted_usd": "32.70486625",
-  "conservative_committed_at_last_check_usd": "33.54900331888888888888888889",
-  "decision": "The run 30 audit matched all 753 training rows and verified 526 distinct screenshot hashes. Wording identified 444 workflow objectives, 202 compound instructions with no active step, and 107 possibly local instructions. Of those 107, four had previous visual review. All 753 rows are excluded from automatic reuse. The 80 follow-up commit labels and seven prepared commit examples require particular attention. Future training must supply the local instruction and match the deployed state construction. Retain the frozen objective-only confirmation as a downstream diagnostic. Measure executor promotion on the same cases with a separately sealed plan and externally controlled active step; compare all seven original floors before chunk training.",
+  "conservative_committed_at_last_check_usd": "33.55044981222222222222222222",
+  "decision": "The first step-supplied development evaluations of run 10 and checkpoint 28 stopped at the manifest identity check before model scoring. The saved and reconstructed manifests used different JSON serializations. The evaluator now compares the same canonical bytes and preserves the frozen cases. Both interrupted jobs remain in the spend ledger. The fit scope audit continues.",
   "structural_development": [
     {
       "checkpoint": "paired19-conditional",
@@ -439,6 +439,20 @@
       "log": "Canberra/paired-campaign/76-structural27-feedback-structural-feedback.log",
       "exit_code": 1,
       "scored_receipt_present": true
+    },
+    {
+      "run": "structural28-roles",
+      "job": "structural-scoped",
+      "log": "Canberra/paired-campaign/94-structural28-roles-structural-scoped.log",
+      "exit_code": 1,
+      "scored_receipt_present": false
+    },
+    {
+      "run": "goal-browser-h200-10-focus-resumed",
+      "job": "structural-scoped",
+      "log": "Canberra/paired-campaign/95-goal-browser-h200-10-focus-resumed-structural-scoped.log",
+      "exit_code": 1,
+      "scored_receipt_present": false
     }
   ],
   "receipts_sha256": {
@@ -541,7 +555,9 @@
     "Canberra/paired-campaign/38-paired18-patch-retention.log": "3808504ffbea357551cb65a439e13249dc3b0ddd2f73b13f68c69e64cf1fbd46",
     "Canberra/paired-campaign/41-paired19-data-fast-ack.log": "cc4ca8e7a49657f5cedb03396d39d8c8b9d4d339bd7a99ab07439d22de91ab2f",
     "Canberra/paired-campaign/50-structural20-pairs-structural-fit.log": "9a810e8d53c07fb5cec2cc69ecb36bf2a7f3a8e76f2b7ecc69563d1b437a7bb8",
-    "Canberra/paired-campaign/76-structural27-feedback-structural-feedback.log": "f86320e481a40cfd92d34c75f519ba55aa90960ada36ccf9a88761cc2362310d"
+    "Canberra/paired-campaign/76-structural27-feedback-structural-feedback.log": "f86320e481a40cfd92d34c75f519ba55aa90960ada36ccf9a88761cc2362310d",
+    "Canberra/paired-campaign/94-structural28-roles-structural-scoped.log": "9adc5733cd4a1e12ddf3f0eae685f47e5d6d987386a1e27f838bbfd7acd6f37c",
+    "Canberra/paired-campaign/95-goal-browser-h200-10-focus-resumed-structural-scoped.log": "0806353e6c3d579b5731b6e41191ca98730d9b29a1193f094142b4f037876e1b"
   },
   "executor_role_audits": [
     {
