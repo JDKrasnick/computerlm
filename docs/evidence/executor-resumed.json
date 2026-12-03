@@ -1735,6 +1735,11 @@
       0.55
     ],
     "actual_question_sha": "6bd1e64f566a01b61caba0e0f2b4905b834cd5c732734444eea1fed71a6ff354",
+    "retention": [
+      45,
+      104,
+      11
+    ],
     "django_first_pair": {
       "verified": 0,
       "total": 2,
@@ -1744,6 +1749,7 @@
       ],
       "unscored": 0
     },
+    "runtime_sha256": "dfeddb1f841020b15c43e82a949944e2775d4df63a6efc020505d09c90eb3a17",
     "retired_panel_development": {
       "verified": 18,
       "both": 8,
@@ -1773,7 +1779,9 @@
       "paired-campaign/structural52-commit-structural-commit.json": "9780f0e2c57d966c1d59fe109aab6c26b546dcb1dabcc90098af553463f562b3",
       "structural/scope/structural52-commit-strict.json": "2e8d5b8677fae839e67ba8899f8e9d88c105a830a863f7b4f36d087c1a473ae2",
       "paired-campaign/structural52-commit-structural-scoped.json": "b36e4cdc92e4c1cbeda461a046fbf7bc6677b3dbf5745937d6ec94427ca70794",
+      "paired-campaign/structural52-commit-retention.json": "1695c75e1f1e9beb1f5ea97168440b9108b52daf427c7a405b5bd4aecbe69718",
       "resumed/structural52-commit-django-first-pair.json": "ceef5ece715764b453bf402e49a96f33aecef442334cb131b14b50e0b2503d3d",
+      "resumed/runtime-structural52-commit/freeze.json": "32e31c22524e6b62597699e3a1d4a3e364c7f2979460c2cf257539ffb0083052",
       "paired-campaign/structural52-commit-retired-review.json": "3a3ed7c5774bc7d9875e0025ec17f56b9bb9c89b5642340fe393a0ef315ba0e4",
       "paired-campaign/structural52-commit-retired-review-3.json": "6a4f28cb53ed484ceb390b49a77e53f1e937a54785aacb173d93bc054968687c"
     },
@@ -1803,15 +1811,22 @@
         "id": "ap-GYANYlmJuCpntkMTcqA4A1",
         "job": "retired-review-3",
         "rc": 0,
-        "metered_at_last_dispatch": "0.03709898",
+        "metered_at_last_dispatch": "0.04144740",
         "bound": "0.208534"
       },
       {
-        "id": null,
+        "id": "ap-K0EhUVLFaaKqAtWN4CfOrp",
         "job": "retention",
+        "rc": 0,
+        "metered_at_last_dispatch": "0.50143806",
+        "bound": "1.113872888888888888888888889"
+      },
+      {
+        "id": null,
+        "job": "sealed-review-4",
         "rc": null,
         "metered_at_last_dispatch": null,
-        "bound": "1.113872888888888888888888889"
+        "bound": "0.2921821666666666666666666667"
       }
     ]
   }
