@@ -154,6 +154,20 @@ Run both stacks with the trained 27B's generated guidance. Compare errors with s
 
 **Integration deliverable.** Exercise stale and fresh instructions on identical resets and confirm what actually executed from receipts. Compare early preparation by the 27B with waiting for milestone completion. Measure time blocked on guidance, time to first useful action, actual overlap, executor slowdown and total GPU time alongside verified outcomes. A feasible but late packet can still cost a workflow time. Preserve observed failures for corrections and replay. The structured pilot isolates role division and timing. A future memory experiment would train memory updates through later decisions across observations. A future communication experiment would train publisher and receiver projections together through downstream prediction losses.
 
+### Final asynchronous memory ablation
+
+Run the decisive three-way comparison on the final integrated 0.8B, 2B and 27B stack. Keep all three paths asynchronous in every arm. Use common starting checkpoints, the same executor and matched workflow data. Fit memory-specific components on matched supervision and budgets, using each arm's deployed input format.
+
+| Arm | Memory across decisions |
+| --- | --- |
+| Normal context | Append screenshots and receipts chronologically. Evict the oldest turns at the context limit. |
+| Task and progress vectors | Carry learned state and update it from the previous state, new observation and action receipt. Preserve access to the original goal and exact values. |
+| Episodic context | Keep recent turns from the current execution segment plus earlier boundary episodes. At a plan publication or replacement, verified milestone advance, or interruption recovery, retain the available observation, decision and associated receipt, then start a new recent segment. This adapts [Lumine 2's SASH](https://arxiv.org/pdf/2612.02332#page=11) to browser workflows. |
+
+Define the memory interface before final training. During development, limit this work to interface checks. Replay the same versioned observation, plan and receipt stream through each arm. Check input parity between training-time replay and deployment, causal episode selection, and state resets. The full-stack performance comparison belongs after integration.
+
+On matched held-out workflows, hold visual preprocessing, the asynchronous scheduler, guidance timing policy and serving hardware fixed. Report verified completion by deadline, full-workflow p50 and p95, executor time blocked on guidance, and total GPU time per verified success across all three paths. Include failures, stale guidance and incorrect completion. Use the same token ceiling for the two context-window arms and report actual input sizes for each arm.
+
 ## Resources and later evaluation
 
 Set aside **$250 of the $475 Stage 3 budget for post-SFT RL** as a proposed floor. That leaves $225 for preparation, SFT, integration and development selection. RL pays for repeated attempts, failures, comparison runs and weight updates. Its actual cost is still unknown. The program also budgets $100 for reruns/storage and $175 for Stage 4 evaluation.
